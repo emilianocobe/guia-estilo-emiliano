@@ -1,0 +1,4658 @@
+{
+ "fecha": "2026-12-21T21:51:34+00:00",
+ "modelo": "claude-opus-5-5",
+ "gasto_usd": 2.08,
+ "revisadas": 150,
+ "curadas": [
+  {
+   "marca": "Panni Margot",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "CAMPERA CROPPED KUROKK",
+   "url": "https://pannimargot.com/productos/camisa-cropped-kurokk-1sfli",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/004/814/798/products/_v8a0573-15e88df4e92c26560b17921853708695-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 249000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     100.0,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 0.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer; además, es cropped con hombro caído.",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Juan Perez",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "KENZO Corbata Varios Estampado Talle Unico",
+   "url": "https://juanperez.com.ar/products/kenzo-corbata-varios-estampado-talle-unico-fe18",
+   "imagen": "https://cdn.shopify.com/s/files/1/0555/2537/6301/files/5771548_282_29.jpg?v=1797796383",
+   "categoria": "accesorio",
+   "precio": 102000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     100.0,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 0.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#261027",
+    "por_que": "Fondo casi negro con rectángulos en vino: Kenzo vintage que suma un gesto a la sastrería y lleva la mirada al cuello."
+   }
+  },
+  {
+   "marca": "Terrible Enfant",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "CALZADOR DE ALPACA",
+   "url": "https://terribleenfant.com/producto/calzador-de-alpaca-2",
+   "imagen": "https://terribleenfant.com/wp-content/uploads/2022/02/calzador-alpaca-2.jpg",
+   "categoria": "calzado",
+   "precio": 180850,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     100.0,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 0.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Es un calzador de alpaca, un objeto y no una prenda ni un calzado para vestir.",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#BAC5CB",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "MMartinez",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Cinturones Belty Negro",
+   "url": "https://mmartinez.com.ar/productos/cinturones-belty-negro-37ogc",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/574/296/products/negro-1-eafe307dc97c16a35317920809877853-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 65500,
+   "talle_txt": "T. único: 4 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     100.0,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 0.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#000000",
+    "por_que": "Cuero negro grabado croco con hebilla y puntera plateadas de corte western: marca la cintura alta y suma textura a la base."
+   }
+  },
+  {
+   "marca": "Perramus",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "GORRO LISBOA",
+   "url": "https://www.perramus.com.ar/productos/gorro-lisboa-1w8s5",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/069/443/products/2023-05-29-perramus-gorros-lana01_baja_l-995520d8cb36335a7d17477522564070-1024-1024.jpg",
+   "categoria": "accesorio",
+   "precio": 26880,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     100.0,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 0.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#FFFFFF",
+    "por_que": "Blanco frío en punto acanalado con parche tonal: lleva luz al rostro y suma textura arriba sin sumar ruido."
+   }
+  },
+  {
+   "marca": "El Arriero Cueros",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Collar Corbatero de Gamuza - Art BR3155",
+   "url": "https://elarrierocueros.com.ar/productos/collar-corbatero-de-gamuza-art-br3155-h0s5q",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/809/705/products/tmp_b64_edf04cab-a4f6-4cc6-8d17-114650311839_1809705_1874882-1afd2a819eb207de3517704030080567-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 16500,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     100.0,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 0.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#000000",
+    "por_que": "Gamuza negra con cuentas doradas y caída en lazo: abre una línea vertical sobre el cuello y suma cuero sin tocar la base."
+   }
+  },
+  {
+   "marca": "Astton Buenos Aires",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Cinturon de Vestir Hebilla Western Cuero Louise",
+   "url": "https://shop.asttonbuenosaires.com/productos/cinturon-de-vestir-hebilla-western-cuero-louise-1t5wk",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/546/472/products/img_7758-1-917aadea8bdf321d0317740630460850-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 60000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     100.0,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 0.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#FFFFFF",
+    "por_que": "Cuero blanco graneado con hebilla western plateada: marca la cintura del tiro alto y suma un gesto frío sobre pantalón oscuro."
+   }
+  },
+  {
+   "marca": "Pasotti",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "ZAPATILLA LITA | BLANCO",
+   "url": "https://pasotti.com.ar/productos/zapatilla-lita-blanco-kmtcm",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/129/822/products/image0-2-994db535261758695817785953152512-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 255000,
+   "talle_txt": "42 · 43",
+   "talle_obj": "42,43",
+   "color": {
+    "lab": [
+     100.0,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 0.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#FFFFFF",
+    "por_que": "Cuero blanco con grabado geométrico en el lateral y suela de goma con cuerpo: base limpia que asienta el B4 sin competir."
+   }
+  },
+  {
+   "marca": "Bullbenny",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Medias Soquete [ Halo ] Blanco",
+   "url": "https://www.bullbenny.com.ar/productos/medias-halo-blanco-1tx7m",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/008/089/products/medias-logo-blanca-2a35fdab6acec276dc17975120951675-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 15000,
+   "talle_txt": "T. único: 41 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     100.0,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 0.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 1,
+    "tono": "#FFFFFF",
+    "por_que": "Blanco puro con caña acanalada y logo negro en jacquard: un foco gráfico en B4 cuando el resto del look va tranquilo."
+   }
+  },
+  {
+   "marca": "The Dark King",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Llavero Cadena Eslabón Doble",
+   "url": "https://www.thedarkking.com.ar/productos/llavero-cadena-eslabon-doble",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/991/617/products/288-sin-titulo11-4eb5d661afcd46dcab15736669717738-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 25406,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     100.0,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 0.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#BAC5CB",
+    "por_que": "Acero plateado frío en malla de eslabón doble: un gesto metálico en la cintura que suma al denim sin salir de los neutros."
+   }
+  },
+  {
+   "marca": "Rochas",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "Sweater medio cierre",
+   "url": "https://rochasshop.com.ar/shop/ps/ps_casualwear/ps_sweaters/sweater-medio-cierre-2",
+   "imagen": "https://rochasshop.com.ar/wp-content/uploads/2025/03/307007NEG-foto-5-5-scaled.webp",
+   "categoria": "buzo",
+   "precio": 199990,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     10.9,
+     0.1,
+     -1.7
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Punto inglés negro con cuello volcado y medio cierre: abre el escote y el tejido con cuerpo marca la línea del hombro."
+   }
+  },
+  {
+   "marca": "Cross Clothing",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Remera – Metalic",
+   "url": "https://crossclothing.com.ar/shop/remeras/remera-metalic",
+   "imagen": "https://crossclothing.com.ar/wp-content/uploads/2026/09/71d62793-4344-4fcc-9abf-9dcb7336c4e2.jpg",
+   "categoria": "remera",
+   "precio": 54000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     10.2,
+     0.1,
+     -1.5
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Negro lavado con logo gótico en celeste metalizado; boxy de largo corto que termina en cadera alta y deja ver el tiro."
+   }
+  },
+  {
+   "marca": "Francuir",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Tapado Thompson Corrosion Brown",
+   "url": "https://francuir.com.ar/productos/tapado-new-thompson",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/100/354/products/img_7808-068c13d90952f91a0917171852164449-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 2300000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     10.2,
+     0.1,
+     -1.7
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Cuero casi negro con cantos envejecidos, hombro acolchado y cinturón: cruzado que arma la línea del hombro y marca la cintura."
+   }
+  },
+  {
+   "marca": "The Vintage Hole",
+   "origen": "afin",
+   "eje": "vintage",
+   "nombre": "BLAZER VELVET ETIQUETA NEGRA (T.XL)",
+   "url": "https://www.thevintagehole.com/productos/blazer-velvet-negro-etiqueta-negra-be6g1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/523/735/products/3a28361e-52a5-44ba-b251-ef7f4d7e1233-6b996f13357ffb253817761946511435-1024-1024.webp",
+   "categoria": "saco",
+   "precio": 90000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     19.1,
+     3.8,
+     -6.4
+    ],
+    "tono": "#312E39",
+    "familia": "Violetas y magentas",
+    "de": 0.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#312E39",
+    "por_que": "Terciopelo en negro violáceo, solapa de muesca y dos botones: sastrería vintage con hombro armado y una textura que suma gesto."
+   }
+  },
+  {
+   "marca": "Cara Cruz Jeans",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "Remera Disco",
+   "url": "https://caracruzjeans.com/productos/remera-disco",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/003/725/912/products/1-f90c077f610d568eae17926899623488-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 46489,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     11.3,
+     0.2,
+     -1.9
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Negro con estampa de disco y tipografía en crudo en la espalda: guiño de vinilo city pop, largo que corta en cadera alta."
+   }
+  },
+  {
+   "marca": "Outfix",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "Pantalon Jean Jogger | Cross | T.46",
+   "url": "https://outfix.com.ar/productos/pantalon-jean-jogger-cross",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/972/408/products/web-1-42ff47c4325d25e88617843915253647-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 49999,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     0.8,
+     0.0,
+     -0.0
+    ],
+    "tono": "#000000",
+    "familia": "Neutros fríos",
+    "de": 0.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 2,
+    "tono": "#000000",
+    "por_que": "Denim negro lavado con cruces estampadas en gris y puño en tobillo: volumen tipo babucha en tono de base, para noche o día libre."
+   }
+  },
+  {
+   "marca": "Luxo",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Remera Limón [ Nevado ]",
+   "url": "https://luxo.com.ar/productos/remera-limon-nevado-v61q3",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/188/770/products/03-6-124077a5a25624c64317809294075370-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 29900,
+   "talle_txt": "T. L: 8 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     14.7,
+     -1.3,
+     -4.2
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 0.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Foto con modelo mujer; remera oversize que pasa la mitad de la nalga.",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#202529",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "RAMÍREZ",
+   "origen": "afin",
+   "eje": "japones",
+   "nombre": "MINI JACKET BLACK DENIM",
+   "url": "https://pabloramirez.com.ar/productos/mini-jacket-black-denim",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/244/361/products/mini-jacket-black-frente-zoom1-6858db92dc2049337416824500878948-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 144000,
+   "talle_txt": "T. único: 3 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     11.0,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer y el corte cropped con manga globo es claramente femenino.",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Negro Oscuro",
+   "origen": "afin",
+   "eje": "japones",
+   "nombre": "Pantalón de Lino Arid",
+   "url": "https://www.negrooscuro.com/productos/pantalon-arid",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/680/925/products/lino-negro-detalle-14639597fd24c7215917975332676726-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 59000,
+   "talle_txt": "T. L: 5 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     10.5,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Lino negro con textura visible, cintura con jareta a la altura natural y pierna wide: volumen de puente con tiro medio que alarga la pierna."
+   }
+  },
+  {
+   "marca": "Giesso",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "SACO ALADDIN (NEGRO)",
+   "url": "https://giesso.com.ar/productos/saco-aladdin-negro-10bpc",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/116/549/products/saco-aladdin-5-40f2b4da58cba258e017932978647484-1024-1024.webp",
+   "categoria": "saco",
+   "precio": 347200,
+   "talle_txt": "T. 3: 28 u.",
+   "talle_obj": "3",
+   "color": {
+    "lab": [
+     10.8,
+     0.5,
+     -1.3
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Negro de lino con cuello abierto y manga corta con vuelta: sastrería con gesto de camisa japonesa, para usar abierto sobre base oscura."
+   }
+  },
+  {
+   "marca": "Toche",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "SACO SPORT SLIM FIT 2 BOTONES SPANDEX",
+   "url": "https://toche.com.ar/producto/saco-sport-slim-fit-2-botones-spandex",
+   "imagen": "https://toche.com.ar/wp-content/uploads/2026/08/03-3216-9_w.jpg",
+   "categoria": "saco",
+   "precio": 249900,
+   "talle_txt": "44",
+   "talle_obj": "44",
+   "color": {
+    "lab": [
+     11.1,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Gabardina negra con spandex, hombro definido y solapa de muesca con ojal en celeste: sastrería base que marca la línea del hombro."
+   }
+  },
+  {
+   "marca": "Colantuono",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "ZAPATILLA PORTO",
+   "url": "https://colantuono.com.ar/productos/zapatilla-porto-blanca-1u03j",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/252/599/products/_lr09439-647fb10c674dedb89517806246419157-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 168000,
+   "talle_txt": "42: 1 u. · 43: 1 u.",
+   "talle_obj": "42,43",
+   "color": {
+    "lab": [
+     98.7,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 0.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#FFFFFF",
+    "por_que": "Cuero blanco óptico con suela de goma cosida y algo de cuerpo: base limpia para el B4 que acompaña sastrería y denim."
+   }
+  },
+  {
+   "marca": "Midway",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "BOLSO GATHER NEGRO",
+   "url": "https://www.midway.com.ar/productos/bolso-gather-k4qug",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/596/994/products/bolso-gather-99-4-ec069d9c1b2616f90417884519677543-1024-1024.png",
+   "categoria": "accesorio",
+   "precio": 44200,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     10.9,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Nylon negro con dos fruncidos de cordón regulable: un utilitario de línea japonesa que suma textura sin salir del neutro."
+   }
+  },
+  {
+   "marca": "Sinless by MCH",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "Bermuda Mom Black JR",
+   "url": "https://sinlessbymch.com.ar/productos/bermuda-mom-black1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/163/417/products/son08688-72623258daeb87cb5517094383013117-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 13500,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     10.3,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Prenda infantil (línea JR, modelo niño): no corresponde a talle adulto.",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Wayfarer",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Remera Textura Waffle Negro",
+   "url": "https://www.wayfarerarg.com/productos/remera-waffle-negro1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/639/736/products/hf_20260619_000656_a532e790-d9a8-499d-b3b0-3167a040f721-deb98b4ad212bb5bc017818280219388-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 59990,
+   "talle_txt": "T. L: 1 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     9.9,
+     0.3,
+     -0.9
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Negro carbón en waffle: textura que saca al básico del liso, con largo que corta en cadera alta. Manga ranglan, mejor bajo saco."
+   }
+  },
+  {
+   "marca": "Vieja Scul",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Remera Oversize Circle VS",
+   "url": "https://www.viejascul.com.ar/productos/remera-oversize-circle-vs-wqsur",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/003/024/577/products/modelo-hombre-cerca-1-d37a757a082a8a1f5517901771145717-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 41600,
+   "talle_txt": "T. L: 9 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     11.3,
+     0.5,
+     -1.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Negro carbón de algodón pesado, corte boxy que termina en cadera alta: base oscura con volumen arriba y un logo mínimo."
+   }
+  },
+  {
+   "marca": "Fiera",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Remera Boxy Offline",
+   "url": "https://fiera.ar/productos/remera-boxy-offline-1q7vi",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/295/658/products/boxing-offline-negra_0240-0e9229ebce50b520dd17900025343476-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 36400,
+   "talle_txt": "T. L: 3 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     15.1,
+     -1.4,
+     -2.7
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 0.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#202529",
+    "por_que": "Negro con poema tipográfico en azul y corte boxy que termina en cadera alta: base oscura con un gesto de texto."
+   }
+  },
+  {
+   "marca": "Giorgio Redaelli",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "Francia Interno Rayado",
+   "url": "https://www.giorgioredaelli.com.ar/producto/francia-interno-rayado",
+   "imagen": "https://www.giorgioredaelli.com.ar/wp-content/uploads/2023/07/ChatGPT-Image-18-ago-2026-15_14_57.png",
+   "categoria": "camisa",
+   "precio": 95920,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     31.9,
+     24.9,
+     -58.8
+    ],
+    "tono": "#0045AC",
+    "familia": "Azules",
+    "de": 0.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#0045AC",
+    "por_que": "Azul rey frío de tu paleta con cuello francés y vista interna rayada en blanco: camisa de base con un gesto que aparece al abrir el cuello."
+   }
+  },
+  {
+   "marca": "Mojo Jeans",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "REMERA CHESTER LISA",
+   "url": "https://www.mojojeans.com.ar/productos/remera-chester-lisa",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/431/825/products/chatgpt-image-jun-26-2026-03_04_37-pm-34d8798d0f388f523317824971790101-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 5500,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     10.6,
+     0.5,
+     -0.9
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Básico liso negro sin nada que aportar, con hombro caído y un largo que pasa la cadera alta.",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "La Kilo Vintage",
+   "origen": "afin",
+   "eje": "vintage",
+   "nombre": "Remera volados",
+   "url": "https://www.lakilovintage.com.ar/producto/remera-volados",
+   "imagen": "https://www.lakilovintage.com.ar/wp-content/uploads/2026/08/R242-ghost.webp",
+   "categoria": "remera",
+   "precio": null,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     11.1,
+     0.6,
+     -1.9
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Corte claramente femenino: escote redondo amplio, volados escalonados y ruedo en A de blusa de mujer.",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "JIN'S DENIM",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "Bermuda Super Baggy SEUL Stone matizado",
+   "url": "https://www.jinsdenim.com.ar/productos/bermuda-super-baggy-seul-stone-cuium",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/001/601/409/products/111-f5df3fb52986ea467817652911378911-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 27685,
+   "talle_txt": "44",
+   "talle_obj": "44",
+   "color": {
+    "lab": [
+     55.1,
+     -3.1,
+     -0.4
+    ],
+    "tono": "#7C8685",
+    "familia": "Neutros fríos",
+    "de": 1.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 2,
+    "tono": "#7C8685",
+    "por_que": "Denim stone de lavado vintage gris azulado, tiro medio y pierna super baggy con ruedo desflecado: volumen de día libre."
+   }
+  },
+  {
+   "marca": "FL Indumentaria",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "JEAN BAGGY FIRE 2.0 (Óxido Oscuro)",
+   "url": "https://flindumentaria.ar/productos/jean-baggy-fire-2-0-oxido-oscuro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/997/328/products/img_8948-82c3bd0d06c7de3b2217532786112873-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 73500,
+   "talle_txt": "44: 1 u.",
+   "talle_obj": "44",
+   "color": {
+    "lab": [
+     11.8,
+     0.5,
+     -1.3
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Negro lavado con llamas tribales en gris y pierna baggy de tiro medio: volumen de expresión sobre una base oscura de tu paleta."
+   }
+  },
+  {
+   "marca": "Fresh Store",
+   "origen": "afin",
+   "eje": "vintage",
+   "nombre": "Hoodie Puma Send Good Energy 2021",
+   "url": "https://www.freshstore.ar/productos/hoodie-puma-send-good-energy-2021-1g4ff",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/048/003/products/1005475417-fde28122215a62323017945247202273-1024-1024.webp",
+   "categoria": "buzo",
+   "precio": 60000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     76.7,
+     -3.6,
+     -0.6
+    ],
+    "tono": "#B9C3C2",
+    "familia": "Neutros fríos",
+    "de": 1.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Menta pastel apagado con estampa retro en naranja y mostaza cálidos, fuera del invierno profundo; hoodie holgado de hombro caído.",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#EEF8F7",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Britches",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "PANTALON WILL (1426509800)",
+   "url": "https://www.britches.com.ar/productos/pantalon-will-1426509800-t13z5",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/114/498/products/18265098001001-1ec28d75075caecee517960441267204-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 66750,
+   "talle_txt": "44: 1 u.",
+   "talle_obj": "44",
+   "color": {
+    "lab": [
+     15.4,
+     -0.7,
+     -2.6
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 1.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Negro liso de cinco bolsillos, tiro medio y pierna recta con leve afinamiento: base oscura que sostiene cualquier B1 con presencia."
+   }
+  },
+  {
+   "marca": "Cavaliery",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "CHOMBA HACHE",
+   "url": "https://www.cavaliery.com.ar/productos/chomba-hache-11kne",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/792/594/products/5-e76c6e9e5cac9d5e6417964180485052-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 38000,
+   "talle_txt": "T. L: 24 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     9.6,
+     -0.4,
+     -1.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Negro en tejido texturado con cuello abierto sin botones: abre el rostro y el largo corta en cadera alta, base con algo más que el liso."
+   }
+  },
+  {
+   "marca": "Guilty Berlin",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Camisa Tom color Crow",
+   "url": "https://guiltyberlin.ar/productos/camisa-tom-color-crow",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/222/533/products/fullsizerender-107-8de500b3bdfb76e3f117424282821206-1024-1024.webp",
+   "categoria": "camisa",
+   "precio": 88000,
+   "talle_txt": "T. L: 3 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     12.1,
+     -0.4,
+     -1.9
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Negro cuervo en tejido texturado de relieve vertical, cuello camp abierto que despeja el rostro: base oscura con un gesto de materia."
+   }
+  },
+  {
+   "marca": "DM Por Demás",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "TAPADO ROBI MARINO",
+   "url": "https://www.dmpordemas.com/productos/tapado-robi-marino",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/043/720/products/3u1a76061-959ebb2208bf19922416733856563770-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 890000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     18.0,
+     3.8,
+     -6.8
+    ],
+    "tono": "#312E39",
+    "familia": "Violetas y magentas",
+    "de": 1.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Foto con modelo mujer y corte claramente femenino: entallado marcado y volados en bolsillos.",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#001B6C",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Narrow Jeans",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "HAND RAW REG TEE - 01025-252",
+   "url": "https://www.narrowjeans.com.ar/productos/remera_escote_redondo_regular_de_algodon_con_estampa_en_delantero_mano_esqueleto_algodon",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/552/353/products/remera_escote_redondo_regular_de_algodon_con_estampa_en_delantero_mano_esqueleto_algodon04-4b259cd3e40dd0f65717563041585128-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 19900,
+   "talle_txt": "T. L: 6 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     9.2,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Estampa de marca de papel de armar en naranja cálido, ajena a su universo; el resto es una remera negra básica.",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Frères",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Pulsera de Acero - Light",
+   "url": "https://freres.ar/products/pulsera-de-acero-light",
+   "imagen": "https://cdn.shopify.com/s/files/1/0717/2849/6872/files/pulsera-acero-light-v2.jpg?v=1790025150",
+   "categoria": "accesorio",
+   "precio": 30000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     97.9,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 1.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#BAC5CB",
+    "por_que": "Acero pulido de brillo frío y eslabón cubano fino: un gesto metálico en la muñeca que acompaña los neutros fríos de tu paleta."
+   }
+  },
+  {
+   "marca": "NXBO",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Pantalon Cargo Cyber 2.0",
+   "url": "https://nxbo.com.ar/productos/pantalon-cargo-cyber-2-0",
+   "imagen": "https://nxbo.com.ar/wp-content/uploads/2026/11/Enemy-112.jpg",
+   "categoria": "pantalon",
+   "precio": 215000,
+   "talle_txt": "44",
+   "talle_obj": "44",
+   "color": {
+    "lab": [
+     12.5,
+     0.0,
+     -1.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Gabardina técnica negra con cinturón en tiro medio y pierna amplia cerrada en tobillo: volumen cyber de anime para la noche."
+   }
+  },
+  {
+   "marca": "Luz Ballestero",
+   "origen": "afin",
+   "eje": "japones",
+   "nombre": "JEAN DESHIELO [NEGRO]",
+   "url": "https://www.luzballestero.com/productos/Jean-Deshielo-Negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/123/643/products/jean-deshielo-negro-top-rahue-negro-10-f3b49f69b40b7352d117932840573361-1024-1024.jpg",
+   "categoria": "pantalon",
+   "precio": 210000,
+   "talle_txt": "T. L: 7 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     12.6,
+     0.3,
+     -2.1
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Denim negro con recortes curvos en la trasera y tiro alto: pierna amplia que sube la cintura, con un gesto de forma sobre una base oscura."
+   }
+  },
+  {
+   "marca": "Chris Ever",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Lia´s Jacket",
+   "url": "https://www.chrisever.com.ar/productos/lias-jacket",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/252/637/products/img_6302_jpg-cd411ed00f9208f03416982473601984-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 115000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     14.1,
+     -0.3,
+     -2.7
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 1.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Corte femenino: biker cropped con costuras princesa entalladas en el busto y nombre de modelo de mujer.",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "MORRAL BOSTON",
+   "url": "https://www.mymcueros.com.ar/productos/morral-boston",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/image_b9eafe58-e30c-4228-8d79-0eeb1830c08c-3a819f56a088adc11717208176540477-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 180000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     13.4,
+     -0.4,
+     -2.8
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 1.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#202529",
+    "por_que": "Cuero graneado negro con doble cierre frontal: morral compacto que cae en cadera alta y suma cuero de inversión a la base."
+   }
+  },
+  {
+   "marca": "Cletas",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Bota Cheston Travis de cuero unisex, con elásticos",
+   "url": "https://www.cletas.ar/productos/bota-cheston-travis-unisex",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/003/906/635/products/chatgpt-image-29-abr-2026-03_50_18-p-m-d041fe806f3dc1c71417774886928493-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 225000,
+   "talle_txt": "43: 1 u.",
+   "talle_obj": "42,43",
+   "color": {
+    "lab": [
+     9.1,
+     0.5,
+     -1.2
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Cuero negro liso con elásticos laterales y suela gruesa de costura amarilla: presencia en el pie que sostiene el volumen de arriba."
+   }
+  },
+  {
+   "marca": "Murucuya Calzados",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Borcego Mick Blanco (35-44)",
+   "url": "https://www.murucuyacalzados.com/productos/borcego-harvey-35-44",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/382/177/products/img_8524-c7de7ad1a3414952b017089580585272-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 120000,
+   "talle_txt": "42 · 43",
+   "talle_obj": "42,43",
+   "color": {
+    "lab": [
+     80.4,
+     -2.0,
+     -3.9
+    ],
+    "tono": "#BAC5CB",
+    "familia": "Neutros fríos",
+    "de": 1.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 1,
+    "tono": "#FFFFFF",
+    "por_que": "Blanco frío con suela dentada negra de plataforma y cordón negro: borcego con presencia y el contraste alto del invierno profundo."
+   }
+  },
+  {
+   "marca": "Resuelto",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "BUZO BROUSER CELESTE",
+   "url": "https://resuelto.com.ar/productos/buzo-brouser-celeste",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/981/951/products/resuelto141_1562-50f9d12cd2dcd999d917685822854538-1024-1024.webp",
+   "categoria": "buzo",
+   "precio": 75000,
+   "talle_txt": "T. L: 2 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     78.6,
+     -1.8,
+     -5.2
+    ],
+    "tono": "#BAC5CB",
+    "familia": "Neutros fríos",
+    "de": 1.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Buzo básico con logo chico, hombro caído y largo que pasa la cadera alta; no suma al sistema.",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#BAC5CB",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Bodacious Clothing",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "REMERA SEA CODE",
+   "url": "https://www.bodaciousclothing.com/productos/remera-sea-code",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/100/240/products/dsc04680-1691fe49b318d8e0a117777489859558-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 16700,
+   "talle_txt": "T. L: 1 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     12.5,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Negro con una línea de íconos en celeste #4FA2D4 a la altura del pecho: base oscura con un gesto chico de color de tu paleta."
+   }
+  },
+  {
+   "marca": "Varonil Sastrería",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "BUZO BASIC",
+   "url": "https://varonilhombres.com.ar/productos/buzo-basic",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/004/600/346/products/buzo-basic-negro-1-min-da5fd07dd63f17281417159569781765-1024-1024.webp",
+   "categoria": "buzo",
+   "precio": 40000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     9.9,
+     -0.7,
+     -0.8
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Negro carbón en frisa liviana con triángulo en el escote y ruedo con puño que corta en cadera alta: base limpia para capas."
+   }
+  },
+  {
+   "marca": "Catriel Buenos Aires",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "CAMPERA CUERO MARK BLACK",
+   "url": "https://catrielbuenosaires.com/productos/mark-black",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/788/658/products/3-6d6fcf0bee5cf8ee3317597727446698-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 445500,
+   "talle_txt": "T. L: 2 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     9.2,
+     -0.1,
+     -2.6
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Cuero negro con cuello mao bajo, costura al hueso y bandas en la manga: hombro definido y largo que corta en cadera."
+   }
+  },
+  {
+   "marca": "Dorian",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Zapatillas Bologna Blanco",
+   "url": "https://dorianargentina.com/zapatillas-bologna",
+   "imagen": "https://dorianargentina.com/wp-content/uploads/2025/09/Dorian-Bologna-blanco_2.jpg",
+   "categoria": "calzado",
+   "precio": 275000,
+   "talle_txt": "43",
+   "talle_obj": "42,43",
+   "color": {
+    "lab": [
+     97.6,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 1.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#FFFFFF",
+    "por_que": "Cuero blanco óptico de línea limpia y cupsole cosida: base de alto contraste que aclara el pie bajo denim oscuro o sastrería."
+   }
+  },
+  {
+   "marca": "King of the Kongo",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Tote Bag Verified Black",
+   "url": "https://kingofthekongo.com.ar/productos/tote-bag-verified-black-jwbc0",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/219/431/products/fe03f169-91eb-4ead-84ee-4e12f3fa3bbd-0cbb9654e2581903c217932817967970-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 89990,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     10.3,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Lona negra con lavado tipo denim y costura tono sobre tono: tote de base que acompaña el día de clase sin competir con nada."
+   }
+  },
+  {
+   "marca": "Garçon García",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "CINTURON COBRA - CAMEL",
+   "url": "https://garcongarcia.com.ar/productos/cinturon-cobra-1ywtk",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/091/524/products/cinturon_cobra-1b1c32b52a806fdd4b17948540672302-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 80410,
+   "talle_txt": "T. único: 14 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     11.3,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "El cinturón es camel cálido, fuera de la paleta; el negro medido es del pantalón.",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#581C00",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Mixtos",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Remera Miles",
+   "url": "https://hellomixtos.com/producto/remera-miles",
+   "imagen": "https://hellomixtos.com/wp-content/uploads/2024/05/MIXTOS100544-scaled.webp",
+   "categoria": "remera",
+   "precio": 19000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     11.3,
+     0.6,
+     -2.9
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Remera promocional de la marca: estampa verde lima neón fuera de paleta y talle único holgado, sin aporte al sistema.",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Brüder",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Balloon Jogging black FW26",
+   "url": "https://www.bruderstreetwear.com.ar/productos/jogging-black-fw26-1pwoj",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/633/018/products/jogging-negro-7dfe3557f57546d34617793774949963-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 58999,
+   "talle_txt": "T. 3: 5 u.",
+   "talle_obj": "3",
+   "color": {
+    "lab": [
+     11.3,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Frisa negra en corte balloon con recortes curvos y estrellas bordadas: volumen tipo babucha con cintura alta elástica."
+   }
+  },
+  {
+   "marca": "Kabrakuervo",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "CAMPERA INTERFERENCE (SOLO ONLINE)",
+   "url": "https://kabrakuervo.com/productos/campera-interference",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/358/245/products/inter-ac3617f8c1752388b017815809605067-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 85500,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     11.3,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Negro con vivos blancos curvos que dibujan el torso; el ruedo de ribb corta en cadera alta. Base urbana con un gesto gráfico."
+   }
+  },
+  {
+   "marca": "TEOD",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "ELEVEN TEE",
+   "url": "https://www.teod.com.ar/productos/eleven-tee",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/003/078/403/products/35-5fd1b0c1709246449c17488755398234-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 25000,
+   "talle_txt": "T. L: 2 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     11.3,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Negro con estampa roja al pecho y en el puño: manga larga de base oscura con un acento de rojo vivo que la saca de lo básico."
+   }
+  },
+  {
+   "marca": "Bomba Project",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "REMERA NEGRA - REFRESH",
+   "url": "https://www.bombaproject.com.ar/productos/remera-negra-refresh-1rnly",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/594/095/products/tn-remes-atras3-b22e407e765753919f17600353194191-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 65000,
+   "talle_txt": "T. L: 24 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     10.8,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Negro con estampa de lata roja y flores en violeta y blanco: corte boxy que termina en cadera alta, pieza de día libre."
+   }
+  },
+  {
+   "marca": "Zafiro Tienda",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Mochila Delsey Legere",
+   "url": "https://zafirotienda.com.ar/productos/mochila-delsey-legere",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/004/139/867/products/89439bc2623e1503911d1da46a71-d335af380ce33e3c3e17070979606359-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 208500,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     38.5,
+     57.8,
+     23.4
+    ],
+    "tono": "#AC1639",
+    "familia": "Rojos y vinos",
+    "de": 1.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#AC1639",
+    "por_que": "Nylon rojo carmín con apliques al tono y asas cortas: acento de color de tu paleta que levanta un conjunto neutro."
+   }
+  },
+  {
+   "marca": "Cerro Club Original",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Zapato de Vestir Turín Combinado con Cuero de Cabra Negro",
+   "url": "https://www.cerrocluboriginal.com.ar/productos/zapato-de-vestir-turin-combinado-con-cuero-de-cabra-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/003/088/606/products/101-31-1b79a010becf5184d316821142440011-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 230000,
+   "talle_txt": "42: 3 u. · 43: 7 u.",
+   "talle_obj": "42,43",
+   "color": {
+    "lab": [
+     20.4,
+     5.0,
+     -8.3
+    ],
+    "tono": "#312E39",
+    "familia": "Violetas y magentas",
+    "de": 1.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#000000",
+    "por_que": "Negro en cuero liso con capellada de cabra granulada y puntera recta: un derby de sastrería con textura y canto de suela visible."
+   }
+  },
+  {
+   "marca": "Shaka Cmmnty",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "BROKEN WORKWEAR JACKET",
+   "url": "https://sh-aka.com.ar/productos/broken-workwear-jacket-1ft6j",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/708/518/products/campe-actualizada-0de7b332974d87ef8017810653919580-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 200000,
+   "talle_txt": "T. L: 4 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     11.3,
+     0.0,
+     0.5
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Lona negra lavada con cuello de corderoy y bordados <3: workwear corto que termina en cadera alta, con rotura y pespunte como gesto."
+   }
+  },
+  {
+   "marca": "Tienda Fuego",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Remera Alf Born in Melmac",
+   "url": "https://www.tiendafuego.com.ar/productos/remera-alf-born-in-melmac-11oy6",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/113/599/products/d62381b4-cf7f-45e9-a448-9cc02ddc300e-3f79da785e517fd7e317977079472311-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 39900,
+   "talle_txt": "T. L: 4 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     13.2,
+     0.3,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Base negra con estampa ochentera de Alf sobre círculo violeta profundo: una referencia pop para el día libre."
+   }
+  },
+  {
+   "marca": "Sastrería Windsor",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "Pantalón gabardina chino",
+   "url": "https://www.sastreriawindsor.com.ar/productos/pantalon-gabardina-doble-peach",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/165/367/products/chatgpt-image-12-jul-2026-12_18_50-p-m-3-ee7e6b5effd09ea9df17838695569806-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 189000,
+   "talle_txt": "44: 3 u.",
+   "talle_obj": "44",
+   "color": {
+    "lab": [
+     18.9,
+     2.4,
+     -6.5
+    ],
+    "tono": "#312E39",
+    "familia": "Violetas y magentas",
+    "de": 2.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#312E39",
+    "por_que": "Gabardina azul noche profundo con bolsillo de vivo abotonado y presillas: chino de sastrería que funciona como base oscura de clase."
+   }
+  },
+  {
+   "marca": "Cueros Mi Campo",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Camisa cuero vacuno OVERSIZE BLACK",
+   "url": "https://www.cuerosmicampo.com.ar/productos/camisa-oversize-black",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/210/880/products/20-2a944db4a75090e3ea17437787127709-1024-1024.webp",
+   "categoria": "camisa",
+   "precio": 411300,
+   "talle_txt": "T. L: 1 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     8.2,
+     -0.9,
+     -1.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer; además es oversize, de hombro caído y largo que pasa la cadera.",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "CARDIGAN CHOMBA RAYADO",
+   "url": "https://www.limaydenim.com/productos/cardigan-chomba-rayado",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/cardigan-rayado3-8ed7f40ef16e73ec7217793956993383-1024-1024.webp",
+   "categoria": "buzo",
+   "precio": 72000,
+   "talle_txt": "T. 3: 2 u.",
+   "talle_obj": "3",
+   "color": {
+    "lab": [
+     23.7,
+     40.7,
+     7.2
+    ],
+    "tono": "#6E192C",
+    "familia": "Rojos y vinos",
+    "de": 2.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer; no se puede confirmar el corte de hombre.",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#BE1B3A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Qiú Urbano",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Campera Like",
+   "url": "https://qiuurbano.com.ar/productos/campera-like-copia-1tslt",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/089/209/products/28-f7c5fb72b9e42c374417943552721504-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 260000,
+   "talle_txt": "T. L: 1 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     53.5,
+     63.8,
+     1.1
+    ],
+    "tono": "#D65385",
+    "familia": "Violetas y magentas",
+    "de": 2.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer y el corte es femenino: entallado y corto.",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#D65385",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Mc Shoes",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Cinturon Doble Costura 35 mm (1171)",
+   "url": "https://mcshoes.com.ar/productos/cinturon-doble-costura-35-mm-1171",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/668/651/products/1171-copy-11-ae44b95fbd1f5dba4d16656031428427-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 71100,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     13.7,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Cuero negro con doble costura y hebilla de níquel mate, 35 mm: marca la cintura del tiro alto y cierra la sastrería sin competir."
+   }
+  },
+  {
+   "marca": "Fly55",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "Tapado Columbine",
+   "url": "https://fly55.com.ar/productos/tapado-de-pano-largo-art-5003",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/409/697/products/file_00000000cb0c71f5adc6fbd858869c20-4dfd2a61475bb84eb717737523099238-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 90000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     9.5,
+     1.5,
+     -2.8
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Paño negro carbón con solapa de muesca y hombro con cuerpo: abrigo de sastrería que sostiene la línea del hombro."
+   }
+  },
+  {
+   "marca": "Guido",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Mocasín Simple Suela 4218 Gamuza Negro",
+   "url": "https://zapateriaguido.com/products/mocasin-simple-suela-4218-gamuza-negro",
+   "imagen": "https://cdn.shopify.com/s/files/1/0684/5752/9629/files/4218GZN-NEGROVI_WEB-1.jpg?v=1779124472",
+   "categoria": "calzado",
+   "precio": 320500,
+   "talle_txt": "42 · 43",
+   "talle_obj": "42,43",
+   "color": {
+    "lab": [
+     13.9,
+     0.5,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Gamuza negra con antifaz de cuero liso: un clásico con contraste de texturas. Suela fina, ideal para dejar que las medias sean el foco."
+   }
+  },
+  {
+   "marca": "Benjamin BsAs",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Trench Sienna",
+   "url": "https://www.benjaminbsas.com.ar/productos/trench-sienna",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/872/360/products/b_46000-92603d2496faf5743317169912811444-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 792000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     15.5,
+     -1.6,
+     -0.6
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 2.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer; prenda de línea femenina.",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#000000",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Honoré Japón",
+   "origen": "afin",
+   "eje": "japones",
+   "nombre": "SACO ECUADOR",
+   "url": "https://www.honorejapon.com.ar/productos/saco-ecuador-sastrero",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/453/266/products/honore-aw2628942-83da1ad29478c3448a17944847794418-1024-1024.webp",
+   "categoria": "saco",
+   "precio": 650000,
+   "talle_txt": "T. único: 5 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     11.9,
+     0.7,
+     1.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Negro con hombro marcado, cuello camisero en punta y ruedo curvo cruzado: sastrería japonesa con un quiebre de forma."
+   }
+  },
+  {
+   "marca": "Alma Cueros",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Bandolera de Cuero Vacuno",
+   "url": "https://almacueros.com.ar/productos/bandolera-de-cuero-vacuno",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/484/916/products/diseno-sin-titulo-31-f91b9926c2eb42e25f16715383255094-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 52900,
+   "talle_txt": "T. único: 993 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     18.9,
+     2.5,
+     -3.7
+    ],
+    "tono": "#312E39",
+    "familia": "Violetas y magentas",
+    "de": 2.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#000000",
+    "por_que": "Cuero vacuno negro granulado con tachas en esquina: cuero de inversión con un gesto rocker. Cruza el torso y marca la cadera alta."
+   }
+  },
+  {
+   "marca": "Rock Jeans",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "SHORT SEUL NEGRO",
+   "url": "https://www.rockandjeans.com.ar/productos/short-limon-negro-1msk0",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/027/515/products/shorts-de-mezclilla-negra-sobre-concreto-1498a37e7cff45e1bd17933897952973-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 30000,
+   "talle_txt": "44: 2 u.",
+   "talle_obj": "44",
+   "color": {
+    "lab": [
+     8.0,
+     1.3,
+     -3.2
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Short de corte femenino: tiro corto, pierna mínima y ruedo deshilachado tipo hot pant.",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Bourbon Store",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Zapatillas Jax Cuero Ecológico",
+   "url": "https://www.bourbonstore.com.ar/productos/Jax-Cuero-Eco",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/737/788/products/zapatilla-jax-ecocuero-blanco-principal-319ea3245f783db25017732406828032-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 78000,
+   "talle_txt": "42 · 43",
+   "talle_obj": "42,43",
+   "color": {
+    "lab": [
+     94.8,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 3.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Básico de suela fina y baja, sin la presencia que pide el B4; cuero ecológico.",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#FFFFFF",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "PURS",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Campera Jorge",
+   "url": "https://purscuero.com.ar/productos/campera-jorge3",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/352/023/products/img_2208-34d5337ef36734991217518397912981-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 443099,
+   "talle_txt": "T. L: 1 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     18.7,
+     -0.7,
+     -2.6
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 3.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#000000",
+    "por_que": "Cuero negro con acolchado horizontal en hombro y manga: suma volumen arriba y define la línea. Cuello mao con broche, abierto al rostro."
+   }
+  },
+  {
+   "marca": "Sir Fausto",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Mochila Brooklyn",
+   "url": "https://www.sirfausto.ar/productos/mochila-brooklyn",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/277/146/products/dsc00005-d336e8ee213bb61b3817549342713629-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 270000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     12.5,
+     -1.4,
+     1.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 3.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Cuero negro liso con cierre oculto y bolsillo frontal: pieza de inversión sobria que acompaña la sastrería sin competir."
+   }
+  },
+  {
+   "marca": "Guns Leather",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Camisaco de Cuero con Botón",
+   "url": "https://www.gunsleather.com.ar/productos/camisaco-de-cuero-con-boton-1cs65",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/006/760/725/products/screenshot_20260906-142504-meta-ai-8fb5df4b2abc73485417914965869835-1024-1024.webp",
+   "categoria": "camisa",
+   "precio": 385000,
+   "talle_txt": "T. L: 10 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     17.6,
+     0.6,
+     -5.0
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 3.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#000000",
+    "por_que": "Cuero negro de inversión con cuello camisero, canesú y bolsillo con tapa: camisaco que corta en cadera y suma peso sin ruido."
+   }
+  },
+  {
+   "marca": "Il Ballo Atelier",
+   "origen": "afin",
+   "eje": "japones",
+   "nombre": "GAWAIN - Campera con capucha de diseño",
+   "url": "https://ilballoatelier.com.ar/productos/gawain-campera-con-capucha-de-diseno",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/001/641/699/products/3-519048b8d7a5951fa616482199084693-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 136100,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     11.4,
+     0.8,
+     2.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 3.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Largo asimétrico que pasa la mitad de la nalga, hombro de frisa sin estructura y capucha alta cerrada que estira la línea.",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Renno Calzados",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Cinturón de Vestir",
+   "url": "https://www.rennocalzados.com.ar/productos/cinturonvestir",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/248/228/products/cinturon-vestir-chocolate-renno-04b15fdbeb1a6b83af16993028256866-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 59900,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     28.1,
+     6.5,
+     4.4
+    ],
+    "tono": "#312E39",
+    "familia": "Violetas y magentas",
+    "de": 11.2
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#581C00",
+    "por_que": "Cuero chocolate oscuro con pespunte y hebilla de níquel mate: marca la cintura sobre el tiro medio, como base de sastrería."
+   }
+  },
+  {
+   "marca": "Panni Margot",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Tapado Kimono Akita brushed Fuji",
+   "url": "https://pannimargot.com/productos/tapado-kimono-akita-brushed-fuji-xmtyc",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/004/814/798/products/_v8a0733-9d541c04835c253d6517930448057471-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 434340,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     98.7,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 0.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Paño negro cepillado con Fuji en petróleo y sakura pintados a mano: kimono literal, con obi que marca la cintura sobre el abrigo."
+   }
+  },
+  {
+   "marca": "Juan Perez",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "NIKE  Zapatillas  Negro  Talle 44,5",
+   "url": "https://juanperez.com.ar/products/nike-zapatillas-negro-talle-445-4b20",
+   "imagen": "https://cdn.shopify.com/s/files/1/0555/2537/6301/files/5730428_282_29.jpg?v=1775427471",
+   "categoria": "calzado",
+   "precio": 255000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     13.4,
+     -1.1,
+     -3.5
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 0.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 1,
+    "tono": "#000000",
+    "por_que": "Malla y nobuk negros con swoosh plateado y cámara de aire visible: runner dosmilero con suela de cuerpo que ancla el B4."
+   }
+  },
+  {
+   "marca": "Terrible Enfant",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "CINTURÓN NOBUCK NEGRO",
+   "url": "https://terribleenfant.com/producto/cinturon-nobuck-negro",
+   "imagen": "https://terribleenfant.com/wp-content/uploads/2024/06/CINTURON-NOBUCK-NEGRO.jpg",
+   "categoria": "accesorio",
+   "precio": 85850,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     11.7,
+     1.5,
+     -0.2
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#000000",
+    "por_que": "Nobuck negro con hebilla de acero satinado: marca la cintura en el tiro medio o alto y acompaña la sastrería sin competir."
+   }
+  },
+  {
+   "marca": "MMartinez",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Zuecos Clog Negro",
+   "url": "https://mmartinez.com.ar/productos/zuecos-clog-negro-14gm7",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/574/296/products/1-4-8d4bcb486b2bd20c0317920758219256-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 170000,
+   "talle_txt": "42: 16 u. · 43: 11 u.",
+   "talle_obj": "42,43",
+   "color": {
+    "lab": [
+     18.0,
+     0.0,
+     -0.0
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 4.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Cuero negro engrasado con hebilla plateada y suela dentada con cuerpo: un clog que da peso al B4 con un gesto distinto al zapato."
+   }
+  },
+  {
+   "marca": "Perramus",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "CHOMBA BELLOQ",
+   "url": "https://www.perramus.com.ar/productos/chomba-belloq-5o6j6",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/069/443/products/tanda_129785_belloq_celeste-0139e038f442e6adad17960645599701-1024-1024.jpg",
+   "categoria": "remera",
+   "precio": 47200,
+   "talle_txt": "T. L: 4 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     62.7,
+     -5.9,
+     -29.8
+    ],
+    "tono": "#5F9DD0",
+    "familia": "Azules",
+    "de": 0.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#001B6C",
+    "por_que": "Franjas anchas en azul noche, celeste frío y blanco con cuello camisero ribeteado: rayado pleno dentro de la paleta, largo a la cadera."
+   }
+  },
+  {
+   "marca": "El Arriero Cueros",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Tapado gamulan largo color crudo | El Arriero Cueros",
+   "url": "https://elarrierocueros.com.ar/productos/gamulan-largo-crudohttps-elarrierocueros-com-ar-productos-gamulan-largo-crudo",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/809/705/products/chatgpt-image-30-jun-2026-04_49_15-p-m-fe5fa01ed732806add17828489951671-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 946000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     99.3,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 0.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Foto con mujer y corte entallado femenino; además el crudo con cuello de corderito beige tira a cálido.",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#FFFFFF",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Astton Buenos Aires",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Zapato Wallabee en Cuero Graneado Blanco",
+   "url": "https://shop.asttonbuenosaires.com/productos/zapato-wallabee-en-cuero-graneado-blanco-1tghs",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/546/472/products/ta28120-img_7541-0e279b133722f2fec217673877432479-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 190000,
+   "talle_txt": "42: 2 u.",
+   "talle_obj": "42,43",
+   "color": {
+    "lab": [
+     80.4,
+     0.6,
+     -4.3
+    ],
+    "tono": "#BAC5CB",
+    "familia": "Neutros fríos",
+    "de": 4.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 1,
+    "tono": "#FFFFFF",
+    "por_que": "Cuero graneado blanco con puntera moc y suela gruesa: calzado con presencia que da un punto de luz a looks oscuros."
+   }
+  },
+  {
+   "marca": "Pasotti",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "CINTURON MOTORS",
+   "url": "https://pasotti.com.ar/productos/cinturon-motors",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/129/822/products/motors1-b35c717882bf155e4c16230673982493-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 40800,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     37.8,
+     -0.2,
+     -0.6
+    ],
+    "tono": "#616B6A",
+    "familia": "Neutros fríos",
+    "de": 7.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Cuero negro con doble hilera de ojales y hebilla plateada: marca la cintura del tiro alto y le suma textura al denim."
+   }
+  },
+  {
+   "marca": "Bullbenny",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Musculosa [ Scroll ] Negro",
+   "url": "https://www.bullbenny.com.ar/productos/musculosa-scroll-negro-rcvj6",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/008/089/products/musculosa-skroll-negro_01-61808cad80086834cc17908841549852-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 65000,
+   "talle_txt": "T. 3: 2 u.",
+   "talle_obj": "3",
+   "color": {
+    "lab": [
+     10.9,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Básico negro con logo que ya abunda; sin manga ni estructura deja el hombro suave sin línea.",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "The Dark King",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Zapatillas Quebec Lisas Blanco TDK",
+   "url": "https://www.thedarkking.com.ar/productos/zapatillas-quebec-lisas-blanco-tdk",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/991/617/products/the-dark-king-111-d203186dfe4dd90a8116412346318214-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 60000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     98.3,
+     -0.3,
+     0.9
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 1.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#FFFFFF",
+    "por_que": "Blanco liso con forro y filete negros, caña media acolchada y suela vulcanizada con cuerpo: base de B4 que suma peso al pie."
+   }
+  },
+  {
+   "marca": "Rochas",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "Traje de baño quick-dry",
+   "url": "https://rochasshop.com.ar/shop/ps/traje-de-bano-quick-dry",
+   "imagen": "https://rochasshop.com.ar/wp-content/uploads/2025/12/SHORT-DE-BANO_708013M-VER_0841.jpg",
+   "categoria": "pantalon",
+   "precio": 79990,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     77.4,
+     -3.3,
+     -0.6
+    ],
+    "tono": "#B9C3C2",
+    "familia": "Neutros fríos",
+    "de": 0.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#B9C3C2",
+    "por_que": "Gris verdoso helado en tela quick-dry, cintura con cordón a tiro medio y pierna recta: base fría para el verano."
+   }
+  },
+  {
+   "marca": "Cross Clothing",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Bermuda – Japan",
+   "url": "https://crossclothing.com.ar/shop/bermudas/bermuda-japan",
+   "imagen": "https://crossclothing.com.ar/wp-content/uploads/2026/09/01bc553c-fecd-489a-b186-635649a4873f.jpg",
+   "categoria": "pantalon",
+   "precio": 68000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     12.5,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Negro con logo gris tono sobre tono: bermuda amplia a tiro medio que lleva el volumen de pierna al registro de día libre."
+   }
+  },
+  {
+   "marca": "Francuir",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Camisa Garage",
+   "url": "https://francuir.com.ar/productos/camisa-garage",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/100/354/products/sesion-sin-titulo27611-b1ea06783ab652efa215850891006355-1024-1024.webp",
+   "categoria": "camisa",
+   "precio": 805000,
+   "talle_txt": "T. L: 1 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     11.0,
+     0.9,
+     -1.3
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Napa negra con parches de banderas a cuadros y puño vuelto en suela: cuero de pista que corta en cadera alta, costura al hueso."
+   }
+  },
+  {
+   "marca": "The Vintage Hole",
+   "origen": "afin",
+   "eje": "vintage",
+   "nombre": "GORRO GRIS",
+   "url": "https://www.thevintagehole.com/productos/gorro-gris-u",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/523/735/products/img_5108-photoroom-34589e4f1600cc187d17913182508624-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 10000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     11.1,
+     0.1,
+     -2.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Gorro liso sin rasgo propio: un básico que no suma al sistema, y su caída alta estira el rostro ovalado.",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Cara Cruz Jeans",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "Camisa Draven",
+   "url": "https://caracruzjeans.com/productos/camisa-draven",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/003/725/912/products/1-2026-10-27t111221-964-85faa5258c958bf2e217931110215355-1024-1024.webp",
+   "categoria": "camisa",
+   "precio": 55028,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     9.0,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#000000",
+    "por_que": "Negro de algodón con doble cierre metálico, cuello camisero y bolsillo plaqué: corta en cadera alta y suma un gesto utilitario a la base."
+   }
+  },
+  {
+   "marca": "Outfix",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "Remera Dri Fit | University",
+   "url": "https://outfix.com.ar/productos/remera-dri-fit-university",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/972/408/products/1-63b4f3f8d44020760817339412091884-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 40999,
+   "talle_txt": "T. L: 1 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     11.7,
+     0.1,
+     -1.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Oversize con hombro caído y largo que llega a la entrepierna: pasa la mitad de la nalga.",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Luxo",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Gorra Pop Ac [ Negro ]",
+   "url": "https://luxo.com.ar/productos/gorra-pop-ac-negro-p2vzy",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/188/770/products/negra-7-7fc68b53fab4aa4a6417975278180880-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 20300,
+   "talle_txt": "T. único: 32 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     9.6,
+     0.0,
+     -1.5
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Sarga negra de seis paneles con visera pespunteada: un accesorio neutro de cara alta que cierra cualquier look base."
+   }
+  },
+  {
+   "marca": "RAMÍREZ",
+   "origen": "afin",
+   "eje": "japones",
+   "nombre": "PANTALÓN SMOKING NACHO",
+   "url": "https://pabloramirez.com.ar/productos/pantalon-smoking-nacho",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/244/361/products/0220_0131-6cee92cbae284ea33a16494466219690-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 330000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     11.1,
+     1.1,
+     -1.5
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Negro de smoking con pretina limpia a tiro medio y pierna recta: sastrería de noche que sube la línea de cintura."
+   }
+  },
+  {
+   "marca": "Negro Oscuro",
+   "origen": "afin",
+   "eje": "japones",
+   "nombre": "Bufanda Ataraxia",
+   "url": "https://www.negrooscuro.com/productos/bufanda-ataraxia",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/680/925/products/dsc04391-9f4ab9b93a11b4255017619216047475-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 29900,
+   "talle_txt": "T. único: 19 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     10.3,
+     0.5,
+     -1.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Tejido negro con vivo blanco y flecos grises: suma peso a la zona del hombro y, llevada abierta, deja libre la línea del cuello."
+   }
+  },
+  {
+   "marca": "Giesso",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "CAMISA NUCLEO (CELESTE)",
+   "url": "https://giesso.com.ar/productos/camisa-nucleo-blanca-copia-6pdxg",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/116/549/products/camisa-nucleo-20-19-878c5c58962bc8795717933652127292-1024-1024.webp",
+   "categoria": "camisa",
+   "precio": 278000,
+   "talle_txt": "T. L: 7 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     74.3,
+     3.8,
+     -14.3
+    ],
+    "tono": "#B4BBD5",
+    "familia": "Violetas y magentas",
+    "de": 1.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#B4BBD5",
+    "por_que": "Lino celeste frío, cerca del lavanda azulado de tu paleta, con cuello recto abierto: base de sastrería con textura visible."
+   }
+  },
+  {
+   "marca": "Toche",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "CAMPERON IMPERMEABLE",
+   "url": "https://toche.com.ar/producto/camperon-impermeable",
+   "imagen": "https://toche.com.ar/wp-content/uploads/2026/05/ChatGPT-Image-6-may-2026-03_19_37-p.m.png",
+   "categoria": "abrigo",
+   "precio": 198900,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     10.5,
+     0.8,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Negro mate impermeable con manga montada y capucha que arma el cuello: abrigo largo con cuerpo en el hombro."
+   }
+  },
+  {
+   "marca": "Colantuono",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "RIÑONERA BALI",
+   "url": "https://colantuono.com.ar/productos/rinonera-bali-1mhby",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/252/599/products/_lr09579-a1236923492daa0cd417803598055304-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 129000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     14.6,
+     -0.6,
+     -2.7
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 1.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#000000",
+    "por_que": "Cuero graneado negro con doble cierre plateado: pieza de inversión que cruza el torso en diagonal y acompaña cualquier base."
+   }
+  },
+  {
+   "marca": "Midway",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "PANTALÓN CAPRI BEACH VERDE MILITAR",
+   "url": "https://www.midway.com.ar/productos/capri-beach1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/596/994/products/midway-ss27-ecommerce4413-0653695f46694ce13c17932034942232-1024-1024.jpg",
+   "categoria": "pantalon",
+   "precio": 81500,
+   "talle_txt": "44: 1 u.",
+   "talle_obj": "44",
+   "color": {
+    "lab": [
+     56.4,
+     -4.2,
+     -1.1
+    ],
+    "tono": "#7C8685",
+    "familia": "Neutros fríos",
+    "de": 1.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Foto con modelo mujer y corte femenino; capri de tiro bajo.",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#7C8685",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Sinless by MCH",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "Chomba Pique Star",
+   "url": "https://sinlessbymch.com.ar/productos/chomba-pique-star-1gwez",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/163/417/products/ecd9296f-e612-4afe-b7dc-c71f038ba35d-7393a4ec20387cc94b17966670001905-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 17000,
+   "talle_txt": "T. L: 4 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     8.3,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#000000",
+    "por_que": "Piqué negro con vivos blancos en cuello y puño y cierre al tono: cuello recto con apertura y largo que corta en cadera."
+   }
+  },
+  {
+   "marca": "Wayfarer",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Bermuda Lino",
+   "url": "https://www.wayfarerarg.com/productos/bermuda-lino1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/639/736/products/wayfarer-bermuda-lino-negra-ghost-mannequin-1efe25ff4cf38973bd17907835282449-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 89990,
+   "talle_txt": "T. L: 8 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     10.6,
+     -0.6,
+     -1.5
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 0.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Lino negro con cintura elástica y cordón, pierna recta sobre la rodilla: base oscura de verano con la textura del lino."
+   }
+  },
+  {
+   "marca": "Vieja Scul",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Pant Jogger Negro",
+   "url": "https://www.viejascul.com.ar/productos/jogger-destello-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/003/024/577/products/chatgpt-image-23-sept-2026-12_43_22-1-7b51aafe848f1ec9b617901898815268-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 66700,
+   "talle_txt": "T. L: 11 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     8.8,
+     0.5,
+     -1.3
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Gabardina negra con pierna amplia que se recoge en puño elástico: volumen tipo babucha con tiro medio y bolsillo cargo lateral."
+   }
+  },
+  {
+   "marca": "Fiera",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Campera Boxy Negro",
+   "url": "https://fiera.ar/productos/campera-boxy-negro-evqhn",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/295/658/products/v27612_ng_01-d449f51187865636dc17881927286685-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 84000,
+   "talle_txt": "T. L: 7 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     14.4,
+     -1.1,
+     -1.3
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 1.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer y el corte cropped es femenino.",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#202529",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Giorgio Redaelli",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "Malla Negra Lisa",
+   "url": "https://www.giorgioredaelli.com.ar/producto/malla-negra-lisa",
+   "imagen": "https://www.giorgioredaelli.com.ar/wp-content/uploads/2023/02/ChatGPT-Image-31-jul-2026-15_39_23.png",
+   "categoria": "pantalon",
+   "precio": 65900,
+   "talle_txt": "44",
+   "talle_obj": "44",
+   "color": {
+    "lab": [
+     10.7,
+     0.5,
+     -0.9
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Negro liso de secado rápido, cintura elástica a tiro medio y largo a medio muslo: base de verano que acompaña cualquier arriba."
+   }
+  },
+  {
+   "marca": "Mojo Jeans",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "PACK X5 JEAN BAGGY SASHA - UNISEX",
+   "url": "https://www.mojojeans.com.ar/productos/pack-x5-jean-baggy-sasha-wygz8",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/431/825/products/chatgpt-image-1-jun-2026-11_42_54-1-e6df63d5e2145b66b817866301920224-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 117500,
+   "talle_txt": "T. único: 18 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     78.5,
+     -3.1,
+     -5.3
+    ],
+    "tono": "#BAC5CB",
+    "familia": "Neutros fríos",
+    "de": 1.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Es un pack mayorista de cinco jeans, no una prenda individual para su guardarropa.",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#BAC5CB",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "La Kilo Vintage",
+   "origen": "afin",
+   "eje": "vintage",
+   "nombre": "Conjunto sastrero Blazer & pantalón",
+   "url": "https://www.lakilovintage.com.ar/producto/conjunto-sastrero-blazer-pantalon",
+   "imagen": "https://www.lakilovintage.com.ar/wp-content/uploads/2026/10/CJ10401-1.webp",
+   "categoria": "saco",
+   "precio": null,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     77.0,
+     -1.5,
+     -3.5
+    ],
+    "tono": "#BAC5CB",
+    "familia": "Neutros fríos",
+    "de": 2.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#BAC5CB",
+    "por_que": "Gris azulado frío en tejido de micro-textura, tres botones y solapa de muesca: traje vintage completo de base clara."
+   }
+  },
+  {
+   "marca": "JIN'S DENIM",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "Buzo de friza MUNI OFFWHITE",
+   "url": "https://www.jinsdenim.com.ar/productos/buzo-de-friza-muni-offwhite",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/001/601/409/products/t1-b6d11e58cd0a98318217519382030190-1024-1024.webp",
+   "categoria": "buzo",
+   "precio": 23504,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     97.8,
+     -0.5,
+     1.9
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 2.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#FFFFFF",
+    "por_que": "Friza blanca con logo NY y firma bordada en gris: el puño-ribb corta en cadera alta y la estampa suma un gesto deportivo vintage."
+   }
+  },
+  {
+   "marca": "FL Indumentaria",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "Camisa de jean MADNESS",
+   "url": "https://flindumentaria.ar/productos/camisa-de-jean-madness-qlb90",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/997/328/products/5c38fb63-0666-4806-bd2d-df85c5f1f353-237945542dd26ad5f217948560373521-1024-1024.webp",
+   "categoria": "camisa",
+   "precio": 83800,
+   "talle_txt": "T. L: 6 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     12.5,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Denim negro lavado con cierre y lettering script: corte boxy que termina en cadera alta, cuello camisero abierto y guiño city pop."
+   }
+  },
+  {
+   "marca": "Fresh Store",
+   "origen": "afin",
+   "eje": "vintage",
+   "nombre": "Campera rompevientos Polo Sport",
+   "url": "https://www.freshstore.ar/productos/campera-rompevientos-polo-sport-2h1yu",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/048/003/products/1004801775-c5d19d111002df6f9f17835380990452-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 65000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     43.5,
+     3.8,
+     -47.1
+    ],
+    "tono": "#2165A4",
+    "familia": "Azules",
+    "de": 2.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#2165A4",
+    "por_que": "Nylon azul francia de los 90, cuello recto y ruedo elástico que cierra en cadera alta; el flúor del cuello suma el guiño city pop."
+   }
+  },
+  {
+   "marca": "Britches",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "BUFANDA SCIARPA (96803004)",
+   "url": "https://www.britches.com.ar/productos/bufanda-sciarpa-96803004",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/114/498/products/8554bf0a-128f-4028-96fe-4e21a9f4f075-23e496e87df235429d17132898047332-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 29250,
+   "talle_txt": "T. único: 5 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     40.2,
+     -11.6,
+     -26.2
+    ],
+    "tono": "#006C90",
+    "familia": "Azules",
+    "de": 2.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#006C90",
+    "por_que": "Azul petróleo liso de caída suave con flecos cortos: lleva un color de cabecera al rostro y suma volumen a la zona del hombro."
+   }
+  },
+  {
+   "marca": "Cavaliery",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "BUZO COLLUSION",
+   "url": "https://www.cavaliery.com.ar/productos/buzo-collusion-652tj",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/792/594/products/8-d8eba0028fc9d25cdf17724666210665-1024-1024.webp",
+   "categoria": "buzo",
+   "precio": 18750,
+   "talle_txt": "T. L: 2 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     33.1,
+     5.3,
+     -36.3
+    ],
+    "tono": "#004D91",
+    "familia": "Azules",
+    "de": 1.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#2165A4",
+    "por_que": "Azul cobalto con vivos blancos y firma en cursiva de aire city pop; la cintura de ribb cierra en cadera alta."
+   }
+  },
+  {
+   "marca": "Guilty Berlin",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Short Tom color Crow",
+   "url": "https://guiltyberlin.ar/productos/short-tom-color-crow",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/222/533/products/fullsizerender-33-f7e98f6c6cea8a16d317424283344214-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 55000,
+   "talle_txt": "T. L: 2 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     7.4,
+     0.9,
+     -4.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 3.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Negro con relieve acanalado y pierna amplia hasta la rodilla: la textura suma el gesto y el oscuro asienta el volumen del B3."
+   }
+  },
+  {
+   "marca": "DM Por Demás",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "CHAQUETA LUCERO NEGRO",
+   "url": "https://www.dmpordemas.com/productos/chaqueta-lucero-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/043/720/products/chaq-lucero-negro-copia1-f86ee6fa661b0ba41f16348340838298-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 780000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     11.8,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer y el corte es femenino; además, el cuello alto y cerrado alarga el rostro ovalado.",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Narrow Jeans",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "NOVA REG JOGGING - 07500-262",
+   "url": "https://www.narrowjeans.com.ar/productos/nova_reg_jogging_07500-262",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/552/353/products/narrow-parte-1-10-05-115-b0949012d21c5defba17901026597692-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 64000,
+   "talle_txt": "T. L: 13 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     11.3,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Jogging negro liso de frisa: básico deportivo sin nada que decir, ajeno al universo de sastrería y denim.",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Frères",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Remera Regular 'D.E.R' - Grilla",
+   "url": "https://freres.ar/products/remera-regular-d-e-r-grillla",
+   "imagen": "https://cdn.shopify.com/s/files/1/0717/2849/6872/files/DesdeelRespetogrilla-frente.jpg?v=1795120046",
+   "categoria": "remera",
+   "precio": 44000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     11.8,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Negro con logo retro chico en violeta al pecho: base oscura con un gesto de color y corte regular que termina en cadera."
+   }
+  },
+  {
+   "marca": "NXBO",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Gorra [ Lethal ]",
+   "url": "https://nxbo.com.ar/productos/gorra-lethal",
+   "imagen": "https://nxbo.com.ar/wp-content/uploads/2026/07/14-17471d499f3d5b5cf517389563794703-640-0.webp",
+   "categoria": "accesorio",
+   "precio": 49000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     8.7,
+     0.5,
+     -1.3
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Negro gastado con tachas metálicas laterales: el gesto queda arriba, cerca del rostro, para noche o día libre con base tranquila."
+   }
+  },
+  {
+   "marca": "Luz Ballestero",
+   "origen": "afin",
+   "eje": "japones",
+   "nombre": "CAMPERA LAGOS [NEGRO]",
+   "url": "https://www.luzballestero.com/productos/campera-lagos-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/123/643/products/short-lagos-negro-top-cuenca-negro-campera-lagos-negra-3-c1ed190a3d25531b1017937980512097-1024-1024.jpg",
+   "categoria": "campera",
+   "precio": 490000,
+   "talle_txt": "T. único: 12 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     18.4,
+     2.5,
+     -6.5
+    ],
+    "tono": "#312E39",
+    "familia": "Violetas y magentas",
+    "de": 2.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer; además, la campera es de hombro caído, sin estructura y con volumen tipo capa.",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Chris Ever",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Blazer Gala Efecto Piel Símil Oveja Chris Ever",
+   "url": "https://www.chrisever.com.ar/productos/blazer-gala-efecto-piel-simil-oveja-chris-ever",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/252/637/products/71-67668922ef9b654ecc16196200913197-1024-1024.webp",
+   "categoria": "saco",
+   "precio": 120000,
+   "talle_txt": "T. L: 3 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     31.6,
+     -0.2,
+     -5.5
+    ],
+    "tono": "#39464C",
+    "familia": "Neutros fríos",
+    "de": 4.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer; blazer de corte femenino.",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "PANTALON B0.18",
+   "url": "https://www.mymcueros.com.ar/productos/b0-13-copia-1bx66",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/b0-18-negro_0979-82d899b8377ccbe85017741713456621-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 699000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     8.0,
+     1.2,
+     -2.8
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer; no se puede confirmar el calce masculino.",
+    "bloque": 2,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Cletas",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Medias acanaladas",
+   "url": "https://www.cletas.ar/productos/medias-yellow-1huiv",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/003/906/635/products/nuevos-ingresos-73-a3a0fbbdbf4d2585ab17865496364712-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 5648,
+   "talle_txt": "T. único: 4 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     82.7,
+     -2.4,
+     58.4
+    ],
+    "tono": "#CCB13E",
+    "familia": "Amarillos y el único marrón",
+    "de": 7.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 2,
+    "tono": "#CCB13E",
+    "por_que": "Amarillo de tu paleta en canalé con puño ondulado: medias foco que encienden el B4 cuando el resto va en neutros oscuros."
+   }
+  },
+  {
+   "marca": "Murucuya Calzados",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Sandalia Isla Unisex 35-45",
+   "url": "https://www.murucuyacalzados.com/productos/sandalia-isla-unisex-35-45",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/382/177/products/f0c68b00-2d92-4936-8be1-568ff99fa271-ffc447c30f37f5615317327510320342-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 85000,
+   "talle_txt": "42 · 43",
+   "talle_obj": "42,43",
+   "color": {
+    "lab": [
+     11.2,
+     -0.1,
+     -3.1
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Negro mate con plataforma de suela gruesa y tiras cruzadas sobre la banda: un calzado de verano con presencia para el B4."
+   }
+  },
+  {
+   "marca": "Resuelto",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "MUSCULOSA REN NEGRA",
+   "url": "https://resuelto.com.ar/productos/musculosa-ren-negra",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/981/951/products/resuelto141_1354-1cde63bec1fa083e5a17685764122474-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 28000,
+   "talle_txt": "T. L: 4 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     11.3,
+     0.6,
+     -3.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "Musculosa básica sin manga que deja el hombro suave sin estructura y largo que pasa la cadera alta; no suma al universo.",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Bodacious Clothing",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "CAMPERA UZI",
+   "url": "https://www.bodaciousclothing.com/productos/campera-uzi",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/100/240/products/remera-sanguchito-blanco-a_0073_relleno-generativo-18-4f57649fc29204537817881996845834-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 65000,
+   "talle_txt": "T. L: 2 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     12.2,
+     -0.1,
+     -3.3
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Frisa negra con vivo blanco lateral y largo corto que termina en cadera alta: el vivo suma un gesto sin salir del neutro."
+   }
+  },
+  {
+   "marca": "Varonil Sastrería",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "ZAPATILLA THOR",
+   "url": "https://varonilhombres.com.ar/productos/zapatilla-thor",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/004/600/346/products/1-zapatillas-thor-min-82c7da52c23f525c8317163042719655-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 90000,
+   "talle_txt": "42 · 43",
+   "talle_obj": "42,43",
+   "color": {
+    "lab": [
+     78.8,
+     -1.0,
+     -5.5
+    ],
+    "tono": "#BAC5CB",
+    "familia": "Neutros fríos",
+    "de": 2.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#FFFFFF",
+    "por_que": "Cuero blanco total con perforado lateral y suela chunky con cuerpo: base limpia que le da peso al pie sin sumar ruido."
+   }
+  },
+  {
+   "marca": "Catriel Buenos Aires",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "MOCHILA PALERMO BLACK",
+   "url": "https://catrielbuenosaires.com/productos/mochila-palermo-black",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/788/658/products/dsc02177-46fd7301b766bdd78617949209891138-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 154000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     13.2,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Cuero negro liso con cierres y herrajes plateados: pieza de inversión que acompaña la sastrería de base sin competir."
+   }
+  },
+  {
+   "marca": "Dorian",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Cinturón Kyoto Blanco",
+   "url": "https://dorianargentina.com/cinturon-kyoto-blanco",
+   "imagen": "https://dorianargentina.com/wp-content/uploads/2023/06/Kyoto-Blanco-definitivo-2500x2000-1.jpg",
+   "categoria": "accesorio",
+   "precio": 104500,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     97.6,
+     0.0,
+     -0.0
+    ],
+    "tono": "#FFFFFF",
+    "familia": "Neutros fríos",
+    "de": 1.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#FFFFFF",
+    "por_que": "Cuero blanco puro con hebilla de metal envejecido: marca la cintura del tiro alto y suma un gesto claro sobre negro o denim."
+   }
+  },
+  {
+   "marca": "King of the Kongo",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Remera Suite",
+   "url": "https://kingofthekongo.com.ar/productos/remera-suite-15dbv",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/219/431/products/07245932-9e76-4cd1-8c10-0fa5a1f918ef-80018547cea7e5b9f917975660956859-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 67760,
+   "talle_txt": "T. L: 8 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     9.8,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Cuerpo negro con mangas ranglan blancas y vivos de ribb: remera retro de corte boxy con la gráfica Enjoy Coke de aire ochentoso."
+   }
+  },
+  {
+   "marca": "Garçon García",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "SACO BASTIEN - NEGRO",
+   "url": "https://garcongarcia.com.ar/productos/saco-bastien",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/091/524/products/saco-bastien-negro-frente-97b39e225ba42e31a217888747047586-1024-1024.webp",
+   "categoria": "saco",
+   "precio": 316800,
+   "talle_txt": "T. L: 1 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     17.2,
+     3.3,
+     -3.1
+    ],
+    "tono": "#312E39",
+    "familia": "Violetas y magentas",
+    "de": 3.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Negro con solapa de muesca, dos botones y hombro con cuerpo: sastrería base que define la línea del hombro sin competir."
+   }
+  },
+  {
+   "marca": "Mixtos",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Cinto Mac",
+   "url": "https://hellomixtos.com/producto/cinto-mac-2",
+   "imagen": "https://hellomixtos.com/wp-content/uploads/CINTO-MAC-BAJA-2.jpg",
+   "categoria": "accesorio",
+   "precio": 63650,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     17.0,
+     0.5,
+     1.5
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 5.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Cuero negro con doble pespunte y hebilla rectangular plateada: marca la cintura en el tiro medio o alto y sube la línea."
+   }
+  },
+  {
+   "marca": "Brüder",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "Waffle Tee SUMMER Black",
+   "url": "https://www.bruderstreetwear.com.ar/productos/waffle-espalda-logo-adelante-vkxj9",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/633/018/products/waffle-1-negro-atras-12b0b9cca754a9ee0a17949368008891-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 60099,
+   "talle_txt": "T. L: 6 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     9.3,
+     -0.3,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Waffle negro con estampa rosa frío en la espalda: corte boxy y corto que termina arriba de la cadera, para noche o día libre."
+   }
+  },
+  {
+   "marca": "Kabrakuervo",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "BERMUDA ACTIVE STATIC",
+   "url": "https://kabrakuervo.com/productos/bermuda-active-static",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/358/245/products/artboard-16-77d04087528095f56317895803201341-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 82000,
+   "talle_txt": "T. 3: 1 u.",
+   "talle_obj": "3",
+   "color": {
+    "lab": [
+     8.3,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 2,
+    "tono": "#1C1D1F",
+    "por_que": "Felpa negra con estampa tribal en gris plata y pierna amplia: bermuda de día libre con cintura de cordón que sostiene el tiro."
+   }
+  },
+  {
+   "marca": "TEOD",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "WORLDWIDE JACKET",
+   "url": "https://www.teod.com.ar/productos/worldwide-jacket-vmnzd",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/003/078/403/products/mockups-teod-2mesa-de-trabajo-1-copia-38-d553186256a419b15117933814879794-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 130000,
+   "talle_txt": "T. L: 4 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     11.3,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 1.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Gabardina negra tipo work jacket con cuello camisero y puño y cintura elastizados: corta en cadera alta, con un parche que suma gesto."
+   }
+  },
+  {
+   "marca": "Bomba Project",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "BEANIE CRUDO - BOMBA ®",
+   "url": "https://www.bombaproject.com.ar/productos/beanie-crudo-bomba-preventa-se-despacha-18-3-1dbda",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/594/095/products/beanie-bmb-crudo-02-c9758de321d7ea493417730740357101-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 25000,
+   "talle_txt": "T. único: 9 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     76.4,
+     3.6,
+     -17.2
+    ],
+    "tono": "#B4BBD5",
+    "familia": "Violetas y magentas",
+    "de": 2.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer y el tono crudo tira a beige, fuera de la paleta fría.",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#EEF8F7",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Zafiro Tienda",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Campera de Cuero de Hombre",
+   "url": "https://zafirotienda.com.ar/productos/campera-de-cuero-de-hombre",
+   "imagen": "https://dcdn-us.mitiendanube.com/stores/004/139/867/products/feb-55-b286d242167ea7a76417411192002732-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 398000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     30.6,
+     -1.0,
+     -2.5
+    ],
+    "tono": "#39464C",
+    "familia": "Neutros fríos",
+    "de": 4.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#000000",
+    "por_que": "Cuero negro café racer con hombro acolchado y cuello mao con apertura: define la línea alta, y las franjas rojas suman el gesto."
+   }
+  },
+  {
+   "marca": "Cerro Club Original",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Bolso de Viaje de Cuero Negro",
+   "url": "https://www.cerrocluboriginal.com.ar/productos/bolso-de-viaje-de-cuero-negro-1buxr",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/003/088/606/products/img_3466-9817fe99b400e1d48617883919946670-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 300000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     20.2,
+     0.0,
+     -1.4
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 4.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": "Cuero negro graneado con herrajes plateados y correa al hombro: pieza de inversión que acompaña la sastrería sin competir."
+   }
+  },
+  {
+   "marca": "Shaka Cmmnty",
+   "origen": "afin",
+   "eje": "urbano",
+   "nombre": "BIG DREAMZ POLO (negro)",
+   "url": "https://sh-aka.com.ar/productos/big-dreamz-polo-negro-7xoy0",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/708/518/products/polo-big-dreamz-negra-hombre-1-082ecd7de8b975268c17935736710716-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 72000,
+   "talle_txt": "T. L: 23 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     10.5,
+     1.7,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#000000",
+    "por_que": "Piqué negro con cuello camisero y bordados en amarillo: largo que corta en cadera alta y un gesto gráfico sobre una base oscura."
+   }
+  },
+  {
+   "marca": "Tienda Fuego",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "Pantalón Wild Black",
+   "url": "https://www.tiendafuego.com.ar/productos/pantalon-wild-black-1atyu",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/113/599/products/whatsapp-image-2026-11-03-at-10-42-47-1cacd054a5e1b0ac6517938092986447-1024-1024-e97c0dcc084eeb1e2a17945089313129-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 119900,
+   "talle_txt": "T. L: 1 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     7.3,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Negro de gabardina con pierna amplia y cordón de ajuste en cintura: wide con cintura marcada, base oscura con un gesto de forma.​"
+   }
+  },
+  {
+   "marca": "Sastrería Windsor",
+   "origen": "afin",
+   "eje": "sastreria",
+   "nombre": "Camisa para smoking negra",
+   "url": "https://www.sastreriawindsor.com.ar/productos/camisacuellopalomita",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/165/367/products/chatgpt-image-10-sept-2026-07_41_56-p-m-2-5f9f15882b60b858d517890804787573-1024-1024.webp",
+   "categoria": "camisa",
+   "precio": 159000,
+   "talle_txt": "44: 1 u.",
+   "talle_obj": "44",
+   "color": {
+    "lab": [
+     4.7,
+     0.0,
+     -0.0
+    ],
+    "tono": "#000000",
+    "familia": "Neutros fríos",
+    "de": 2.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#000000",
+    "por_que": "Negro con pechera de alforzas y cuello cutaway con apertura: sastrería de noche que enmarca el rostro y ordena el pecho."
+   }
+  },
+  {
+   "marca": "Cueros Mi Campo",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Campera Napalán BOMBER cuero de oveja negro",
+   "url": "https://www.cuerosmicampo.com.ar/productos/campera-napalan-bomber-cuero-de-oveja-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/210/880/products/retrato-de-hombre-con-chaqueta-de-shearling-negra-7d60c0fe2b5e6ef42d17941583272677-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 712000,
+   "talle_txt": "T. L: 1 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     16.9,
+     0.5,
+     -0.0
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 4.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Napalán negro con cuello de corderito ancho y hebillas: suma volumen arriba, define el hombro y el ruedo corta en cadera."
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "shop",
+   "eje": null,
+   "nombre": "SHORT DE BAÑO NEGRO",
+   "url": "https://www.limaydenim.com/productos/short-bano-ne",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/_o4a1733-2e4b1d576c6b30e6d617719590816450-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 33000,
+   "talle_txt": "T. único: 13 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     20.8,
+     3.1,
+     -3.5
+    ],
+    "tono": "#312E39",
+    "familia": "Violetas y magentas",
+    "de": 2.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer; no se puede validar el calce masculino.",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1C1D1F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Qiú Urbano",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Camisa Saint",
+   "url": "https://qiuurbano.com.ar/productos/abrigo-blas-copia-1i4bj",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/089/209/products/3-154dac9f63b5403c9b17938218590122-1024-1024.webp",
+   "categoria": "camisa",
+   "precio": 320000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     17.8,
+     1.2,
+     1.8
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 5.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#1C1D1F",
+    "por_que": "Cuero negro con cuello camisero, costura al hueso y bolsillos de parche: sobrecamisa con cuerpo que define el hombro y corta en cadera."
+   }
+  },
+  {
+   "marca": "Mc Shoes",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Mocasin Gamuza con vincha negro (205048)",
+   "url": "https://mcshoes.com.ar/productos/mocasin-gamuza-con-vincha-negro-205048",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/668/651/products/205048-copy-1-28ab4f11b48e89bd0b17219185737411-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 261000,
+   "talle_txt": "42: 1 u.",
+   "talle_obj": "42,43",
+   "color": {
+    "lab": [
+     6.3,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 3.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#000000",
+    "por_que": "Gamuza negra con vincha y suela de cuero: mocasín de sastrería que suma textura al pie sin salir del registro base."
+   }
+  },
+  {
+   "marca": "Fly55",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "Camisa Monroy",
+   "url": "https://fly55.com.ar/productos/camisa-de-vestir-art-1369",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/409/697/products/chatgpt-image-20-ago-2025-10_30_59-a-m-2a4ca5cac627b88de217561490788558-1024-1024.webp",
+   "categoria": "camisa",
+   "precio": 45000,
+   "talle_txt": "T. L",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     8.1,
+     1.0,
+     -0.0
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 2.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#FFFFFF",
+    "por_que": "Blanco puro en tejido con microtextura y cuello recto: base limpia, de corte entallado, que termina en la cadera."
+   }
+  },
+  {
+   "marca": "Guido",
+   "origen": "afin",
+   "eje": "calzado",
+   "nombre": "Driver Con Moño Gamuza Olivo",
+   "url": "https://zapateriaguido.com/products/driver-con-mono-gamuza-olivo",
+   "imagen": "https://cdn.shopify.com/s/files/1/0684/5752/9629/files/2403-GZOL.jpg?v=1793383226",
+   "categoria": "accesorio",
+   "precio": 285500,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     53.1,
+     0.9,
+     12.6
+    ],
+    "tono": "#7C8685",
+    "familia": "Neutros fríos",
+    "de": 12.5
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "Olivo cálido apagado con cordón y suela marrón, fuera de la paleta; driver de suela plana, sin presencia para B4.",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#487B42",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Benjamin BsAs",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Blazer Over",
+   "url": "https://www.benjaminbsas.com.ar/productos/blazer-over",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/872/360/products/b2-3111-d339dbc29bd5e654f116784572521215-1024-1024.webp",
+   "categoria": "saco",
+   "precio": 525800,
+   "talle_txt": "T. L: 1 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     25.0,
+     4.3,
+     -3.3
+    ],
+    "tono": "#312E39",
+    "familia": "Violetas y magentas",
+    "de": 4.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "La foto muestra a una mujer; además, el cuero es marrón chocolate y no violeta frío.",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#581C00",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Honoré Japón",
+   "origen": "afin",
+   "eje": "japones",
+   "nombre": "CHALECO UFA",
+   "url": "https://www.honorejapon.com.ar/productos/chaleco-ufa",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/453/266/products/honore-aw2628946-e137c0621fbaa7f3f117749213569704-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 170000,
+   "talle_txt": "T. L: 2 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     13.1,
+     1.6,
+     -0.2
+    ],
+    "tono": "#1C1D1F",
+    "familia": "Neutros fríos",
+    "de": 3.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#000000",
+    "por_que": "Chaleco negro de cinco botones con pinzas y puntas en V: marca la cintura y corta en cadera alta, sastrería japonesa de base."
+   }
+  },
+  {
+   "marca": "Alma Cueros",
+   "origen": "afin",
+   "eje": "cuero",
+   "nombre": "Campera de Cuero Hombre - OCTAVIO",
+   "url": "https://almacueros.com.ar/productos/campera-de-cuero-hombre-octavio",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/484/916/products/art-671_fb_frente-2-942d57c6c3a2d179a417180247041192-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 230900,
+   "talle_txt": "T. L: 9993 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     17.1,
+     -1.6,
+     0.9
+    ],
+    "tono": "#202529",
+    "familia": "Neutros fríos",
+    "de": 4.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#000000",
+    "por_que": "Cuero negro con acolchado en hombros y mangas, cuello mao con broche: define la línea del hombro y queda como base de inversión."
+   }
+  },
+  {
+   "marca": "Rock Jeans",
+   "origen": "afin",
+   "eje": "denim",
+   "nombre": "CHALECO DENIM OLIVO",
+   "url": "https://www.rockandjeans.com.ar/productos/chaleco-denim-olivo-uv204",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/027/515/products/chaleco-de-mezclilla-azul-vista-frontal-ffdaa0a37f9d4bbf1217934050081855-1024-1024.webp",
+   "categoria": "campera",
+   "precio": 25000,
+   "talle_txt": "T. L: 3 u.",
+   "talle_obj": "L",
+   "color": {
+    "lab": [
+     43.8,
+     -0.2,
+     -26.4
+    ],
+    "tono": "#2165A4",
+    "familia": "Azules",
+    "de": 4.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#2165A4",
+    "por_que": "Denim azul medio con recortes que marcan cintura y bolsillos parche: chaleco vintage que suma un gesto sobre camisa lisa."
+   }
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "fecha": "2026-12-21T21:51:34+00:00",
+ "mes": "diciembre 2026",
+ "antes": 553,
+ "despues": 484,
+ "entran": 112,
+ "salen": 181,
+ "looks": [
+  {
+   "look": "El aula",
+   "sale": "CAMISA BARI - BLANCO",
+   "entra": "Camisa Fuji White",
+   "marca": "Panni Margot"
+  },
+  {
+   "look": "El aula",
+   "sale": "Zapatos Eminent - Negro",
+   "entra": "Mocasines Timeless - Negro",
+   "marca": "MMartinez"
+  },
+  {
+   "look": "La reunión",
+   "sale": "SACO CADIZ - GRIS",
+   "entra": "SACO GREGORY - AZUL MARINO",
+   "marca": "Garçon García"
+  },
+  {
+   "look": "La reunión",
+   "sale": "CAMISA CHLOE NEGRO - NEGRO",
+   "entra": "Camisa Fuji",
+   "marca": "Panni Margot"
+  },
+  {
+   "look": "La reunión",
+   "sale": "PANTALON CADIZ - GRIS",
+   "entra": "PANTALON MAURICE - AZUL MARINO",
+   "marca": "Garçon García"
+  },
+  {
+   "look": "El laboratorio",
+   "sale": "Buzo Boxy Script Petróleo Stripe",
+   "entra": "Buzo Boxy Script Night Stripe",
+   "marca": "Vieja Scul"
+  },
+  {
+   "look": "El laboratorio",
+   "sale": "CAMISA CHLOE CELESTE - CELESTE",
+   "entra": "Francia Interno Rayado",
+   "marca": "Giorgio Redaelli"
+  },
+  {
+   "look": "El laboratorio",
+   "sale": "Jean wide azul",
+   "entra": "Jean wide azul rio",
+   "marca": "Limay Denim"
+  },
+  {
+   "look": "La noche",
+   "sale": "Cruzada Black & Niquel",
+   "entra": "Bruno Black & Niquel",
+   "marca": "Tauro Cuer"
+  },
+  {
+   "look": "La noche",
+   "sale": "Sastre Black (T.44) — sastrero negro",
+   "entra": "Pant Jogger Negro",
+   "marca": "Vieja Scul"
+  },
+  {
+   "look": "El día libre",
+   "sale": "Jean recto negro gastado",
+   "entra": "Pantalón Wild Black",
+   "marca": "Tienda Fuego"
+  }
+ ],
+ "marcas_nuevas": [
+  "Alma Cueros",
+  "Astton Buenos Aires",
+  "Bodacious Clothing",
+  "Bomba Project",
+  "Britches",
+  "Brüder",
+  "Bullbenny",
+  "Cara Cruz Jeans",
+  "Catriel Buenos Aires",
+  "Cavaliery",
+  "Cerro Club Original",
+  "Cletas",
+  "Colantuono",
+  "Cross Clothing",
+  "Cueros Mi Campo",
+  "Dorian",
+  "El Arriero Cueros",
+  "FL Indumentaria",
+  "Fly55",
+  "Francuir",
+  "Fresh Store",
+  "Frères",
+  "Giesso",
+  "Giorgio Redaelli",
+  "Guido",
+  "Guns Leather",
+  "Honoré Japón",
+  "JIN'S DENIM",
+  "Kabrakuervo",
+  "La Kilo Vintage",
+  "Luz Ballestero",
+  "MYM Cueros",
+  "Mc Shoes",
+  "Midway",
+  "Mixtos",
+  "Murucuya Calzados",
+  "NXBO",
+  "Negro Oscuro",
+  "Outfix",
+  "PURS",
+  "Pasotti",
+  "Perramus",
+  "Qiú Urbano",
+  "RAMÍREZ",
+  "Renno Calzados",
+  "Rochas",
+  "Rock Jeans",
+  "Sastrería Windsor",
+  "Shaka Cmmnty",
+  "Sinless by MCH",
+  "Sir Fausto",
+  "TEOD",
+  "The Dark King",
+  "The Vintage Hole",
+  "Toche",
+  "Varonil Sastrería",
+  "Wayfarer",
+  "Zafiro Tienda"
+ ],
+ "gasto_usd": 2.08,
+ "muestra": [
+  {
+   "nombre": "KENZO Corbata Varios Estampado Talle Unico",
+   "marca": "Juan Perez",
+   "url": "https://juanperez.com.ar/products/kenzo-corbata-varios-estampado-talle-unico-fe18"
+  },
+  {
+   "nombre": "Cinturones Belty Negro",
+   "marca": "MMartinez",
+   "url": "https://mmartinez.com.ar/productos/cinturones-belty-negro-37ogc"
+  },
+  {
+   "nombre": "GORRO LISBOA",
+   "marca": "Perramus",
+   "url": "https://www.perramus.com.ar/productos/gorro-lisboa-1w8s5"
+  },
+  {
+   "nombre": "Collar Corbatero de Gamuza - Art BR3155",
+   "marca": "El Arriero Cueros",
+   "url": "https://elarrierocueros.com.ar/productos/collar-corbatero-de-gamuza-art-br3155-h0s5q"
+  },
+  {
+   "nombre": "Cinturon de Vestir Hebilla Western Cuero Louise",
+   "marca": "Astton Buenos Aires",
+   "url": "https://shop.asttonbuenosaires.com/productos/cinturon-de-vestir-hebilla-western-cuero-louise-1t5wk"
+  },
+  {
+   "nombre": "ZAPATILLA LITA | BLANCO",
+   "marca": "Pasotti",
+   "url": "https://pasotti.com.ar/productos/zapatilla-lita-blanco-kmtcm"
+  }
+ ]
+}

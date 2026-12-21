@@ -1,0 +1,1828 @@
+{
+ "fecha": "2026-12-21T21:51:34+00:00",
+ "mes": "diciembre 2026",
+ "antes": 553,
+ "despues": 484,
+ "entran": [
+  {
+   "nombre": "KENZO Corbata Varios Estampado Talle Unico",
+   "marca": "Juan Perez",
+   "url": "https://juanperez.com.ar/products/kenzo-corbata-varios-estampado-talle-unico-fe18",
+   "precio": 102000,
+   "por_que": "Fondo casi negro con rectángulos en vino: Kenzo vintage que suma un gesto a la sastrería y lleva la mirada al cuello."
+  },
+  {
+   "nombre": "Cinturones Belty Negro",
+   "marca": "MMartinez",
+   "url": "https://mmartinez.com.ar/productos/cinturones-belty-negro-37ogc",
+   "precio": 65500,
+   "por_que": "Cuero negro grabado croco con hebilla y puntera plateadas de corte western: marca la cintura alta y suma textura a la base."
+  },
+  {
+   "nombre": "GORRO LISBOA",
+   "marca": "Perramus",
+   "url": "https://www.perramus.com.ar/productos/gorro-lisboa-1w8s5",
+   "precio": 26880,
+   "por_que": "Blanco frío en punto acanalado con parche tonal: lleva luz al rostro y suma textura arriba sin sumar ruido."
+  },
+  {
+   "nombre": "Collar Corbatero de Gamuza - Art BR3155",
+   "marca": "El Arriero Cueros",
+   "url": "https://elarrierocueros.com.ar/productos/collar-corbatero-de-gamuza-art-br3155-h0s5q",
+   "precio": 16500,
+   "por_que": "Gamuza negra con cuentas doradas y caída en lazo: abre una línea vertical sobre el cuello y suma cuero sin tocar la base."
+  },
+  {
+   "nombre": "Cinturon de Vestir Hebilla Western Cuero Louise",
+   "marca": "Astton Buenos Aires",
+   "url": "https://shop.asttonbuenosaires.com/productos/cinturon-de-vestir-hebilla-western-cuero-louise-1t5wk",
+   "precio": 60000,
+   "por_que": "Cuero blanco graneado con hebilla western plateada: marca la cintura del tiro alto y suma un gesto frío sobre pantalón oscuro."
+  },
+  {
+   "nombre": "ZAPATILLA LITA | BLANCO",
+   "marca": "Pasotti",
+   "url": "https://pasotti.com.ar/productos/zapatilla-lita-blanco-kmtcm",
+   "precio": 255000,
+   "por_que": "Cuero blanco con grabado geométrico en el lateral y suela de goma con cuerpo: base limpia que asienta el B4 sin competir."
+  },
+  {
+   "nombre": "Medias Soquete [ Halo ] Blanco",
+   "marca": "Bullbenny",
+   "url": "https://www.bullbenny.com.ar/productos/medias-halo-blanco-1tx7m",
+   "precio": 15000,
+   "por_que": "Blanco puro con caña acanalada y logo negro en jacquard: un foco gráfico en B4 cuando el resto del look va tranquilo."
+  },
+  {
+   "nombre": "Llavero Cadena Eslabón Doble",
+   "marca": "The Dark King",
+   "url": "https://www.thedarkking.com.ar/productos/llavero-cadena-eslabon-doble",
+   "precio": 25406,
+   "por_que": "Acero plateado frío en malla de eslabón doble: un gesto metálico en la cintura que suma al denim sin salir de los neutros."
+  },
+  {
+   "nombre": "Sweater medio cierre",
+   "marca": "Rochas",
+   "url": "https://rochasshop.com.ar/shop/ps/ps_casualwear/ps_sweaters/sweater-medio-cierre-2",
+   "precio": 199990,
+   "por_que": "Punto inglés negro con cuello volcado y medio cierre: abre el escote y el tejido con cuerpo marca la línea del hombro."
+  },
+  {
+   "nombre": "Remera – Metalic",
+   "marca": "Cross Clothing",
+   "url": "https://crossclothing.com.ar/shop/remeras/remera-metalic",
+   "precio": 54000,
+   "por_que": "Negro lavado con logo gótico en celeste metalizado; boxy de largo corto que termina en cadera alta y deja ver el tiro."
+  },
+  {
+   "nombre": "Tapado Thompson Corrosion Brown",
+   "marca": "Francuir",
+   "url": "https://francuir.com.ar/productos/tapado-new-thompson",
+   "precio": 2300000,
+   "por_que": "Cuero casi negro con cantos envejecidos, hombro acolchado y cinturón: cruzado que arma la línea del hombro y marca la cintura."
+  },
+  {
+   "nombre": "BLAZER VELVET ETIQUETA NEGRA (T.XL)",
+   "marca": "The Vintage Hole",
+   "url": "https://www.thevintagehole.com/productos/blazer-velvet-negro-etiqueta-negra-be6g1",
+   "precio": 90000,
+   "por_que": "Terciopelo en negro violáceo, solapa de muesca y dos botones: sastrería vintage con hombro armado y una textura que suma gesto."
+  },
+  {
+   "nombre": "Remera Disco",
+   "marca": "Cara Cruz Jeans",
+   "url": "https://caracruzjeans.com/productos/remera-disco",
+   "precio": 46489,
+   "por_que": "Negro con estampa de disco y tipografía en crudo en la espalda: guiño de vinilo city pop, largo que corta en cadera alta."
+  },
+  {
+   "nombre": "Pantalon Jean Jogger | Cross | T.46",
+   "marca": "Outfix",
+   "url": "https://outfix.com.ar/productos/pantalon-jean-jogger-cross",
+   "precio": 49999,
+   "por_que": "Denim negro lavado con cruces estampadas en gris y puño en tobillo: volumen tipo babucha en tono de base, para noche o día libre."
+  },
+  {
+   "nombre": "Pantalón de Lino Arid",
+   "marca": "Negro Oscuro",
+   "url": "https://www.negrooscuro.com/productos/pantalon-arid",
+   "precio": 59000,
+   "por_que": "Lino negro con textura visible, cintura con jareta a la altura natural y pierna wide: volumen de puente con tiro medio que alarga la pierna."
+  },
+  {
+   "nombre": "SACO ALADDIN (NEGRO)",
+   "marca": "Giesso",
+   "url": "https://giesso.com.ar/productos/saco-aladdin-negro-10bpc",
+   "precio": 347200,
+   "por_que": "Negro de lino con cuello abierto y manga corta con vuelta: sastrería con gesto de camisa japonesa, para usar abierto sobre base oscura."
+  },
+  {
+   "nombre": "SACO SPORT SLIM FIT 2 BOTONES SPANDEX",
+   "marca": "Toche",
+   "url": "https://toche.com.ar/producto/saco-sport-slim-fit-2-botones-spandex",
+   "precio": 249900,
+   "por_que": "Gabardina negra con spandex, hombro definido y solapa de muesca con ojal en celeste: sastrería base que marca la línea del hombro."
+  },
+  {
+   "nombre": "ZAPATILLA PORTO",
+   "marca": "Colantuono",
+   "url": "https://colantuono.com.ar/productos/zapatilla-porto-blanca-1u03j",
+   "precio": 168000,
+   "por_que": "Cuero blanco óptico con suela de goma cosida y algo de cuerpo: base limpia para el B4 que acompaña sastrería y denim."
+  },
+  {
+   "nombre": "BOLSO GATHER NEGRO",
+   "marca": "Midway",
+   "url": "https://www.midway.com.ar/productos/bolso-gather-k4qug",
+   "precio": 44200,
+   "por_que": "Nylon negro con dos fruncidos de cordón regulable: un utilitario de línea japonesa que suma textura sin salir del neutro."
+  },
+  {
+   "nombre": "Remera Textura Waffle Negro",
+   "marca": "Wayfarer",
+   "url": "https://www.wayfarerarg.com/productos/remera-waffle-negro1",
+   "precio": 59990,
+   "por_que": "Negro carbón en waffle: textura que saca al básico del liso, con largo que corta en cadera alta. Manga ranglan, mejor bajo saco."
+  },
+  {
+   "nombre": "Remera Oversize Circle VS",
+   "marca": "Vieja Scul",
+   "url": "https://www.viejascul.com.ar/productos/remera-oversize-circle-vs-wqsur",
+   "precio": 41600,
+   "por_que": "Negro carbón de algodón pesado, corte boxy que termina en cadera alta: base oscura con volumen arriba y un logo mínimo."
+  },
+  {
+   "nombre": "Remera Boxy Offline",
+   "marca": "Fiera",
+   "url": "https://fiera.ar/productos/remera-boxy-offline-1q7vi",
+   "precio": 36400,
+   "por_que": "Negro con poema tipográfico en azul y corte boxy que termina en cadera alta: base oscura con un gesto de texto."
+  },
+  {
+   "nombre": "Francia Interno Rayado",
+   "marca": "Giorgio Redaelli",
+   "url": "https://www.giorgioredaelli.com.ar/producto/francia-interno-rayado",
+   "precio": 95920,
+   "por_que": "Azul rey frío de tu paleta con cuello francés y vista interna rayada en blanco: camisa de base con un gesto que aparece al abrir el cuello."
+  },
+  {
+   "nombre": "Bermuda Super Baggy SEUL Stone matizado",
+   "marca": "JIN'S DENIM",
+   "url": "https://www.jinsdenim.com.ar/productos/bermuda-super-baggy-seul-stone-cuium",
+   "precio": 27685,
+   "por_que": "Denim stone de lavado vintage gris azulado, tiro medio y pierna super baggy con ruedo desflecado: volumen de día libre."
+  },
+  {
+   "nombre": "JEAN BAGGY FIRE 2.0 (Óxido Oscuro)",
+   "marca": "FL Indumentaria",
+   "url": "https://flindumentaria.ar/productos/jean-baggy-fire-2-0-oxido-oscuro",
+   "precio": 73500,
+   "por_que": "Negro lavado con llamas tribales en gris y pierna baggy de tiro medio: volumen de expresión sobre una base oscura de tu paleta."
+  },
+  {
+   "nombre": "PANTALON WILL (1426509800)",
+   "marca": "Britches",
+   "url": "https://www.britches.com.ar/productos/pantalon-will-1426509800-t13z5",
+   "precio": 66750,
+   "por_que": "Negro liso de cinco bolsillos, tiro medio y pierna recta con leve afinamiento: base oscura que sostiene cualquier B1 con presencia."
+  },
+  {
+   "nombre": "CHOMBA HACHE",
+   "marca": "Cavaliery",
+   "url": "https://www.cavaliery.com.ar/productos/chomba-hache-11kne",
+   "precio": 38000,
+   "por_que": "Negro en tejido texturado con cuello abierto sin botones: abre el rostro y el largo corta en cadera alta, base con algo más que el liso."
+  },
+  {
+   "nombre": "Camisa Tom color Crow",
+   "marca": "Guilty Berlin",
+   "url": "https://guiltyberlin.ar/productos/camisa-tom-color-crow",
+   "precio": 88000,
+   "por_que": "Negro cuervo en tejido texturado de relieve vertical, cuello camp abierto que despeja el rostro: base oscura con un gesto de materia."
+  },
+  {
+   "nombre": "Pulsera de Acero - Light",
+   "marca": "Frères",
+   "url": "https://freres.ar/products/pulsera-de-acero-light",
+   "precio": 30000,
+   "por_que": "Acero pulido de brillo frío y eslabón cubano fino: un gesto metálico en la muñeca que acompaña los neutros fríos de tu paleta."
+  },
+  {
+   "nombre": "Pantalon Cargo Cyber 2.0",
+   "marca": "NXBO",
+   "url": "https://nxbo.com.ar/productos/pantalon-cargo-cyber-2-0",
+   "precio": 215000,
+   "por_que": "Gabardina técnica negra con cinturón en tiro medio y pierna amplia cerrada en tobillo: volumen cyber de anime para la noche."
+  },
+  {
+   "nombre": "JEAN DESHIELO [NEGRO]",
+   "marca": "Luz Ballestero",
+   "url": "https://www.luzballestero.com/productos/Jean-Deshielo-Negro",
+   "precio": 210000,
+   "por_que": "Denim negro con recortes curvos en la trasera y tiro alto: pierna amplia que sube la cintura, con un gesto de forma sobre una base oscura."
+  },
+  {
+   "nombre": "MORRAL BOSTON",
+   "marca": "MYM Cueros",
+   "url": "https://www.mymcueros.com.ar/productos/morral-boston",
+   "precio": 180000,
+   "por_que": "Cuero graneado negro con doble cierre frontal: morral compacto que cae en cadera alta y suma cuero de inversión a la base."
+  },
+  {
+   "nombre": "Bota Cheston Travis de cuero unisex, con elásticos",
+   "marca": "Cletas",
+   "url": "https://www.cletas.ar/productos/bota-cheston-travis-unisex",
+   "precio": 225000,
+   "por_que": "Cuero negro liso con elásticos laterales y suela gruesa de costura amarilla: presencia en el pie que sostiene el volumen de arriba."
+  },
+  {
+   "nombre": "Borcego Mick Blanco (35-44)",
+   "marca": "Murucuya Calzados",
+   "url": "https://www.murucuyacalzados.com/productos/borcego-harvey-35-44",
+   "precio": 120000,
+   "por_que": "Blanco frío con suela dentada negra de plataforma y cordón negro: borcego con presencia y el contraste alto del invierno profundo."
+  },
+  {
+   "nombre": "REMERA SEA CODE",
+   "marca": "Bodacious Clothing",
+   "url": "https://www.bodaciousclothing.com/productos/remera-sea-code",
+   "precio": 16700,
+   "por_que": "Negro con una línea de íconos en celeste #4FA2D4 a la altura del pecho: base oscura con un gesto chico de color de tu paleta."
+  },
+  {
+   "nombre": "BUZO BASIC",
+   "marca": "Varonil Sastrería",
+   "url": "https://varonilhombres.com.ar/productos/buzo-basic",
+   "precio": 40000,
+   "por_que": "Negro carbón en frisa liviana con triángulo en el escote y ruedo con puño que corta en cadera alta: base limpia para capas."
+  },
+  {
+   "nombre": "CAMPERA CUERO MARK BLACK",
+   "marca": "Catriel Buenos Aires",
+   "url": "https://catrielbuenosaires.com/productos/mark-black",
+   "precio": 445500,
+   "por_que": "Cuero negro con cuello mao bajo, costura al hueso y bandas en la manga: hombro definido y largo que corta en cadera."
+  },
+  {
+   "nombre": "Zapatillas Bologna Blanco",
+   "marca": "Dorian",
+   "url": "https://dorianargentina.com/zapatillas-bologna",
+   "precio": 275000,
+   "por_que": "Cuero blanco óptico de línea limpia y cupsole cosida: base de alto contraste que aclara el pie bajo denim oscuro o sastrería."
+  },
+  {
+   "nombre": "Tote Bag Verified Black",
+   "marca": "King of the Kongo",
+   "url": "https://kingofthekongo.com.ar/productos/tote-bag-verified-black-jwbc0",
+   "precio": 89990,
+   "por_que": "Lona negra con lavado tipo denim y costura tono sobre tono: tote de base que acompaña el día de clase sin competir con nada."
+  },
+  {
+   "nombre": "Balloon Jogging black FW26",
+   "marca": "Brüder",
+   "url": "https://www.bruderstreetwear.com.ar/productos/jogging-black-fw26-1pwoj",
+   "precio": 58999,
+   "por_que": "Frisa negra en corte balloon con recortes curvos y estrellas bordadas: volumen tipo babucha con cintura alta elástica."
+  },
+  {
+   "nombre": "CAMPERA INTERFERENCE (SOLO ONLINE)",
+   "marca": "Kabrakuervo",
+   "url": "https://kabrakuervo.com/productos/campera-interference",
+   "precio": 85500,
+   "por_que": "Negro con vivos blancos curvos que dibujan el torso; el ruedo de ribb corta en cadera alta. Base urbana con un gesto gráfico."
+  },
+  {
+   "nombre": "ELEVEN TEE",
+   "marca": "TEOD",
+   "url": "https://www.teod.com.ar/productos/eleven-tee",
+   "precio": 25000,
+   "por_que": "Negro con estampa roja al pecho y en el puño: manga larga de base oscura con un acento de rojo vivo que la saca de lo básico."
+  },
+  {
+   "nombre": "REMERA NEGRA - REFRESH",
+   "marca": "Bomba Project",
+   "url": "https://www.bombaproject.com.ar/productos/remera-negra-refresh-1rnly",
+   "precio": 65000,
+   "por_que": "Negro con estampa de lata roja y flores en violeta y blanco: corte boxy que termina en cadera alta, pieza de día libre."
+  },
+  {
+   "nombre": "Mochila Delsey Legere",
+   "marca": "Zafiro Tienda",
+   "url": "https://zafirotienda.com.ar/productos/mochila-delsey-legere",
+   "precio": 208500,
+   "por_que": "Nylon rojo carmín con apliques al tono y asas cortas: acento de color de tu paleta que levanta un conjunto neutro."
+  },
+  {
+   "nombre": "Zapato de Vestir Turín Combinado con Cuero de Cabra Negro",
+   "marca": "Cerro Club Original",
+   "url": "https://www.cerrocluboriginal.com.ar/productos/zapato-de-vestir-turin-combinado-con-cuero-de-cabra-negro",
+   "precio": 230000,
+   "por_que": "Negro en cuero liso con capellada de cabra granulada y puntera recta: un derby de sastrería con textura y canto de suela visible."
+  },
+  {
+   "nombre": "BROKEN WORKWEAR JACKET",
+   "marca": "Shaka Cmmnty",
+   "url": "https://sh-aka.com.ar/productos/broken-workwear-jacket-1ft6j",
+   "precio": 200000,
+   "por_que": "Lona negra lavada con cuello de corderoy y bordados <3: workwear corto que termina en cadera alta, con rotura y pespunte como gesto."
+  },
+  {
+   "nombre": "Remera Alf Born in Melmac",
+   "marca": "Tienda Fuego",
+   "url": "https://www.tiendafuego.com.ar/productos/remera-alf-born-in-melmac-11oy6",
+   "precio": 39900,
+   "por_que": "Base negra con estampa ochentera de Alf sobre círculo violeta profundo: una referencia pop para el día libre."
+  },
+  {
+   "nombre": "Pantalón gabardina chino",
+   "marca": "Sastrería Windsor",
+   "url": "https://www.sastreriawindsor.com.ar/productos/pantalon-gabardina-doble-peach",
+   "precio": 189000,
+   "por_que": "Gabardina azul noche profundo con bolsillo de vivo abotonado y presillas: chino de sastrería que funciona como base oscura de clase."
+  },
+  {
+   "nombre": "Cinturon Doble Costura 35 mm (1171)",
+   "marca": "Mc Shoes",
+   "url": "https://mcshoes.com.ar/productos/cinturon-doble-costura-35-mm-1171",
+   "precio": 71100,
+   "por_que": "Cuero negro con doble costura y hebilla de níquel mate, 35 mm: marca la cintura del tiro alto y cierra la sastrería sin competir."
+  },
+  {
+   "nombre": "Tapado Columbine",
+   "marca": "Fly55",
+   "url": "https://fly55.com.ar/productos/tapado-de-pano-largo-art-5003",
+   "precio": 90000,
+   "por_que": "Paño negro carbón con solapa de muesca y hombro con cuerpo: abrigo de sastrería que sostiene la línea del hombro."
+  },
+  {
+   "nombre": "Mocasín Simple Suela 4218 Gamuza Negro",
+   "marca": "Guido",
+   "url": "https://zapateriaguido.com/products/mocasin-simple-suela-4218-gamuza-negro",
+   "precio": 320500,
+   "por_que": "Gamuza negra con antifaz de cuero liso: un clásico con contraste de texturas. Suela fina, ideal para dejar que las medias sean el foco."
+  },
+  {
+   "nombre": "SACO ECUADOR",
+   "marca": "Honoré Japón",
+   "url": "https://www.honorejapon.com.ar/productos/saco-ecuador-sastrero",
+   "precio": 650000,
+   "por_que": "Negro con hombro marcado, cuello camisero en punta y ruedo curvo cruzado: sastrería japonesa con un quiebre de forma."
+  },
+  {
+   "nombre": "Bandolera de Cuero Vacuno",
+   "marca": "Alma Cueros",
+   "url": "https://almacueros.com.ar/productos/bandolera-de-cuero-vacuno",
+   "precio": 52900,
+   "por_que": "Cuero vacuno negro granulado con tachas en esquina: cuero de inversión con un gesto rocker. Cruza el torso y marca la cadera alta."
+  },
+  {
+   "nombre": "Campera Jorge",
+   "marca": "PURS",
+   "url": "https://purscuero.com.ar/productos/campera-jorge3",
+   "precio": 443099,
+   "por_que": "Cuero negro con acolchado horizontal en hombro y manga: suma volumen arriba y define la línea. Cuello mao con broche, abierto al rostro."
+  },
+  {
+   "nombre": "Mochila Brooklyn",
+   "marca": "Sir Fausto",
+   "url": "https://www.sirfausto.ar/productos/mochila-brooklyn",
+   "precio": 270000,
+   "por_que": "Cuero negro liso con cierre oculto y bolsillo frontal: pieza de inversión sobria que acompaña la sastrería sin competir."
+  },
+  {
+   "nombre": "Camisaco de Cuero con Botón",
+   "marca": "Guns Leather",
+   "url": "https://www.gunsleather.com.ar/productos/camisaco-de-cuero-con-boton-1cs65",
+   "precio": 385000,
+   "por_que": "Cuero negro de inversión con cuello camisero, canesú y bolsillo con tapa: camisaco que corta en cadera y suma peso sin ruido."
+  },
+  {
+   "nombre": "Cinturón de Vestir",
+   "marca": "Renno Calzados",
+   "url": "https://www.rennocalzados.com.ar/productos/cinturonvestir",
+   "precio": 59900,
+   "por_que": "Cuero chocolate oscuro con pespunte y hebilla de níquel mate: marca la cintura sobre el tiro medio, como base de sastrería."
+  },
+  {
+   "nombre": "Tapado Kimono Akita brushed Fuji",
+   "marca": "Panni Margot",
+   "url": "https://pannimargot.com/productos/tapado-kimono-akita-brushed-fuji-xmtyc",
+   "precio": 434340,
+   "por_que": "Paño negro cepillado con Fuji en petróleo y sakura pintados a mano: kimono literal, con obi que marca la cintura sobre el abrigo."
+  },
+  {
+   "nombre": "NIKE  Zapatillas  Negro  Talle 44,5",
+   "marca": "Juan Perez",
+   "url": "https://juanperez.com.ar/products/nike-zapatillas-negro-talle-445-4b20",
+   "precio": 255000,
+   "por_que": "Malla y nobuk negros con swoosh plateado y cámara de aire visible: runner dosmilero con suela de cuerpo que ancla el B4."
+  },
+  {
+   "nombre": "CINTURÓN NOBUCK NEGRO",
+   "marca": "Terrible Enfant",
+   "url": "https://terribleenfant.com/producto/cinturon-nobuck-negro",
+   "precio": 85850,
+   "por_que": "Nobuck negro con hebilla de acero satinado: marca la cintura en el tiro medio o alto y acompaña la sastrería sin competir."
+  },
+  {
+   "nombre": "Zuecos Clog Negro",
+   "marca": "MMartinez",
+   "url": "https://mmartinez.com.ar/productos/zuecos-clog-negro-14gm7",
+   "precio": 170000,
+   "por_que": "Cuero negro engrasado con hebilla plateada y suela dentada con cuerpo: un clog que da peso al B4 con un gesto distinto al zapato."
+  },
+  {
+   "nombre": "CHOMBA BELLOQ",
+   "marca": "Perramus",
+   "url": "https://www.perramus.com.ar/productos/chomba-belloq-5o6j6",
+   "precio": 47200,
+   "por_que": "Franjas anchas en azul noche, celeste frío y blanco con cuello camisero ribeteado: rayado pleno dentro de la paleta, largo a la cadera."
+  },
+  {
+   "nombre": "Zapato Wallabee en Cuero Graneado Blanco",
+   "marca": "Astton Buenos Aires",
+   "url": "https://shop.asttonbuenosaires.com/productos/zapato-wallabee-en-cuero-graneado-blanco-1tghs",
+   "precio": 190000,
+   "por_que": "Cuero graneado blanco con puntera moc y suela gruesa: calzado con presencia que da un punto de luz a looks oscuros."
+  },
+  {
+   "nombre": "CINTURON MOTORS",
+   "marca": "Pasotti",
+   "url": "https://pasotti.com.ar/productos/cinturon-motors",
+   "precio": 40800,
+   "por_que": "Cuero negro con doble hilera de ojales y hebilla plateada: marca la cintura del tiro alto y le suma textura al denim."
+  },
+  {
+   "nombre": "Zapatillas Quebec Lisas Blanco TDK",
+   "marca": "The Dark King",
+   "url": "https://www.thedarkking.com.ar/productos/zapatillas-quebec-lisas-blanco-tdk",
+   "precio": 60000,
+   "por_que": "Blanco liso con forro y filete negros, caña media acolchada y suela vulcanizada con cuerpo: base de B4 que suma peso al pie."
+  },
+  {
+   "nombre": "Traje de baño quick-dry",
+   "marca": "Rochas",
+   "url": "https://rochasshop.com.ar/shop/ps/traje-de-bano-quick-dry",
+   "precio": 79990,
+   "por_que": "Gris verdoso helado en tela quick-dry, cintura con cordón a tiro medio y pierna recta: base fría para el verano."
+  },
+  {
+   "nombre": "Bermuda – Japan",
+   "marca": "Cross Clothing",
+   "url": "https://crossclothing.com.ar/shop/bermudas/bermuda-japan",
+   "precio": 68000,
+   "por_que": "Negro con logo gris tono sobre tono: bermuda amplia a tiro medio que lleva el volumen de pierna al registro de día libre."
+  },
+  {
+   "nombre": "Camisa Garage",
+   "marca": "Francuir",
+   "url": "https://francuir.com.ar/productos/camisa-garage",
+   "precio": 805000,
+   "por_que": "Napa negra con parches de banderas a cuadros y puño vuelto en suela: cuero de pista que corta en cadera alta, costura al hueso."
+  },
+  {
+   "nombre": "Camisa Draven",
+   "marca": "Cara Cruz Jeans",
+   "url": "https://caracruzjeans.com/productos/camisa-draven",
+   "precio": 55028,
+   "por_que": "Negro de algodón con doble cierre metálico, cuello camisero y bolsillo plaqué: corta en cadera alta y suma un gesto utilitario a la base."
+  },
+  {
+   "nombre": "Gorra Pop Ac [ Negro ]",
+   "marca": "Luxo",
+   "url": "https://luxo.com.ar/productos/gorra-pop-ac-negro-p2vzy",
+   "precio": 20300,
+   "por_que": "Sarga negra de seis paneles con visera pespunteada: un accesorio neutro de cara alta que cierra cualquier look base."
+  },
+  {
+   "nombre": "PANTALÓN SMOKING NACHO",
+   "marca": "RAMÍREZ",
+   "url": "https://pabloramirez.com.ar/productos/pantalon-smoking-nacho",
+   "precio": 330000,
+   "por_que": "Negro de smoking con pretina limpia a tiro medio y pierna recta: sastrería de noche que sube la línea de cintura."
+  },
+  {
+   "nombre": "Bufanda Ataraxia",
+   "marca": "Negro Oscuro",
+   "url": "https://www.negrooscuro.com/productos/bufanda-ataraxia",
+   "precio": 29900,
+   "por_que": "Tejido negro con vivo blanco y flecos grises: suma peso a la zona del hombro y, llevada abierta, deja libre la línea del cuello."
+  },
+  {
+   "nombre": "CAMISA NUCLEO (CELESTE)",
+   "marca": "Giesso",
+   "url": "https://giesso.com.ar/productos/camisa-nucleo-blanca-copia-6pdxg",
+   "precio": 278000,
+   "por_que": "Lino celeste frío, cerca del lavanda azulado de tu paleta, con cuello recto abierto: base de sastrería con textura visible."
+  },
+  {
+   "nombre": "CAMPERON IMPERMEABLE",
+   "marca": "Toche",
+   "url": "https://toche.com.ar/producto/camperon-impermeable",
+   "precio": 198900,
+   "por_que": "Negro mate impermeable con manga montada y capucha que arma el cuello: abrigo largo con cuerpo en el hombro."
+  },
+  {
+   "nombre": "RIÑONERA BALI",
+   "marca": "Colantuono",
+   "url": "https://colantuono.com.ar/productos/rinonera-bali-1mhby",
+   "precio": 129000,
+   "por_que": "Cuero graneado negro con doble cierre plateado: pieza de inversión que cruza el torso en diagonal y acompaña cualquier base."
+  },
+  {
+   "nombre": "Chomba Pique Star",
+   "marca": "Sinless by MCH",
+   "url": "https://sinlessbymch.com.ar/productos/chomba-pique-star-1gwez",
+   "precio": 17000,
+   "por_que": "Piqué negro con vivos blancos en cuello y puño y cierre al tono: cuello recto con apertura y largo que corta en cadera."
+  },
+  {
+   "nombre": "Bermuda Lino",
+   "marca": "Wayfarer",
+   "url": "https://www.wayfarerarg.com/productos/bermuda-lino1",
+   "precio": 89990,
+   "por_que": "Lino negro con cintura elástica y cordón, pierna recta sobre la rodilla: base oscura de verano con la textura del lino."
+  },
+  {
+   "nombre": "Pant Jogger Negro",
+   "marca": "Vieja Scul",
+   "url": "https://www.viejascul.com.ar/productos/jogger-destello-negro",
+   "precio": 66700,
+   "por_que": "Gabardina negra con pierna amplia que se recoge en puño elástico: volumen tipo babucha con tiro medio y bolsillo cargo lateral."
+  },
+  {
+   "nombre": "Malla Negra Lisa",
+   "marca": "Giorgio Redaelli",
+   "url": "https://www.giorgioredaelli.com.ar/producto/malla-negra-lisa",
+   "precio": 65900,
+   "por_que": "Negro liso de secado rápido, cintura elástica a tiro medio y largo a medio muslo: base de verano que acompaña cualquier arriba."
+  },
+  {
+   "nombre": "Conjunto sastrero Blazer & pantalón",
+   "marca": "La Kilo Vintage",
+   "url": "https://www.lakilovintage.com.ar/producto/conjunto-sastrero-blazer-pantalon",
+   "precio": 0,
+   "por_que": "Gris azulado frío en tejido de micro-textura, tres botones y solapa de muesca: traje vintage completo de base clara."
+  },
+  {
+   "nombre": "Buzo de friza MUNI OFFWHITE",
+   "marca": "JIN'S DENIM",
+   "url": "https://www.jinsdenim.com.ar/productos/buzo-de-friza-muni-offwhite",
+   "precio": 23504,
+   "por_que": "Friza blanca con logo NY y firma bordada en gris: el puño-ribb corta en cadera alta y la estampa suma un gesto deportivo vintage."
+  },
+  {
+   "nombre": "Camisa de jean MADNESS",
+   "marca": "FL Indumentaria",
+   "url": "https://flindumentaria.ar/productos/camisa-de-jean-madness-qlb90",
+   "precio": 83800,
+   "por_que": "Denim negro lavado con cierre y lettering script: corte boxy que termina en cadera alta, cuello camisero abierto y guiño city pop."
+  },
+  {
+   "nombre": "Campera rompevientos Polo Sport",
+   "marca": "Fresh Store",
+   "url": "https://www.freshstore.ar/productos/campera-rompevientos-polo-sport-2h1yu",
+   "precio": 65000,
+   "por_que": "Nylon azul francia de los 90, cuello recto y ruedo elástico que cierra en cadera alta; el flúor del cuello suma el guiño city pop."
+  },
+  {
+   "nombre": "BUFANDA SCIARPA (96803004)",
+   "marca": "Britches",
+   "url": "https://www.britches.com.ar/productos/bufanda-sciarpa-96803004",
+   "precio": 29250,
+   "por_que": "Azul petróleo liso de caída suave con flecos cortos: lleva un color de cabecera al rostro y suma volumen a la zona del hombro."
+  },
+  {
+   "nombre": "BUZO COLLUSION",
+   "marca": "Cavaliery",
+   "url": "https://www.cavaliery.com.ar/productos/buzo-collusion-652tj",
+   "precio": 18750,
+   "por_que": "Azul cobalto con vivos blancos y firma en cursiva de aire city pop; la cintura de ribb cierra en cadera alta."
+  },
+  {
+   "nombre": "Short Tom color Crow",
+   "marca": "Guilty Berlin",
+   "url": "https://guiltyberlin.ar/productos/short-tom-color-crow",
+   "precio": 55000,
+   "por_que": "Negro con relieve acanalado y pierna amplia hasta la rodilla: la textura suma el gesto y el oscuro asienta el volumen del B3."
+  },
+  {
+   "nombre": "Remera Regular 'D.E.R' - Grilla",
+   "marca": "Frères",
+   "url": "https://freres.ar/products/remera-regular-d-e-r-grillla",
+   "precio": 44000,
+   "por_que": "Negro con logo retro chico en violeta al pecho: base oscura con un gesto de color y corte regular que termina en cadera."
+  },
+  {
+   "nombre": "Gorra [ Lethal ]",
+   "marca": "NXBO",
+   "url": "https://nxbo.com.ar/productos/gorra-lethal",
+   "precio": 49000,
+   "por_que": "Negro gastado con tachas metálicas laterales: el gesto queda arriba, cerca del rostro, para noche o día libre con base tranquila."
+  },
+  {
+   "nombre": "Medias acanaladas",
+   "marca": "Cletas",
+   "url": "https://www.cletas.ar/productos/medias-yellow-1huiv",
+   "precio": 5648,
+   "por_que": "Amarillo de tu paleta en canalé con puño ondulado: medias foco que encienden el B4 cuando el resto va en neutros oscuros."
+  },
+  {
+   "nombre": "Sandalia Isla Unisex 35-45",
+   "marca": "Murucuya Calzados",
+   "url": "https://www.murucuyacalzados.com/productos/sandalia-isla-unisex-35-45",
+   "precio": 85000,
+   "por_que": "Negro mate con plataforma de suela gruesa y tiras cruzadas sobre la banda: un calzado de verano con presencia para el B4."
+  },
+  {
+   "nombre": "CAMPERA UZI",
+   "marca": "Bodacious Clothing",
+   "url": "https://www.bodaciousclothing.com/productos/campera-uzi",
+   "precio": 65000,
+   "por_que": "Frisa negra con vivo blanco lateral y largo corto que termina en cadera alta: el vivo suma un gesto sin salir del neutro."
+  },
+  {
+   "nombre": "ZAPATILLA THOR",
+   "marca": "Varonil Sastrería",
+   "url": "https://varonilhombres.com.ar/productos/zapatilla-thor",
+   "precio": 90000,
+   "por_que": "Cuero blanco total con perforado lateral y suela chunky con cuerpo: base limpia que le da peso al pie sin sumar ruido."
+  },
+  {
+   "nombre": "MOCHILA PALERMO BLACK",
+   "marca": "Catriel Buenos Aires",
+   "url": "https://catrielbuenosaires.com/productos/mochila-palermo-black",
+   "precio": 154000,
+   "por_que": "Cuero negro liso con cierres y herrajes plateados: pieza de inversión que acompaña la sastrería de base sin competir."
+  },
+  {
+   "nombre": "Cinturón Kyoto Blanco",
+   "marca": "Dorian",
+   "url": "https://dorianargentina.com/cinturon-kyoto-blanco",
+   "precio": 104500,
+   "por_que": "Cuero blanco puro con hebilla de metal envejecido: marca la cintura del tiro alto y suma un gesto claro sobre negro o denim."
+  },
+  {
+   "nombre": "Remera Suite",
+   "marca": "King of the Kongo",
+   "url": "https://kingofthekongo.com.ar/productos/remera-suite-15dbv",
+   "precio": 67760,
+   "por_que": "Cuerpo negro con mangas ranglan blancas y vivos de ribb: remera retro de corte boxy con la gráfica Enjoy Coke de aire ochentoso."
+  },
+  {
+   "nombre": "SACO BASTIEN - NEGRO",
+   "marca": "Garçon García",
+   "url": "https://garcongarcia.com.ar/productos/saco-bastien",
+   "precio": 316800,
+   "por_que": "Negro con solapa de muesca, dos botones y hombro con cuerpo: sastrería base que define la línea del hombro sin competir."
+  },
+  {
+   "nombre": "Cinto Mac",
+   "marca": "Mixtos",
+   "url": "https://hellomixtos.com/producto/cinto-mac-2",
+   "precio": 63650,
+   "por_que": "Cuero negro con doble pespunte y hebilla rectangular plateada: marca la cintura en el tiro medio o alto y sube la línea."
+  },
+  {
+   "nombre": "Waffle Tee SUMMER Black",
+   "marca": "Brüder",
+   "url": "https://www.bruderstreetwear.com.ar/productos/waffle-espalda-logo-adelante-vkxj9",
+   "precio": 60099,
+   "por_que": "Waffle negro con estampa rosa frío en la espalda: corte boxy y corto que termina arriba de la cadera, para noche o día libre."
+  },
+  {
+   "nombre": "BERMUDA ACTIVE STATIC",
+   "marca": "Kabrakuervo",
+   "url": "https://kabrakuervo.com/productos/bermuda-active-static",
+   "precio": 82000,
+   "por_que": "Felpa negra con estampa tribal en gris plata y pierna amplia: bermuda de día libre con cintura de cordón que sostiene el tiro."
+  },
+  {
+   "nombre": "WORLDWIDE JACKET",
+   "marca": "TEOD",
+   "url": "https://www.teod.com.ar/productos/worldwide-jacket-vmnzd",
+   "precio": 130000,
+   "por_que": "Gabardina negra tipo work jacket con cuello camisero y puño y cintura elastizados: corta en cadera alta, con un parche que suma gesto."
+  },
+  {
+   "nombre": "Campera de Cuero de Hombre",
+   "marca": "Zafiro Tienda",
+   "url": "https://zafirotienda.com.ar/productos/campera-de-cuero-de-hombre",
+   "precio": 398000,
+   "por_que": "Cuero negro café racer con hombro acolchado y cuello mao con apertura: define la línea alta, y las franjas rojas suman el gesto."
+  },
+  {
+   "nombre": "Bolso de Viaje de Cuero Negro",
+   "marca": "Cerro Club Original",
+   "url": "https://www.cerrocluboriginal.com.ar/productos/bolso-de-viaje-de-cuero-negro-1buxr",
+   "precio": 300000,
+   "por_que": "Cuero negro graneado con herrajes plateados y correa al hombro: pieza de inversión que acompaña la sastrería sin competir."
+  },
+  {
+   "nombre": "BIG DREAMZ POLO (negro)",
+   "marca": "Shaka Cmmnty",
+   "url": "https://sh-aka.com.ar/productos/big-dreamz-polo-negro-7xoy0",
+   "precio": 72000,
+   "por_que": "Piqué negro con cuello camisero y bordados en amarillo: largo que corta en cadera alta y un gesto gráfico sobre una base oscura."
+  },
+  {
+   "nombre": "Pantalón Wild Black",
+   "marca": "Tienda Fuego",
+   "url": "https://www.tiendafuego.com.ar/productos/pantalon-wild-black-1atyu",
+   "precio": 119900,
+   "por_que": "Negro de gabardina con pierna amplia y cordón de ajuste en cintura: wide con cintura marcada, base oscura con un gesto de forma.​"
+  },
+  {
+   "nombre": "Camisa para smoking negra",
+   "marca": "Sastrería Windsor",
+   "url": "https://www.sastreriawindsor.com.ar/productos/camisacuellopalomita",
+   "precio": 159000,
+   "por_que": "Negro con pechera de alforzas y cuello cutaway con apertura: sastrería de noche que enmarca el rostro y ordena el pecho."
+  },
+  {
+   "nombre": "Campera Napalán BOMBER cuero de oveja negro",
+   "marca": "Cueros Mi Campo",
+   "url": "https://www.cuerosmicampo.com.ar/productos/campera-napalan-bomber-cuero-de-oveja-negro",
+   "precio": 712000,
+   "por_que": "Napalán negro con cuello de corderito ancho y hebillas: suma volumen arriba, define el hombro y el ruedo corta en cadera."
+  },
+  {
+   "nombre": "Camisa Saint",
+   "marca": "Qiú Urbano",
+   "url": "https://qiuurbano.com.ar/productos/abrigo-blas-copia-1i4bj",
+   "precio": 320000,
+   "por_que": "Cuero negro con cuello camisero, costura al hueso y bolsillos de parche: sobrecamisa con cuerpo que define el hombro y corta en cadera."
+  },
+  {
+   "nombre": "Mocasin Gamuza con vincha negro (205048)",
+   "marca": "Mc Shoes",
+   "url": "https://mcshoes.com.ar/productos/mocasin-gamuza-con-vincha-negro-205048",
+   "precio": 261000,
+   "por_que": "Gamuza negra con vincha y suela de cuero: mocasín de sastrería que suma textura al pie sin salir del registro base."
+  },
+  {
+   "nombre": "Camisa Monroy",
+   "marca": "Fly55",
+   "url": "https://fly55.com.ar/productos/camisa-de-vestir-art-1369",
+   "precio": 45000,
+   "por_que": "Blanco puro en tejido con microtextura y cuello recto: base limpia, de corte entallado, que termina en la cadera."
+  },
+  {
+   "nombre": "CHALECO UFA",
+   "marca": "Honoré Japón",
+   "url": "https://www.honorejapon.com.ar/productos/chaleco-ufa",
+   "precio": 170000,
+   "por_que": "Chaleco negro de cinco botones con pinzas y puntas en V: marca la cintura y corta en cadera alta, sastrería japonesa de base."
+  },
+  {
+   "nombre": "Campera de Cuero Hombre - OCTAVIO",
+   "marca": "Alma Cueros",
+   "url": "https://almacueros.com.ar/productos/campera-de-cuero-hombre-octavio",
+   "precio": 230900,
+   "por_que": "Cuero negro con acolchado en hombros y mangas, cuello mao con broche: define la línea del hombro y queda como base de inversión."
+  },
+  {
+   "nombre": "CHALECO DENIM OLIVO",
+   "marca": "Rock Jeans",
+   "url": "https://www.rockandjeans.com.ar/productos/chaleco-denim-olivo-uv204",
+   "precio": 25000,
+   "por_que": "Denim azul medio con recortes que marcan cintura y bolsillos parche: chaleco vintage que suma un gesto sobre camisa lisa."
+  }
+ ],
+ "salen": [
+  {
+   "nombre": "Buzo Boxy Script Petróleo Stripe",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CLUB ROOM Saco Gris Talle 44",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "SACO CADIZ - GRIS",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Zapatillas Umpire KOTK Blue",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "ADIDAS Campera Azul Talle L",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "AHIRU BELT",
+   "marca": "Panni Margot",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Baggy Carpenter Black",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Baggy Pant Rock",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BANANA REPUBLIC Camisa Manga Larga Escocés Talle L",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BANDOLERA MAU - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Bermuda Active",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Bermuda Black Void",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Bermuda Cipre Gris",
+   "marca": "Fiera",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Bermuda Cut",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Bermuda Denim",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Bermuda Denim Carpenter",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Bermuda Drift Black",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Bermuda Pocket Black",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Bermuda Sign",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Bermuda Stripe",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BILLETERA CROCCO - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BILLETERA FRANCE - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BOLSO LUMIERE - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BOLSO RICH - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BOLSO RICH CUERO - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Borcegos Hikes - Atanado Negro",
+   "marca": "MMartinez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Borcegos Nero - Atanado Negro",
+   "marca": "MMartinez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Borcegos Ragged - Gastado Gris",
+   "marca": "MMartinez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BURGUES Campera Celeste Talle L",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BUZO ALBER GRIS - GRIS",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Buzo Boxy Fit Cuello Luxury Essentials",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Buzo Boxy Fit Cuello Luxury Essentials II",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Buzo Chomba Sing Black Stripe",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Buzo Cr. Lx. [ Gris Oscuro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Buzo Cr. Lx. [ Negro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BUZO DAVID BORDO - BORGONA",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BUZO DAVID GRIS - GRIS",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BUZO DAVID NEGRO - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BUZO FRANK - AZUL MARINO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BUZO HOODIE EPIC GRIS - GRIS",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BUZO HOODIE MEMBER - AZUL MARINO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Buzo Ivy Velvet Rose",
+   "marca": "Tienda Fuego",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BUZO NAOMI - CELESTE",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BUZO OLI - GRIS",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Buzo perris",
+   "marca": "Limay Denim",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Buzo Stint",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Buzo Suede Black",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Buzo Suede Grey",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Buzo Velvet Boxy Verde",
+   "marca": "Tienda Fuego",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BUZO WAFLE C/CAPUCHA - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "BUZO WAFLE C/REDONDO - AZUL MARINO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMISA ANNIE - AZUL",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMISA BARI - BLANCO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMISA CHLOE BLANCO - BLANCO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMISA CHLOE CELESTE - CELESTE",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMISA CHLOE NEGRO - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Camisa Dave Azul",
+   "marca": "Tienda Fuego",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Camisa Fade",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMISA FORLI - Celeste",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMISA JUNIOR - Negro",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMISA LINEN - BLANCO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMISA LINEN MAO - 100% LINO - AZUL MARINO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMISA NOVA BARI - BLANCO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMISA TURIN - BLANCO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Campera Buzo Rebelion",
+   "marca": "Fiera",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMPERA KORUSETTO",
+   "marca": "Panni Margot",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Campera Nomad",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMPERA PULL MARINO - AZUL MARINO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Campera Static [ Negro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Campera Tempo [ Negro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAMPERITA WAFFLE - AZUL MARINO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Camperon 3D",
+   "marca": "Panni Margot",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAP AIME - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAP ATELLIER - BLANCO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAP PANO - GRIS",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CAP VINT - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Cardigan Cloudy",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CARDIGAN KYLIAN - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CARTIER Lentes de Sol Dorado",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CHALECO BLESS GRIS - GRIS",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Chaqueta Hiper [ Negro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Chomba London (Gris)",
+   "marca": "Tienda Fuego",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "CINTURON COBRA - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "DRAGO Saco Gris Talle L",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Entero Roy",
+   "marca": "Fiera",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "ERMENEGILDO ZEGNA Cinturón Faja con Moño Bordeaux",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "GIESSO Sweater Abierto Negro Talle L",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "GIRAFF Zapatos Negro Talle 42",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Gorro Profecia",
+   "marca": "Fiera",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Hoodie Boxy Script Melange",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Hoodie Chewbacca [ Black ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Hoodie Distopic [ Negro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Jean Curve Black",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Jean Donna Flecos",
+   "marca": "Fiera",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "JEAN LOOSE BLUE - Azul",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Jean Mega Baggy",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Jog Alliance Black",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "JOGGING ACID - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "JOGGING NAOMI - OCEANO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Jogging Recto Circle VS ASH",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Kongo Team Knit Black",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "LES COPAINS Conjunto X2 Bordeaux",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "MARUCCI Pantalon Rayado Talle L",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Mocasines Luvo - Claro Oscuro Gris",
+   "marca": "MMartinez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Mocasines Siro - Claro Oscuro Gris",
+   "marca": "MMartinez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Mocasines Timeless - Claro Oscuro Gris",
+   "marca": "MMartinez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "MONEDERO FRANCE - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Pant Classic",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Pant Nova",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Pant Nova Grey",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Pant Skater",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Pant Team KOTK",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Pantalon Both [ Carbon ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Pantalon Both [ Negro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "PANTALON CADIZ - GRIS",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Pantalon District [ Gris ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Pantalon Done [ Negro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "PANTALON KORDA NEGRO - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "PANTALON LINEN - AZUL MARINO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "PANTALON NIZA - BLANCO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "PANTALON OCTANS - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Pantalon Sam [ Negro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "PANTALON SIENNA - AZUL MARINO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Pantalón Kode",
+   "marca": "Panni Margot",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Parachute Wash Black",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Parachute Washed",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "POLERA CABO - AZUL MARINO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Polo Drama",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Polo Gift Off White",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Polo Gloria KOTK",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "POLO MONACO - CELESTE",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "POLO MONZA - BLANCO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "RALPH LAUREN Camisa Manga Corta Estampado Talle L",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "RAPPERS Campera Negro Talle L",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "REEBOK Zapatillas Azul Talle 42,5",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Remera B2Basic Premium [ Carbon ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Remera B2Basic Premium [ Mel. Oscuro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Remera Boxy Sailor",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "REMERA COLORS - AZUL MARINO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "REMERA COLORS V - AZUL MARINO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "REMERA DREAM - BLANCO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Remera Drill",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Remera Eternity",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Remera Fukaketsu",
+   "marca": "Panni Margot",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Remera Hyve [ Negro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Remera Mnky Trench",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "REMERA POCKET LINEN - BLANCO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Remera Power",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Remera Pray",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Remera Raglan Boxy Fit VS Crew II",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Remera Vinyl",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Rompeviento con Capucha New Circle",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "SACON SILVESTRE SHORT MARINO - AZUL MARINO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "SIN MARCA Tapado Azul Talle L",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "SIN MARCA Tapado Color Azul Talle L",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "SIN MARCA Tapado Gris Talle L",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Sweater Art Support [ Negro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "SWEATER BONNIE - AZUL MARINO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Sweater Matter [ Gris ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Sweater Ravers Sport 01 [ Negro / Gris ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Sweater Ravers Sport 02 [ Negro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Sweater Ravers Sport 03 [ Negro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Sweater Rayas Gruesas [ Blanco / Negro ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Sweater Reid [ Gris ]",
+   "marca": "Luxo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Sweater tejido Blackout batik",
+   "marca": "Guilty Berlin",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Sweater tejido bordado Guilty - Marine",
+   "marca": "Guilty Berlin",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Sweater TEJIDOS RAQUEL Gris Talle L",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "TAPADO KIMONO BRUSHED",
+   "marca": "Panni Margot",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "TARJETERO LEON - AZUL",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "TRENCH FIREWALL",
+   "marca": "Panni Margot",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "TRENCH FIREWALL BLUE",
+   "marca": "Panni Margot",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "ZAPATILLA ALCORTA - NEGRO",
+   "marca": "Garçon García",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Zapatillas Goru KOTK B&W",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Zapatillas Umpire KOTK Grey",
+   "marca": "King of the Kongo",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Zapatos Marmo - Atanado Negro",
+   "marca": "MMartinez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "ZARA Camisa Manga Corta Bordeaux Talle L",
+   "marca": "Juan Perez",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Zip Hoodie Boxy Fit Circle VS Azul Francia",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Zip Hoodie Boxy Fit Circle VS Violeta",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Zip Hoodie Boxy Sign CI",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Zip Hoodie Script Stripe",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  },
+  {
+   "nombre": "Zip Hoodie Sign",
+   "marca": "Vieja Scul",
+   "motivo": "la tienda la dio de baja"
+  }
+ ],
+ "looks": [
+  {
+   "look": "El aula",
+   "sale": "CAMISA BARI - BLANCO",
+   "entra": "Camisa Fuji White",
+   "marca": "Panni Margot"
+  },
+  {
+   "look": "El aula",
+   "sale": "Zapatos Eminent - Negro",
+   "entra": "Mocasines Timeless - Negro",
+   "marca": "MMartinez"
+  },
+  {
+   "look": "La reunión",
+   "sale": "SACO CADIZ - GRIS",
+   "entra": "SACO GREGORY - AZUL MARINO",
+   "marca": "Garçon García"
+  },
+  {
+   "look": "La reunión",
+   "sale": "CAMISA CHLOE NEGRO - NEGRO",
+   "entra": "Camisa Fuji",
+   "marca": "Panni Margot"
+  },
+  {
+   "look": "La reunión",
+   "sale": "PANTALON CADIZ - GRIS",
+   "entra": "PANTALON MAURICE - AZUL MARINO",
+   "marca": "Garçon García"
+  },
+  {
+   "look": "El laboratorio",
+   "sale": "Buzo Boxy Script Petróleo Stripe",
+   "entra": "Buzo Boxy Script Night Stripe",
+   "marca": "Vieja Scul"
+  },
+  {
+   "look": "El laboratorio",
+   "sale": "CAMISA CHLOE CELESTE - CELESTE",
+   "entra": "Francia Interno Rayado",
+   "marca": "Giorgio Redaelli"
+  },
+  {
+   "look": "El laboratorio",
+   "sale": "Jean wide azul",
+   "entra": "Jean wide azul rio",
+   "marca": "Limay Denim"
+  },
+  {
+   "look": "La noche",
+   "sale": "Cruzada Black & Niquel",
+   "entra": "Bruno Black & Niquel",
+   "marca": "Tauro Cuer"
+  },
+  {
+   "look": "La noche",
+   "sale": "Sastre Black (T.44) — sastrero negro",
+   "entra": "Pant Jogger Negro",
+   "marca": "Vieja Scul"
+  },
+  {
+   "look": "El día libre",
+   "sale": "Jean recto negro gastado",
+   "entra": "Pantalón Wild Black",
+   "marca": "Tienda Fuego"
+  }
+ ],
+ "marcas_nuevas": [
+  "Alma Cueros",
+  "Astton Buenos Aires",
+  "Bodacious Clothing",
+  "Bomba Project",
+  "Britches",
+  "Brüder",
+  "Bullbenny",
+  "Cara Cruz Jeans",
+  "Catriel Buenos Aires",
+  "Cavaliery",
+  "Cerro Club Original",
+  "Cletas",
+  "Colantuono",
+  "Cross Clothing",
+  "Cueros Mi Campo",
+  "Dorian",
+  "El Arriero Cueros",
+  "FL Indumentaria",
+  "Fly55",
+  "Francuir",
+  "Fresh Store",
+  "Frères",
+  "Giesso",
+  "Giorgio Redaelli",
+  "Guido",
+  "Guns Leather",
+  "Honoré Japón",
+  "JIN'S DENIM",
+  "Kabrakuervo",
+  "La Kilo Vintage",
+  "Luz Ballestero",
+  "MYM Cueros",
+  "Mc Shoes",
+  "Midway",
+  "Mixtos",
+  "Murucuya Calzados",
+  "NXBO",
+  "Negro Oscuro",
+  "Outfix",
+  "PURS",
+  "Pasotti",
+  "Perramus",
+  "Qiú Urbano",
+  "RAMÍREZ",
+  "Renno Calzados",
+  "Rochas",
+  "Rock Jeans",
+  "Sastrería Windsor",
+  "Shaka Cmmnty",
+  "Sinless by MCH",
+  "Sir Fausto",
+  "TEOD",
+  "The Dark King",
+  "The Vintage Hole",
+  "Toche",
+  "Varonil Sastrería",
+  "Wayfarer",
+  "Zafiro Tienda"
+ ],
+ "gasto_usd": 2.08
+}
