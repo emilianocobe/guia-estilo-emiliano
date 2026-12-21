@@ -57,6 +57,10 @@ def main():
         if os.path.exists(os.path.join(AQUI, "data", "ciclo", "candidatas.json")) else {}
     fecha = (meta.get("fecha") or "")[:10]
     fecha_txt = "/".join(reversed(fecha.split("-"))) if fecha else "—"
+    if not fecha and os.path.exists(SALIDA):
+        # sin candidatas.json (no se publica) se conserva la fecha de la última lectura
+        m = re.search(r"relevados el <strong>([0-9/]+)</strong>", open(SALIDA, encoding="utf-8").read())
+        fecha_txt = m.group(1) if m else fecha_txt
 
     # — cabecera, portón, memoria —
     doc = cambiar(doc, "<title>Tu shop a medida · Emiliano</title>", "<title>Tu shop a medida · Vicky</title>")
@@ -90,9 +94,9 @@ def main():
     doc = re.sub(r'<div class="perch" role="radiogroup"[^\n]*</div>',
                  f'<div class="perch" role="radiogroup" aria-label="Los percheros de tu guardarropa">{botones}</div>', doc, count=1)
     doc = cambiar(doc, "var cat=0, blo=''", f"var cat={vivas[0]}, blo=''")
-    doc = cambiar(doc, "grupoRadio([].slice.call(document.querySelectorAll('.perch button')),function(i){cat=i;pintar(true);},true);",
+    doc = cambiar(doc, "grupoRadio([].slice.call(document.querySelectorAll('.perch button')),function(i){cat=i;repintar();},true);",
                   "var perchas=[].slice.call(document.querySelectorAll('.perch button'));\n"
-                  "    grupoRadio(perchas,function(i){cat=+perchas[i].getAttribute('data-c');pintar(true);},true);")
+                  "    grupoRadio(perchas,function(i){cat=+perchas[i].getAttribute('data-c');repintar();},true);")
 
     # — las cifras —
     precios = [f[3] for f in items if f[3]]

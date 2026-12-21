@@ -506,6 +506,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ultramar);outline-o
   color:var(--g75);margin:16px 0 12px;font-variant-numeric:tabular-nums}
 .prod .sello{position:absolute;top:8px;left:8px;font-family:var(--display);font-weight:600;font-size:8.5px;
   letter-spacing:.16em;text-transform:uppercase;background:var(--tinta);color:var(--papel);padding:5px 7px;border-radius:2px}
+.prod .sello.nueva{background:var(--ultramar)}
 .prod{position:relative}
 .mas{display:block;margin:22px auto 0;font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.22em;
   text-transform:uppercase;background:var(--papel);border:1px solid var(--tinta);border-radius:2px;
@@ -911,19 +912,22 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ultramar);outline-o
       });
       if(ord==='asc') l=l.slice().sort(function(a,b){return (a[3]||1e9)-(b[3]||1e9);});
       else if(ord==='desc') l=l.slice().sort(function(a,b){return (b[3]||0)-(a[3]||0);});
-      // lo que hoy se puede comprar va primero; lo agotado o caído queda al final, en el mismo orden
+      // lo que hoy se puede comprar va primero; con el orden curado, lo que entró este mes encabeza;
+      // lo agotado o caído queda al final, en el mismo orden
+      var nueva=function(f){return (ord==='c' && esNueva(f))?0:1;};
       return l.map(function(f,i){return [f,i];})
-        .sort(function(x,y){return (x[0][10]?1:0)-(y[0][10]?1:0) || x[1]-y[1];})
+        .sort(function(x,y){return (x[0][10]?1:0)-(y[0][10]?1:0) || nueva(x[0])-nueva(y[0]) || x[1]-y[1];})
         .map(function(x){return x[0];});
     }
     var NIVN=['Base','Puente','Expresión'], BLON=['B1','B2','B3','B4'];
+    function esNueva(f){ return !!(PC.ciclo && f[13]===PC.ciclo); }
     function ficha(f){
       var art=document.createElement('article');
       art.className='prod'+(f[10]?' agotado':'')+(esMio(f[1])?' mio':'');
       art.innerHTML=
         (f[2]?'<div class="ph"><img src="'+img(f[2])+'" alt="Foto de producto: '+f[0].replace(/"/g,'&quot;')+
           '" loading="lazy" width="640" height="853" referrerpolicy="no-referrer"></div>':'')+
-        (f[9]?'<span class="sello">Elegida</span>':'')+
+        (f[9]?'<span class="sello">Elegida</span>':(esNueva(f)&&!f[10]?'<span class="sello nueva">Nueva</span>':''))+
         (esMio(f[1])?'<span class="sello-mio">Lo tenés</span>':'')+
         '<button class="tengo-btn" aria-pressed="'+(esMio(f[1])?'true':'false')+'" aria-label="'+
           (esMio(f[1])?'Sacar de tu placard: ':'Guardar en tu placard: ')+f[0].replace(/"/g,'&quot;')+'">'+

@@ -201,11 +201,11 @@ def pintar_looks(doc, lk):
         if not sec:
             continue
         cuerpo = sec.group(2)
-        cuerpo = re.sub(r'(<p class="tesis[^"]*">).*?(</p>)', lambda m: m.group(1) + L["tesis"] + m.group(2), cuerpo, 1, re.S)
-        cuerpo = re.sub(r'(<p class="nota[^"]*">).*?(</p>)', lambda m: m.group(1) + L["nota"] + m.group(2), cuerpo, 1, re.S)
+        cuerpo = re.sub(r'(<p class="tesis[^"]*">).*?(</p>)', lambda m: m.group(1) + L["tesis"] + m.group(2), cuerpo, count=1, flags=re.S)
+        cuerpo = re.sub(r'(<p class="nota[^"]*">).*?(</p>)', lambda m: m.group(1) + L["nota"] + m.group(2), cuerpo, count=1, flags=re.S)
         n = len(L["piezas"])
-        cuerpo = re.sub(r"<span>\d+ piezas?</span>", f"<span>{n} pieza{'s' if n != 1 else ''}</span>", cuerpo, 1)
-        cuerpo = re.sub(r"(El look completo · <b>)\$ [\d.]+(</b>)", lambda m: m.group(1) + pesos(L["total"]) + m.group(2), cuerpo, 1)
+        cuerpo = re.sub(r"<span>\d+ piezas?</span>", f"<span>{n} pieza{'s' if n != 1 else ''}</span>", cuerpo, count=1)
+        cuerpo = re.sub(r"(El look completo · <b>)\$ [\d.]+(</b>)", lambda m: m.group(1) + pesos(L["total"]) + m.group(2), cuerpo, count=1)
         doc = doc[:sec.start(2)] + cuerpo + doc[sec.end(2):]
     return doc
 
@@ -241,16 +241,20 @@ def cifras(doc_shop, doc_guia, pc, hoy):
     precios = [f[3] for f in pc["items"] if f[3]]
     por_nivel = [sum(1 for f in pc["items"] if f[6] == k) for k in range(3)]
     s = doc_shop
-    s = re.sub(r'(Todo lo que pasa el filtro</span><span class="cifra"[^>]*>)\d+(</span><span class="unidad">prendas en 9 percheros · de )\$ [\d.]+ a \$ [\d.]+',
-               lambda m: f"{m.group(1)}{n}{m.group(2)}{pesos(min(precios))} a {pesos(max(precios))}", s, 1)
+    s = re.sub(r'(Todo lo que pasa el filtro</span><span class="cifra"[^>]*>)\d+(</span><span class="unidad">prendas en \d+ percheros · de )\$ [\d.]+ a \$ [\d.]+',
+               lambda m: f"{m.group(1)}{n}{m.group(2)}{pesos(min(precios))} a {pesos(max(precios))}", s, count=1)
     for k, nombre in enumerate(("base", "puente", "expresión")):
-        s = re.sub(r"(</span> %s · )\d+" % nombre, lambda m: m.group(1) + str(por_nivel[k]), s, 1)
+        s = re.sub(r"(</span> %s · )\d+" % nombre, lambda m: m.group(1) + str(por_nivel[k]), s, count=1)
     s = re.sub(r"cada una de las \d+ prendas", f"cada una de las {n} prendas", s)
-    s = re.sub(r"(Precios y stock relevados el <strong>)[\d/]+(</strong>)", lambda m: m.group(1) + hoy.strftime("%d/%m/%Y") + m.group(2), s, 1)
+    s = re.sub(r"(Precios y stock relevados el <strong>)[\d/]+(</strong>)", lambda m: m.group(1) + hoy.strftime("%d/%m/%Y") + m.group(2), s, count=1)
     a = arranque(pc)
     if a:
-        s = re.sub(r'(Tu arranque mínimo</span><span class="cifra"[^>]*>)\$ [\d.]+(</span><span class="unidad">)[^<—]*?( — los pasos)',
-                   lambda m: m.group(1) + pesos(a[0]) + m.group(2) + a[1] + m.group(3), s, 1)
+        def poner(m):
+            viejo = m.group(3)
+            # se conserva la coletilla de cada shop: " — los pasos 01 a 03…" o ": tu base"
+            cola = viejo[viejo.index(" — "):] if " — " in viejo else (viejo[viejo.rindex(": "):] if ": " in viejo else "")
+            return m.group(1) + pesos(a[0]) + m.group(2) + a[1] + cola
+        s = re.sub(r'(Tu arranque mínimo</span><span class="cifra"[^>]*>)[^<]*(</span><span class="unidad">)([^<]*)', poner, s, count=1)
     g = re.sub(r"\d+ prendas de estas marcas que pasan tu análisis", f"{n} prendas de estas marcas que pasan tu análisis", doc_guia)
     return s, g
 

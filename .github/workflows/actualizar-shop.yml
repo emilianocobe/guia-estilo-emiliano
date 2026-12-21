@@ -1,5 +1,6 @@
 name: Actualizar el shop
 
+# Corre para los dos dossiers: Emiliano (hombre/) y Vicky (mujer/).
 # Dos usos:
 #  · Releer (el botón del shop): relee la ficha de cada prenda publicada y corrige
 #    precio, stock por talle y lo agotado. Gratis, unos minutos.
@@ -55,6 +56,18 @@ jobs:
             python tools/verificar-guardarropa.py --aplicar | tee informe.txt
           fi
 
+      # lo de Vicky no frena lo de Emiliano: si falla, se ve en el informe y lo demás sigue
+      - name: Releer las fichas de Vicky
+        if: "!startsWith(env.ALCANCE, 'Probar')"
+        continue-on-error: true
+        run: |
+          echo "" | tee -a informe.txt; echo "── Vicky ──" | tee -a informe.txt
+          if [ "$ALCANCE" = "Solo las elegidas" ]; then
+            python tools/verificar-guardarropa.py --raiz mujer --elegidas --aplicar | tee -a informe.txt
+          else
+            python tools/verificar-guardarropa.py --raiz mujer --aplicar | tee -a informe.txt
+          fi
+
       - name: Preparar el ciclo
         if: startsWith(env.ALCANCE, 'Ciclo') || startsWith(env.ALCANCE, 'Probar')
         run: pip install --quiet anthropic pillow
@@ -77,6 +90,11 @@ jobs:
           python tools/ciclo/barrido.py --solo "Panni" | tee -a informe.txt
           python tools/ciclo/curar.py --maximo 5 --por-marca 5 | tee -a informe.txt
           python tools/ciclo/publicar.py --ensayo | tee -a informe.txt
+          V="--raiz mujer --perfil mujer/perfil/vicky.json"
+          echo "" | tee -a informe.txt; echo "── Prueba de Vicky ──" | tee -a informe.txt
+          python tools/ciclo/barrido.py $V --solo "MYM Cueros" | tee -a informe.txt
+          python tools/ciclo/curar.py $V --maximo 5 --por-marca 5 | tee -a informe.txt
+          python tools/ciclo/publicar.py $V --ensayo | tee -a informe.txt
 
       - name: Altas, bajas, looks y cifras
         if: startsWith(env.ALCANCE, 'Ciclo')
@@ -84,12 +102,24 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python tools/ciclo/publicar.py | tee -a informe.txt
 
+      - name: Ciclo de Vicky (catálogo, curaduría, altas y bajas)
+        if: startsWith(env.ALCANCE, 'Ciclo')
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          V="--raiz mujer --perfil mujer/perfil/vicky.json"
+          echo "" | tee -a informe.txt; echo "── Ciclo de Vicky ──" | tee -a informe.txt
+          python tools/ciclo/barrido.py $V | tee -a informe.txt
+          python tools/ciclo/curar.py $V | tee -a informe.txt
+          python tools/ciclo/publicar.py $V | tee -a informe.txt
+
       - name: Publicar lo que haya cambiado
         if: "!startsWith(env.ALCANCE, 'Probar')"
         run: |
           git config user.name "Verificador del shop"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain hombre/shop.html)" ]; then
+          if [ -n "$(git status --porcelain hombre/shop.html mujer/shop.html)" ]; then
             echo "PUBLICADO=si" >> "$GITHUB_ENV"
             MENSAJE="Shop al día: precios y stock releídos de cada tienda"
             case "$ALCANCE" in Ciclo*) MENSAJE="Ciclo del mes: prendas nuevas, bajas y looks al día";; esac
@@ -99,7 +129,8 @@ jobs:
             MENSAJE="Shop releído: sin cambios en las tiendas"
           fi
           # hombre/data/al-dia.json cambia siempre: es la fecha de "última lectura" que muestra la web
-          git add hombre/shop.html hombre/looks.html hombre/index.html hombre/data
+          git add hombre/shop.html hombre/looks.html hombre/index.html hombre/data \
+                  mujer/shop.html mujer/looks.html mujer/index.html mujer/data
           git commit -m "$MENSAJE"
           git pull --rebase origin main
           git push

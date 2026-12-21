@@ -310,7 +310,13 @@ def main():
     ap.add_argument("--elegidas", action="store_true", help="solo las de la primera selección")
     ap.add_argument("--desde", type=int, default=0, help="empezar en la prenda N (para ir por tandas)")
     ap.add_argument("--cuantas", type=int, default=0, help="verificar sólo N prendas desde ahí")
+    ap.add_argument("--raiz", help="carpeta del dossier (por defecto hombre/)")
     args = ap.parse_args()
+    if args.raiz:
+        global RAIZ, REGISTRO, DOC
+        RAIZ = os.path.abspath(args.raiz)
+        REGISTRO = os.path.join(RAIZ, "data")
+        DOC = _donde_viven_las_prendas()
 
     doc = open(DOC, encoding="utf-8").read()
     fichas, pc, span = leer_guia(doc, args.elegidas)
