@@ -1063,7 +1063,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ultramar);outline-o
       });
       if(ord==='asc') l=l.slice().sort(function(a,b){return (a[3]||1e9)-(b[3]||1e9);});
       else if(ord==='desc') l=l.slice().sort(function(a,b){return (b[3]||0)-(a[3]||0);});
-      return l;
+      // lo que hoy se puede comprar va primero; lo agotado o caído queda al final, en el mismo orden
+      return l.map(function(f,i){return [f,i];})
+        .sort(function(x,y){return (x[0][10]?1:0)-(y[0][10]?1:0) || x[1]-y[1];})
+        .map(function(x){return x[0];});
     }
     var NIVN=['Base','Puente','Expresión'], BLON=['B1','B2','B3','B4'];
     function ficha(f){
@@ -1117,7 +1120,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ultramar);outline-o
       var frag=document.createDocumentFragment();
       for(var i=grid.children.length;i<hasta;i++) frag.appendChild(ficha(l[i]));
       grid.appendChild(frag);
-      cuenta.textContent=l.length? ('Mostrando '+hasta+' de '+l.length) : 'Nada con ese filtro';
+      var hoy=l.filter(function(f){return !f[10];}).length;
+      cuenta.textContent=l.length? ('Mostrando '+hasta+' de '+l.length+' · '+(hoy===1?'1 disponible':hoy+' disponibles')+' hoy en tu talle') : 'Nada con ese filtro';
       marcador();
       grid.style.display=l.length?'':'none';
       mas.hidden = hasta>=l.length;
@@ -1236,7 +1240,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ultramar);outline-o
     if(!b) return;
     var vigia=null, vioCorrer=false;
     function hora(iso){ var f=new Date(iso);
-      return f.toLocaleDateString('es-AR',{day:'numeric',month:'numeric'})+' a las '+f.toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit'}); }
+      return f.toLocaleDateString('es-AR',{day:'numeric',month:'numeric'})+' a las '+f.toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit',hour12:false})+' h'; }
     function hace(iso){ var m=Math.max(0,Math.round((Date.now()-Date.parse(iso))/60000));
       return m<1?'recién':m===1?'hace 1 minuto':'hace '+m+' minutos'; }
     function plural(n,uno,varios){ return n+' '+(n===1?uno:varios); }
