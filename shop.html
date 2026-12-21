@@ -684,8 +684,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ultramar);outline-o
       <p class="v-datos">Ponerlo al día</p>
       <h3>Volver a leer cada tienda</h3>
       <p>Recorre la ficha real de cada una de las 553 prendas y actualiza el precio, el stock de tu talle y lo que se haya agotado. Tarda unos minutos y deja el shop al día solo.</p>
-      <p style="margin-top:10px"><span class="ojo">Trabaja sobre esta selección, no la amplía:</span> revisa las prendas que ya están acá, no sale a buscar prendas nuevas.</p>
+      <p style="margin-top:10px"><span class="ojo">Y una vez por mes se renueva solo:</span> el día 1 recorre el catálogo completo de todas tus marcas, suma lo nuevo que pasa tu análisis, saca lo que ya no está y recompone tus looks.</p>
       <p class="aldia-ultima" id="aldia-ultima" hidden></p>
+      <p class="aldia-ultima" id="aldia-mes" hidden></p>
     </div>
     <div>
       <button type="button" class="boton-ext" id="aldia-b" disabled><span class="pulso" aria-hidden="true"></span><span id="aldia-t">Releer las tiendas</span></button>
@@ -1254,6 +1255,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ultramar);outline-o
         ult.innerHTML='<b>Última lectura:</b> '+hora(u.fecha)+' · '+u.revisadas+' prendas revisadas · '
           +(partes.length?partes.join(' · '):'todo seguía igual')+'.';
         ult.hidden=false;
+      }).catch(function(){});
+      fetch('data/ciclo/ultimo.json?'+Date.now()).then(function(r){ return r.ok?r.json():null; }).then(function(u){
+        if(!u||!u.mes) return;
+        var m=document.getElementById('aldia-mes'), partes=[];
+        partes.push(u.entran?plural(u.entran,'prenda nueva','prendas nuevas'):'ninguna prenda nueva');
+        if(u.salen) partes.push(plural(u.salen,'prenda salió','prendas salieron'));
+        if(u.looks&&u.looks.length) partes.push(plural(u.looks.length,'pieza de tus looks cambió','piezas de tus looks cambiaron'));
+        if(u.marcas_nuevas&&u.marcas_nuevas.length) partes.push(plural(u.marcas_nuevas.length,'marca nueva','marcas nuevas')+': '+u.marcas_nuevas.slice(0,4).join(', ')+(u.marcas_nuevas.length>4?'…':''));
+        m.innerHTML='<b>Renovación de '+u.mes+':</b> '+partes.join(' · ')+'.';
+        m.hidden=false;
       }).catch(function(){});
     }
     function pintar(e){

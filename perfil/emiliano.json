@@ -1,0 +1,478 @@
+{
+ "cliente": "Emiliano",
+ "descripcion": "Perfil que usa el ciclo mensual del shop: talles, paleta, silueta, niveles y voz. Cambiando este archivo, el mismo ciclo sirve para otra persona.",
+ "genero": "hombre",
+ "categorias": [
+  "pantalon",
+  "buzo",
+  "remera",
+  "camisa",
+  "calzado",
+  "campera",
+  "accesorio",
+  "abrigo",
+  "saco"
+ ],
+ "talles": {
+  "pantalon": [
+   "44",
+   "L",
+   "3"
+  ],
+  "buzo": [
+   "L",
+   "3"
+  ],
+  "remera": [
+   "L",
+   "3"
+  ],
+  "camisa": [
+   "L",
+   "44",
+   "3"
+  ],
+  "calzado": [
+   "42",
+   "43"
+  ],
+  "campera": [
+   "L",
+   "3"
+  ],
+  "accesorio": [
+   "U"
+  ],
+  "abrigo": [
+   "L",
+   "3"
+  ],
+  "saco": [
+   "L",
+   "44",
+   "3"
+  ]
+ },
+ "talles_por_tienda": {
+  "Panni Margot": {
+   "saco": "U",
+   "camisa": "2",
+   "pantalon": "3",
+   "abrigo": "3",
+   "accesorio": "3",
+   "calzado": "42,43",
+   "buzo": "U",
+   "campera": "U",
+   "remera": "U"
+  },
+  "Tienda Fuego": {
+   "campera": "2",
+   "calzado": "42,43",
+   "buzo": "L",
+   "camisa": "L",
+   "remera": "U",
+   "pantalon": "44"
+  },
+  "Vieja Scul": {
+   "buzo": "L",
+   "accesorio": "U",
+   "pantalon": "L",
+   "remera": "3",
+   "campera": "L"
+  },
+  "Guilty Berlin": {
+   "camisa": "L",
+   "buzo": "1",
+   "remera": "L"
+  },
+  "Fiera": {
+   "camisa": "L",
+   "pantalon": "L",
+   "accesorio": "4",
+   "buzo": "L",
+   "campera": "L",
+   "abrigo": "L",
+   "remera": "U"
+  },
+  "King of the Kongo": {
+   "campera": "L",
+   "calzado": "42,43",
+   "pantalon": "3",
+   "buzo": "L",
+   "camisa": "L",
+   "remera": "L"
+  },
+  "Limay Denim": {
+   "campera": "4",
+   "pantalon": "44",
+   "buzo": "3",
+   "accesorio": "18",
+   "remera": "4"
+  },
+  "Juan Perez": {
+   "saco": "U",
+   "campera": "U",
+   "camisa": "U",
+   "accesorio": "U",
+   "buzo": "U",
+   "calzado": "42,43",
+   "abrigo": "U",
+   "pantalon": "U"
+  },
+  "Tauro Cuer": {
+   "campera": "L",
+   "accesorio": "U"
+  },
+  "Terrible Enfant": {
+   "calzado": "42,43",
+   "accesorio": "U"
+  },
+  "MMartinez": {
+   "calzado": "42,43"
+  },
+  "Luxo": {
+   "pantalon": "L",
+   "buzo": "L",
+   "campera": "L",
+   "remera": "L"
+  },
+  "Garçon García": {
+   "pantalon": "44",
+   "saco": "L",
+   "accesorio": "U",
+   "buzo": "L",
+   "camisa": "L",
+   "campera": "L",
+   "abrigo": "L",
+   "remera": "L",
+   "calzado": "42,43"
+  },
+  "Style Vintage": {
+   "saco": "U",
+   "camisa": "U",
+   "campera": "U",
+   "buzo": "U",
+   "abrigo": "U",
+   "pantalon": "U",
+   "calzado": "43"
+  }
+ },
+ "paleta": [
+  [
+   "#FFFFFF",
+   "Neutros fríos"
+  ],
+  [
+   "#EEF8F7",
+   "Neutros fríos"
+  ],
+  [
+   "#BAC5CB",
+   "Neutros fríos"
+  ],
+  [
+   "#B9C3C2",
+   "Neutros fríos"
+  ],
+  [
+   "#7C8685",
+   "Neutros fríos"
+  ],
+  [
+   "#616B6A",
+   "Neutros fríos"
+  ],
+  [
+   "#39464C",
+   "Neutros fríos"
+  ],
+  [
+   "#202529",
+   "Neutros fríos"
+  ],
+  [
+   "#1C1D1F",
+   "Neutros fríos"
+  ],
+  [
+   "#000000",
+   "Neutros fríos"
+  ],
+  [
+   "#5F9DD0",
+   "Azules"
+  ],
+  [
+   "#4FA2D4",
+   "Azules"
+  ],
+  [
+   "#0096D1",
+   "Azules"
+  ],
+  [
+   "#2165A4",
+   "Azules"
+  ],
+  [
+   "#006C90",
+   "Azules"
+  ],
+  [
+   "#004D91",
+   "Azules"
+  ],
+  [
+   "#0045AC",
+   "Azules"
+  ],
+  [
+   "#001B6C",
+   "Azules"
+  ],
+  [
+   "#000060",
+   "Azules"
+  ],
+  [
+   "#006380",
+   "Verdes y petróleos"
+  ],
+  [
+   "#008486",
+   "Verdes y petróleos"
+  ],
+  [
+   "#00575E",
+   "Verdes y petróleos"
+  ],
+  [
+   "#053947",
+   "Verdes y petróleos"
+  ],
+  [
+   "#00684D",
+   "Verdes y petróleos"
+  ],
+  [
+   "#1A5036",
+   "Verdes y petróleos"
+  ],
+  [
+   "#487B42",
+   "Verdes y petróleos"
+  ],
+  [
+   "#2D402A",
+   "Verdes y petróleos"
+  ],
+  [
+   "#2E4E0F",
+   "Verdes y petróleos"
+  ],
+  [
+   "#AC1639",
+   "Rojos y vinos"
+  ],
+  [
+   "#BE1B3A",
+   "Rojos y vinos"
+  ],
+  [
+   "#951631",
+   "Rojos y vinos"
+  ],
+  [
+   "#840000",
+   "Rojos y vinos"
+  ],
+  [
+   "#6E192C",
+   "Rojos y vinos"
+  ],
+  [
+   "#600001",
+   "Rojos y vinos"
+  ],
+  [
+   "#BD2E10",
+   "Rojos y vinos"
+  ],
+  [
+   "#B4BBD5",
+   "Violetas y magentas"
+  ],
+  [
+   "#8C6C9B",
+   "Violetas y magentas"
+  ],
+  [
+   "#874487",
+   "Violetas y magentas"
+  ],
+  [
+   "#7F3361",
+   "Violetas y magentas"
+  ],
+  [
+   "#5E0F7C",
+   "Violetas y magentas"
+  ],
+  [
+   "#440E59",
+   "Violetas y magentas"
+  ],
+  [
+   "#2E073E",
+   "Violetas y magentas"
+  ],
+  [
+   "#570D5A",
+   "Violetas y magentas"
+  ],
+  [
+   "#B32E81",
+   "Violetas y magentas"
+  ],
+  [
+   "#BE4C91",
+   "Violetas y magentas"
+  ],
+  [
+   "#D85F82",
+   "Violetas y magentas"
+  ],
+  [
+   "#D65385",
+   "Violetas y magentas"
+  ],
+  [
+   "#BB1C56",
+   "Violetas y magentas"
+  ],
+  [
+   "#312E39",
+   "Violetas y magentas"
+  ],
+  [
+   "#221239",
+   "Violetas y magentas"
+  ],
+  [
+   "#261027",
+   "Violetas y magentas"
+  ],
+  [
+   "#33091F",
+   "Violetas y magentas"
+  ],
+  [
+   "#EAEB9F",
+   "Amarillos y el único marrón"
+  ],
+  [
+   "#CCB13E",
+   "Amarillos y el único marrón"
+  ],
+  [
+   "#DAB101",
+   "Amarillos y el único marrón"
+  ],
+  [
+   "#581C00",
+   "Amarillos y el único marrón"
+  ]
+ ],
+ "color": {
+  "tuyo": 8,
+  "pariente": 16,
+  "nota": "Distancia CIEDE2000 entre el color medido en la foto y el tono más cercano de la paleta.",
+  "regla": "Una prenda entra si su color dominante real cae en esta paleta o es pariente cercano (mismo frío, misma profundidad). Los cálidos apagados, beiges, camel, mostaza cálida, naranjas y marrones claros quedan afuera salvo los cuatro cálidos que la paleta incluye."
+ },
+ "bloques": [
+  [
+   "B1",
+   "Del busto hacia arriba",
+   "Hombro definido",
+   "Hombreras, costura al hueso, tejido con cuerpo. Acá se corrige el hombro suave — y es el bloque que más se ve sentado, en una reunión o dando clase."
+  ],
+  [
+   "B2",
+   "Del busto a la cadera",
+   "Corte en cadera alta",
+   "Remeras y camisas terminan en la cadera alta, nunca pasando la mitad de la nalga. Sacos con leve forma en cintura y doble abertura trasera."
+  ],
+  [
+   "B3",
+   "De la pelvis a las rodillas",
+   "Tiro medio o alto, siempre",
+   "Tu bloque más ancho: el tiro sube la línea de cintura y alarga la pierna. El volumen escala por nivel, el tiro no se negocia."
+  ],
+  [
+   "B4",
+   "De las rodillas a los pies",
+   "Calzado con presencia",
+   "La base que equilibra el volumen de arriba. Suela con cuerpo, y las medias como foco cuando el resto está tranquilo."
+  ]
+ ],
+ "niveles": [
+  [
+   "Base",
+   "Sastrería, neutros, cortes clásicos. Estructura para clases, reuniones, presentaciones: solidez y criterio."
+  ],
+  [
+   "Puente",
+   "Estructura reconocible con un quiebre: la base de siempre más un gesto (un color de la paleta, una textura, una forma). Registro de agencia."
+  ],
+  [
+   "Expresión",
+   "Color, estampado, siluetas amplias, referencias literales (anime, city pop), elegido con contexto. Eventos, noche, día libre."
+  ]
+ ],
+ "silueta": [
+  "Hombros suaves, cadera levemente más ancha que los hombros, contextura esbelta, torso más largo que el promedio.",
+  "B1: hombro definido — hombreras, costura al hueso, tejido con cuerpo.",
+  "B2: remeras y camisas que terminan en la cadera alta; sacos con leve forma en cintura y doble abertura trasera.",
+  "B3: tiro medio o alto en los tres niveles; el volumen de la pierna escala con el nivel: recto en base, wide con cintura marcada en puente, babucha o monpe en expresión.",
+  "B4: calzado con presencia, suela con cuerpo; las medias como foco cuando el resto está tranquilo.",
+  "Rostro ovalado: cuellos rectos o con apertura; los cuellos muy altos y cerrados estiran todavía más la línea."
+ ],
+ "universo": "Invierno profundo; city pop y anime como código de pertenencia; sastrería, cuero de inversión, denim, vintage, tipologías japonesas.",
+ "voz": {
+  "registro": "Efectos y decisiones, no reglas. Frase corta, concreta, en segunda persona implícita, castellano rioplatense.",
+  "evitar": [
+   "corregir",
+   "disimular",
+   "defecto",
+   "permitido",
+   "prohibido",
+   "nunca",
+   "jamás",
+   "evitar",
+   "compensar"
+  ]
+ },
+ "tiendas_shop": {
+  "Panni Margot": "https://pannimargot.com/",
+  "Tienda Fuego": "https://www.tiendafuego.com.ar/",
+  "Vieja Scul": "https://www.viejascul.com.ar/",
+  "Guilty Berlin": "https://guiltyberlin.ar/",
+  "Fiera": "https://fiera.ar/",
+  "King of the Kongo": "https://kingofthekongo.com.ar/",
+  "Limay Denim": "https://www.limaydenim.com/",
+  "Juan Perez": "https://juanperez.com.ar/",
+  "Tauro Cuer": "https://www.taurocuer.com/",
+  "Terrible Enfant": "https://terribleenfant.com/",
+  "MMartinez": "https://mmartinez.com.ar/",
+  "Luxo": "https://luxo.com.ar/",
+  "Garçon García": "https://www.garzongarcia.com.ar/",
+  "Style Vintage": "https://www.stylevintage.com.ar/"
+ },
+ "estacion": "invierno profundo",
+ "genero_texto": {
+  "es": "de hombre",
+  "otro": "Si la foto muestra a una mujer o el corte es claramente femenino, no entra."
+ },
+ "descartes": "si contradice la silueta (tiro bajo, skinny, remeras largas que pasan la mitad de la nalga, hombro caído sin estructura en una prenda de B1 en nivel Base)",
+ "guia_bloques": "dónde trabaja la prenda (pantalón y bermuda → 2; calzado y medias → 3; remeras y camisas → 1, o 0 si su aporte es el hombro o el cuello; sacos, camperas y abrigos → 0 o 1 según qué definan)"
+}

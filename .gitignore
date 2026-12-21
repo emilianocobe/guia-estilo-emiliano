@@ -12,3 +12,6 @@ data/verificacion-*.json
 # cache de wrangler: no va al repo
 worker/.wrangler/
 .wrangler/
+
+# el ciclo mensual: la lista cruda del barrido pesa y se regenera cada vez
+data/ciclo/candidatas.json

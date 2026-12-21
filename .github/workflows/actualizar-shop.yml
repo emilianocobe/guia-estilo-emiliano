@@ -1,18 +1,26 @@
 name: Actualizar el shop
 
-# Se dispara a mano. Relee la ficha real de cada prenda ya publicada y corrige
-# precio, stock por talle y lo agotado. NO sale a buscar prendas nuevas: trabaja
-# sobre la selección entregada, no la amplía.
+# Dos usos:
+#  · Releer (el botón del shop): relee la ficha de cada prenda publicada y corrige
+#    precio, stock por talle y lo agotado. Gratis, unos minutos.
+#  · Ciclo completo (el día 1 de cada mes, solo): además recorre el catálogo entero
+#    de todas las marcas, suma lo nuevo que pasa el análisis (Claude mira cada prenda
+#    con el perfil), da de baja lo que ya no está, recompone los looks y actualiza las
+#    cifras. Publica sin aprobación previa.
 on:
+  schedule:
+    - cron: '0 10 1 * *'   # día 1 de cada mes, 7 h de Argentina
   workflow_dispatch:
     inputs:
       alcance:
-        description: Qué verificar
+        description: Qué hacer
         type: choice
         default: Todo el shop
         options:
           - Todo el shop
           - Solo las elegidas
+          - Ciclo completo (buscar prendas nuevas)
+          - Probar el ciclo (5 prendas, sin publicar)
 
 permissions:
   contents: write
@@ -26,6 +34,10 @@ concurrency:
 jobs:
   verificar:
     runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      # el cron no trae inputs: lo programado es siempre el ciclo completo
+      ALCANCE: ${{ inputs.alcance || 'Ciclo completo (buscar prendas nuevas)' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -35,32 +47,65 @@ jobs:
 
       - name: Releer las fichas de cada tienda
         id: verificar
+        if: "!startsWith(env.ALCANCE, 'Probar')"
         run: |
-          if [ "${{ inputs.alcance }}" = "Solo las elegidas" ]; then
+          if [ "$ALCANCE" = "Solo las elegidas" ]; then
             python tools/verificar-guardarropa.py --elegidas --aplicar | tee informe.txt
           else
             python tools/verificar-guardarropa.py --aplicar | tee informe.txt
           fi
 
+      - name: Preparar el ciclo
+        if: startsWith(env.ALCANCE, 'Ciclo') || startsWith(env.ALCANCE, 'Probar')
+        run: pip install --quiet anthropic pillow
+
+      - name: Recorrer el catálogo de todas las marcas
+        if: startsWith(env.ALCANCE, 'Ciclo')
+        run: python tools/ciclo/barrido.py | tee -a informe.txt
+
+      - name: Curar lo nuevo con Claude
+        if: startsWith(env.ALCANCE, 'Ciclo')
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python tools/ciclo/curar.py | tee -a informe.txt
+
+      - name: Prueba del ciclo (una marca, 5 prendas, sin publicar)
+        if: startsWith(env.ALCANCE, 'Probar')
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python tools/ciclo/barrido.py --solo "Panni" | tee -a informe.txt
+          python tools/ciclo/curar.py --maximo 5 --por-marca 5 | tee -a informe.txt
+          python tools/ciclo/publicar.py --ensayo | tee -a informe.txt
+
+      - name: Altas, bajas, looks y cifras
+        if: startsWith(env.ALCANCE, 'Ciclo')
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python tools/ciclo/publicar.py | tee -a informe.txt
+
       - name: Publicar lo que haya cambiado
+        if: "!startsWith(env.ALCANCE, 'Probar')"
         run: |
           git config user.name "Verificador del shop"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -n "$(git status --porcelain shop.html)" ]; then
             echo "PUBLICADO=si" >> "$GITHUB_ENV"
             MENSAJE="Shop al día: precios y stock releídos de cada tienda"
+            case "$ALCANCE" in Ciclo*) MENSAJE="Ciclo del mes: prendas nuevas, bajas y looks al día";; esac
           else
             echo "Nada cambió: el shop ya estaba al día."
             echo "PUBLICADO=no" >> "$GITHUB_ENV"
             MENSAJE="Shop releído: sin cambios en las tiendas"
           fi
           # data/al-dia.json cambia siempre: es la fecha de "última lectura" que muestra la web
-          git add shop.html data
+          git add shop.html looks.html index.html data
           git commit -m "$MENSAJE"
           git pull --rebase origin main
           git push
 
       - name: Publicar la web
+        if: "!startsWith(env.ALCANCE, 'Probar')"
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "La web se publica sola con el push."
