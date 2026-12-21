@@ -133,7 +133,17 @@ def fichas(valor):
 UNICO = {"U", "UNICO", "UNICA", "UNIQUE", "ONESIZE", "DEFAULT", "TU"}
 
 
-def talle_disponible(variantes, objetivos, cat):
+LETRAS = {"XXS", "XS", "S", "M", "L", "XL", "XXL", "XXXL", "2XL", "3XL"}
+
+
+def talle_declarado(texto):
+    """Talle que la pieza única anuncia en su nombre u opción ('T.46', 'Talle 44,5', 'XL'), o None."""
+    t = sin_tildes(str(texto or "")).upper()
+    m = re.search(r"\b(?:T\.?|TALLE|TALLA|NRO\.?|N°)\s*(\d{1,2}(?:[.,]5)?|X{0,3}[SL]|M|[2-3]XL)\b", t)
+    return m.group(1).replace(",", ".") if m else None
+
+
+def talle_disponible(variantes, objetivos, cat, nombre=""):
     """Devuelve (talles_en_stock, objetivo_usado) o (None, None) si tu talle no está.
 
     variantes: [{"ops": [...], "disp": bool|None, "stock": int|None, "precio": int|None}]
@@ -143,6 +153,12 @@ def talle_disponible(variantes, objetivos, cat):
         return None, None
     if cat == "accesorio" or len(variantes) == 1:
         v = next((v for v in variantes if v["disp"] is not False), None)
+        # pieza única que anuncia un talle: tiene que ser uno de los tuyos
+        if v and cat != "accesorio":
+            dicho = talle_declarado(nombre) or next((talle_declarado("T " + o) for o in v["ops"] if talle_declarado("T " + o)), None)
+            validos = {p.upper() for o in objetivos for p in o.split(",")}
+            if dicho and dicho not in validos and dicho not in UNICO:
+                return None, None
         return ([("U", v["stock"])], "U") if v else (None, None)
     for obj in objetivos:
         partes = obj.split(",")
@@ -459,7 +475,7 @@ def recorrer_tienda(t, perfil):
             if not p.get("en_stock"):
                 cuenta["sin_talle"] += 1; continue
             variantes = confirmar_woo(p) or variantes
-        hay, obj = talle_disponible(variantes, objetivos, cat)
+        hay, obj = talle_disponible(variantes, objetivos, cat, p["nombre"])
         if not hay:
             cuenta["sin_talle"] += 1; continue
         precios = [v["precio"] for v in variantes if v.get("precio")]
