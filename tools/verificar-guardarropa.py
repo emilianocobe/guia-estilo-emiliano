@@ -414,6 +414,13 @@ def main():
         if f != antes:
             tocadas += 1
 
+    # el resumen público que la página del shop muestra como "última lectura"
+    with open(os.path.join(REGISTRO, "al-dia.json"), "w", encoding="utf-8") as fh:
+        json.dump({"fecha": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                   "revisadas": len(res), "sin_cambios": ok, "precio": len(cambios),
+                   "a_medias": len(parciales), "no_verificables": len(dudas), "ya_no": len(bajas)},
+                  fh, ensure_ascii=False, indent=1)
+
     bloque = "var PC=" + json.dumps(pc, ensure_ascii=False, separators=(",", ":")) + ";\n"
     nuevo = doc[:span[0]] + bloque + doc[span[1]:]
     if nuevo != doc:

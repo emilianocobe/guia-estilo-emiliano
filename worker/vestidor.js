@@ -220,6 +220,69 @@ async function anotar(env, ip) {
   ]);
 }
 
+/* ── ponerlo al día: el botón del shop dispara el workflow de GitHub ──
+   La clave de GitHub (GH_TOKEN) vive acá, nunca en la página. Sólo puede correr ese
+   workflow, y como mucho una vez cada ALDIA_HORAS: lo peor que puede hacer un visitante
+   es que las tiendas se relean antes de tiempo. */
+const GH_REPO = (env) => env.GH_REPO || 'emilianocobe/guia-estilo-emiliano';
+const GH_WORKFLOW = (env) => env.GH_WORKFLOW || 'actualizar-shop.yml';
+
+async function github(env, ruta, opciones = {}) {
+  const r = await fetch(`https://api.github.com/repos/${GH_REPO(env)}/actions/workflows/${GH_WORKFLOW(env)}${ruta}`, {
+    ...opciones,
+    headers: {
+      Authorization: `Bearer ${env.GH_TOKEN}`,
+      Accept: 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+      'User-Agent': 'vestidor-emiliano',
+      ...(opciones.body ? { 'Content-Type': 'application/json' } : {}),
+    },
+  });
+  return r;
+}
+
+async function estadoAldia(env) {
+  const horas = Number(env.ALDIA_HORAS || 6);
+  const r = await github(env, '/runs?per_page=1');
+  if (!r.ok) return { error: `GitHub contestó ${r.status}` };
+  const run = (await r.json()).workflow_runs?.[0];
+  const pedido = Number((await env.CUPOS.get('aldia:pedido')) || 0);
+  const desde = Math.max(pedido, run ? Date.parse(run.created_at) : 0);
+  const proxima = desde ? desde + horas * 3600e3 : 0;
+  // GitHub tarda unos segundos en mostrar la corrida recién pedida: mientras tanto, en cola
+  const recienPedida = pedido && (!run || Date.parse(run.created_at) < pedido - 5e3) && Date.now() - pedido < 120e3;
+  const corriendo = recienPedida || (run && run.status !== 'completed');
+  return {
+    estado: corriendo ? 'corriendo' : Date.now() < proxima ? 'espera' : 'libre',
+    corrida: run && !recienPedida
+      ? { estado: run.status, resultado: run.conclusion, empezo: run.created_at, termino: run.updated_at }
+      : null,
+    proxima: proxima ? new Date(proxima).toISOString() : null,
+    horas,
+  };
+}
+
+async function aldia(req, env, origen) {
+  if (!env.GH_TOKEN) {
+    return responder({ error: 'al Worker le falta la clave de GitHub' }, 500, origen);
+  }
+  const e = await estadoAldia(env);
+  if (e.error) return responder(e, 502, origen);
+  if (req.method === 'GET') return responder(e, 200, origen);
+  if (req.method !== 'POST') return responder({ error: 'usá GET o POST' }, 405, origen);
+
+  if (e.estado === 'corriendo') return responder({ ...e, error: 'ya se están leyendo las tiendas' }, 409, origen);
+  if (e.estado === 'espera') return responder({ ...e, error: 'todavía no pasó el tiempo entre lecturas' }, 429, origen);
+
+  const r = await github(env, '/dispatches', {
+    method: 'POST',
+    body: JSON.stringify({ ref: 'main', inputs: { alcance: 'Todo el shop' } }),
+  });
+  if (r.status !== 204) return responder({ error: `GitHub no aceptó el pedido (${r.status})` }, 502, origen);
+  await env.CUPOS.put('aldia:pedido', String(Date.now()), { expirationTtl: 86400 * 2 });
+  return responder(await estadoAldia(env), 202, origen);
+}
+
 /* ── sólo contesta a los orígenes que vos declaraste ── */
 function permitido(req, env) {
   const origen = req.headers.get('Origin') || '';
@@ -254,6 +317,7 @@ export default {
     const ip = req.headers.get('CF-Connecting-IP') || 'sin-ip';
 
     if (ruta === '/cupo') return responder(await cupo(env, ip), 200, origen);
+    if (ruta === '/aldia') return aldia(req, env, origen);
     if (ruta !== '/vestir') return responder({ error: 'ruta desconocida' }, 404, origen);
     if (req.method !== 'POST') return responder({ error: 'usá POST' }, 405, origen);
     if (!env.GEMINI_API_KEY) return responder({ error: 'al Worker le falta la clave' }, 500, origen);

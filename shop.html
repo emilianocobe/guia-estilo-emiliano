@@ -543,6 +543,26 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ultramar);outline-o
 .prod .sello-mio{position:absolute;top:8px;left:8px;z-index:2;font-family:var(--display);font-weight:600;
   font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;background:var(--ultramar);color:var(--papel);
   padding:5px 7px;border-radius:2px}
+/* — ponerlo al día: el botón relee las tiendas de verdad — */
+.aldia{border:1px solid var(--g25);border-radius:2px;padding:clamp(18px,3vw,32px);
+  display:grid;grid-template-columns:minmax(240px,1.25fr) minmax(210px,.8fr);gap:clamp(18px,3vw,38px);align-items:center;
+  margin-top:clamp(30px,5vw,52px)}
+@media(max-width:760px){.aldia{grid-template-columns:1fr}}
+.aldia h3{font-weight:600;font-size:clamp(20px,2.6vw,26px);line-height:1.2;margin:6px 0 9px}
+.aldia p{font-size:14.5px;line-height:1.5;color:var(--g75);max-width:52ch}
+.aldia .ojo{color:var(--tinta)}
+.aldia .aldia-ultima{margin-top:14px;padding-top:12px;border-top:1px solid var(--g25);font-size:13px}
+.aldia-ultima b{color:var(--tinta);font-weight:600}
+.boton-ext{display:inline-flex;align-items:center;gap:9px;font-family:var(--display);font-weight:600;font-size:11px;
+  letter-spacing:.2em;text-transform:uppercase;text-decoration:none;background:var(--tinta);color:var(--papel);
+  border:0;border-radius:2px;padding:17px 22px;min-height:44px;cursor:pointer}
+.boton-ext:hover,.boton-ext:focus-visible{background:var(--ultramar)}
+.boton-ext[disabled]{background:var(--g06);color:var(--g75);box-shadow:inset 0 0 0 1px var(--g25);cursor:default}
+.boton-ext .pulso{width:8px;height:8px;border-radius:50%;background:var(--menta);display:none}
+.boton-ext[data-corriendo] .pulso{display:inline-block;animation:pulso 1.2s ease-in-out infinite}
+@keyframes pulso{50%{opacity:.25}}
+.aldia #aldia-estado{font-size:12.5px;margin-top:12px;line-height:1.45;min-height:2.9em}
+#aldia-estado a{color:var(--ultramar)}
 @media (prefers-reduced-motion:reduce){
   .vis .riel,.vis .cel,.vis .aguja{animation:none!important;transform:none}
   .aguja{transition:none}
@@ -663,13 +683,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ultramar);outline-o
     <div>
       <p class="v-datos">Ponerlo al día</p>
       <h3>Volver a leer cada tienda</h3>
-      <p>Recorre la ficha real de cada una de las 553 prendas y corrige el precio, el stock de tu talle y lo que se haya agotado. Tarda unos minutos y deja el shop actualizado solo.</p>
-      <p style="margin-top:10px"><span class="ojo">Trabaja sobre esta selección, no la amplía:</span> revisa las prendas que ya están acá, no sale a buscar prendas nuevas. Para eso hace falta un barrido nuevo de los catálogos.</p>
-      <div class="cmd">python tools/verificar-guardarropa.py --aplicar</div>
+      <p>Recorre la ficha real de cada una de las 553 prendas y actualiza el precio, el stock de tu talle y lo que se haya agotado. Tarda unos minutos y deja el shop al día solo.</p>
+      <p style="margin-top:10px"><span class="ojo">Trabaja sobre esta selección, no la amplía:</span> revisa las prendas que ya están acá, no sale a buscar prendas nuevas.</p>
+      <p class="aldia-ultima" id="aldia-ultima" hidden></p>
     </div>
     <div>
-      <a class="boton-ext" href="https://github.com/emilianocobe/guia-estilo-emiliano/actions/workflows/actualizar-shop.yml" target="_blank" rel="noopener">Actualizar el shop ↗</a>
-      <p style="font-size:12.5px;color:var(--g75);margin-top:12px;line-height:1.45">Abre GitHub, donde se dispara con el botón <em>Run workflow</em>. También corre en tu máquina con la línea de arriba.</p>
+      <button type="button" class="boton-ext" id="aldia-b" disabled><span class="pulso" aria-hidden="true"></span><span id="aldia-t">Releer las tiendas</span></button>
+      <p id="aldia-estado" aria-live="polite">Consultando…</p>
     </div>
   </div>
 </section>
@@ -1207,6 +1227,70 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ultramar);outline-o
 
 
 })();
+
+  /* — ponerlo al día: pide la lectura al Worker y sigue su avance — */
+  (function(){
+    var API='https://vestidor-emiliano.hola-158.workers.dev/aldia';
+    var b=document.getElementById('aldia-b'), t=document.getElementById('aldia-t'),
+        est=document.getElementById('aldia-estado'), ult=document.getElementById('aldia-ultima');
+    if(!b) return;
+    var vigia=null, vioCorrer=false;
+    function hora(iso){ var f=new Date(iso);
+      return f.toLocaleDateString('es-AR',{day:'numeric',month:'numeric'})+' a las '+f.toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit'}); }
+    function hace(iso){ var m=Math.max(0,Math.round((Date.now()-Date.parse(iso))/60000));
+      return m<1?'recién':m===1?'hace 1 minuto':'hace '+m+' minutos'; }
+    function plural(n,uno,varios){ return n+' '+(n===1?uno:varios); }
+    function ultima(){
+      fetch('data/al-dia.json?'+Date.now()).then(function(r){ return r.ok?r.json():null; }).then(function(u){
+        if(!u) return;
+        var partes=[];
+        if(u.precio) partes.push(plural(u.precio,'precio cambió','precios cambiaron'));
+        if(u.ya_no) partes.push(plural(u.ya_no,'prenda ya no está','prendas ya no están')+' en tu talle');
+        if(u.a_medias) partes.push(plural(u.a_medias,'quedó','quedaron')+' con tu talle a medias');
+        ult.innerHTML='<b>Última lectura:</b> '+hora(u.fecha)+' · '+u.revisadas+' prendas revisadas · '
+          +(partes.length?partes.join(' · '):'todo seguía igual')+'.';
+        ult.hidden=false;
+      }).catch(function(){});
+    }
+    function pintar(e){
+      b.removeAttribute('data-corriendo');
+      if(e.estado==='corriendo'){
+        vioCorrer=true; b.disabled=true; b.setAttribute('data-corriendo',''); t.textContent='Leyendo las tiendas';
+        est.textContent=e.corrida
+          ?'Empezó '+hace(e.corrida.empezo)+'. Tarda unos minutos: podés dejar esta página abierta.'
+          :'En cola: arranca en unos segundos.';
+        seguir(15000); return;
+      }
+      parar();
+      var aviso='';
+      if(vioCorrer&&e.corrida&&e.corrida.estado==='completed'){
+        vioCorrer=false; ultima();
+        aviso=e.corrida.resultado==='success'
+          ?'Listo. La web publica los cambios en un par de minutos: <a href="" onclick="location.reload();return false">recargá la página</a> para verlos.'
+          :'Esta vez la lectura no pudo terminar. Probá de nuevo más tarde.';
+      }
+      t.textContent='Releer las tiendas';
+      b.disabled=e.estado==='espera';
+      var regla=e.estado==='espera'
+        ?'La próxima lectura se puede pedir el '+hora(e.proxima)+'.'
+        :'Tarda unos minutos. Se puede pedir una vez cada '+e.horas+' horas.';
+      est.innerHTML=aviso?aviso+'<br>'+regla:regla;
+    }
+    function fallo(){
+      parar(); b.disabled=true; b.removeAttribute('data-corriendo'); t.textContent='Releer las tiendas';
+      est.innerHTML='No pude conectar con el verificador. También se pide desde '
+        +'<a href="https://github.com/emilianocobe/guia-estilo-emiliano/actions/workflows/actualizar-shop.yml" target="_blank" rel="noopener">GitHub ↗</a>.';
+    }
+    function leer(r){ return r.json().then(function(j){ if(!j.estado) throw j; return j; }); }
+    function consultar(){ fetch(API).then(leer).then(pintar).catch(fallo); }
+    function seguir(ms){ parar(); vigia=setTimeout(consultar,ms); }
+    function parar(){ if(vigia){ clearTimeout(vigia); vigia=null; } }
+    b.addEventListener('click',function(){
+      b.disabled=true; t.textContent='Pidiendo la lectura'; est.textContent='';
+      fetch(API,{method:'POST'}).then(leer).then(pintar).catch(fallo);
+    });
+    ultima(); consultar();
+  })();
 </script>
 </body>
 </html>

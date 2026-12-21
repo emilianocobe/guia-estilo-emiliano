@@ -16,6 +16,12 @@ on:
 
 permissions:
   contents: write
+  pages: write
+
+# Una lectura por vez: si llega otro pedido mientras corre, espera su turno.
+concurrency:
+  group: actualizar-shop
+  cancel-in-progress: false
 
 jobs:
   verificar:
@@ -40,15 +46,24 @@ jobs:
         run: |
           git config user.name "Verificador del shop"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain shop.html data)" ]; then
-            git add shop.html data
-            git commit -m "Shop al día: precios y stock releídos de cada tienda"
-            git push
+          if [ -n "$(git status --porcelain shop.html)" ]; then
             echo "PUBLICADO=si" >> "$GITHUB_ENV"
+            MENSAJE="Shop al día: precios y stock releídos de cada tienda"
           else
             echo "Nada cambió: el shop ya estaba al día."
             echo "PUBLICADO=no" >> "$GITHUB_ENV"
+            MENSAJE="Shop releído: sin cambios en las tiendas"
           fi
+          # data/al-dia.json cambia siempre: es la fecha de "última lectura" que muestra la web
+          git add shop.html data
+          git commit -m "$MENSAJE"
+          git pull --rebase origin main
+          git push
+
+      - name: Publicar la web
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "La web se publica sola con el push."
 
       - name: Dejar el informe a la vista
         if: always()
