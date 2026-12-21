@@ -101,7 +101,7 @@ def altas(pc, hist, hoy):
         ya.add(clave(c["url"]))
         fila = [c["nombre"], c["url"], c["imagen"], c.get("precio") or 0, pc["cats"].index(c["categoria"]),
                 int(d["bloque"]), int(d["nivel"]), c["talle_txt"], d["por_que"].strip(), 0, 0, c["marca"],
-                c.get("talle_obj") or ""]
+                c.get("talle_obj") or "", f"{hoy:%Y-%m}"]   # [13] mes en que entró: el shop la muestra como Nueva
         nuevas.append(fila)
         hist.setdefault(clave(c["url"]), {})["alta"] = hoy.date().isoformat()
     return nuevas
@@ -228,8 +228,8 @@ def arranque(pc):
         talle = (f[12] if len(f) > 12 else "").replace(",", "/")
         nombre = re.sub(r"\s+-\s+.*$", "", f[0]).strip()
         nombre = " ".join(nombre.split()[:3])
-        if nombre.isupper():
-            nombre = nombre.capitalize()
+        # palabras en mayúscula sostenida (SACO GREGORY, PEDRO) → Saco Gregory, Pedro
+        nombre = " ".join(w.capitalize() if w.isupper() and len(w) > 1 else w for w in nombre.split())
         partes.append(nombre + (f" {talle}" if talle and talle != "U" else ""))
     return total, " + ".join(partes)
 
@@ -288,6 +288,8 @@ def main():
     entran = altas(pc, hist, hoy)
     # lo nuevo entra al final de su perchero: el shop ya ordena lo disponible primero
     pc["items"] += entran
+    if entran:
+        pc["ciclo"] = f"{hoy:%Y-%m}"
 
     usar_claude = bool(os.environ.get("ANTHROPIC_API_KEY")) and not args.ensayo
     cambios_looks = []
