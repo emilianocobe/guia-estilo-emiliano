@@ -89,7 +89,7 @@ jobs:
         run: |
           git config user.name "Verificador del shop"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain shop.html)" ]; then
+          if [ -n "$(git status --porcelain hombre/shop.html)" ]; then
             echo "PUBLICADO=si" >> "$GITHUB_ENV"
             MENSAJE="Shop al día: precios y stock releídos de cada tienda"
             case "$ALCANCE" in Ciclo*) MENSAJE="Ciclo del mes: prendas nuevas, bajas y looks al día";; esac
@@ -98,8 +98,8 @@ jobs:
             echo "PUBLICADO=no" >> "$GITHUB_ENV"
             MENSAJE="Shop releído: sin cambios en las tiendas"
           fi
-          # data/al-dia.json cambia siempre: es la fecha de "última lectura" que muestra la web
-          git add shop.html looks.html index.html data
+          # hombre/data/al-dia.json cambia siempre: es la fecha de "última lectura" que muestra la web
+          git add hombre/shop.html hombre/looks.html hombre/index.html hombre/data
           git commit -m "$MENSAJE"
           git pull --rebase origin main
           git push

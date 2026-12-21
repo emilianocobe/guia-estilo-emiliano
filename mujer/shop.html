@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<title>Tu shop a medida · Vicky</title>
+<meta name="description" content="El guardarropa de Vicky: prendas de sus marcas que pasan su paleta, su silueta y su talle. Majo Ciancaglini, Imagen Personal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="96.8 166.9 305.2 474.9"><path fill="%2329C4A6" d="M357.5 242.6C338.8 248.9 301.7 232 261.3 231.2 220.8 230.4 177 245.8 161.2 237.9 145.5 230 157.6 198.9 198.3 184.9 238.9 170.9 308.1 174.1 342.4 190.4 376.7 206.8 376.3 236.3 357.5 242.6"/><path fill="%231A02AF" d="M130.9 406.3C128.6 426.4 131.5 460.8 145.8 487.3 160 513.8 185.5 532.4 202.7 547.4 220 562.4 229.1 573.9 236 560.7 242.9 547.5 247.6 509.6 249.2 477.3 250.7 445 249.2 418.3 231.9 402.2 214.6 386.1 181.6 380.6 161.3 380.7 141 380.7 133.3 386.3 130.9 406.3"/><path fill="none" stroke="%23231F20" stroke-width="8" d="M375.8 265.9C373.4 252.1 371.1 238.4 352.2 228.8 333.4 219.2 298.1 213.9 264.6 215 231.1 216.2 199.4 224 180.3 236.3 161.2 248.5 154.6 265.3 162.7 278.1 170.7 291 193.4 300 221.3 301.8 249.1 303.6 281.9 298.2 292.7 287.1 303.5 276 292.1 259.3 276.3 254.8 260.4 250.3 240.1 258.1 235.9 268.6 231.7 279 243.7 292.2 266.4 297.3 289.1 302.4 322.6 299.4 349.8 293.1 377 286.8 398 277.2 375.8 265.9 353.7 254.5 288.5 241.4 230.2 240.5 171.9 239.6 120.5 250.9 110.6 295.8 100.8 340.6 132.5 419 166.8 481.2 201.2 543.3 238.3 589.4 265.2 613 292.1 636.6 308.9 637.8 319 627.4 329.2 616.9 332.8 594.8 333.1 581.6 333.4 568.5 330.4 564.3 318.4 564.3 306.5 564.3 285.5 568.5 288.5 572 291.5 575.6 318.4 578.6 341.2 575.3 363.9 572 382.4 562.5 386.6 555 390.8 547.5 380.6 542.1 365.4 543.3 350.1 544.5 329.8 552.3 311.6 555.6 293.3 558.9 277.2 557.7 275.4 552.6 273.6 547.5 286.1 538.6 296 530.2 305.9 521.8 313 514 319 514.3 325 514.6 329.8 523 335.8 520.9 341.7 518.8 348.9 506.3 360.6 510.5 372.2 514.6 388.4 535.6 385.7 539.2 383 542.7 361.5 529 351 511.9 340.6 494.9 341.2 474.6 348 462.9 354.9 451.3 368.1 448.3 374 453 380 457.8 378.8 470.3 371.6 474.2 364.5 478 351.3 473.3 335.8 469.2 320.2 465 302.3 461.4 293.9 463.8 285.5 466.1 286.7 474.5 293 478.6 299.3 482.8 310.7 482.8 314.5 459.2 318.4 435.6 314.8 388.4 312.1 363.3 309.5 338.2 307.7 335.2 305.9 332.3"/></svg>'>
+<style>
+/* ════════════════════════════════════════════════════════════
+   GUÍA DE ESTILO DE VICKY · 2.0
+   Sistema de marca: SISTEMA-MARCA-MAJO-CIANCAGLINI.md
+   El documento se abre como un guardarropas: portón, percheros,
+   color que se revela al tacto. La línea recorre; la mancha apoya.
+   ════════════════════════════════════════════════════════════ */
+:root{
+  --papel:#FFFFFF;
+  --tinta:#202020;
+  --lapiz:#231F20;
+  --menta:#29C4A6;
+  --ultramar:#1A02AF;
+  --g75:#4A4A4A; --g50:#8C8C8C; --g25:#C6C6C6; --g06:#F0F0EF;
+  --display:'Poppins',ui-sans-serif,system-ui,sans-serif;
+  --marca:'Antonio','Arial Narrow',ui-sans-serif,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--papel);color:var(--tinta);
+  font-family:var(--display);font-size:17px;line-height:1.55;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(20px,6.5vw,88px)}
+
+/* ---- grano fílmico perenne (textura de tela/papel) ---- */
+body::after{
+  content:"";position:fixed;inset:-50%;width:200%;height:200%;z-index:2000;pointer-events:none;
+  opacity:.04;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grano 1s steps(6) infinite;
+}
+@keyframes grano{0%{transform:translate(0,0)}20%{transform:translate(-3%,-4%)}40%{transform:translate(-6%,2%)}60%{transform:translate(3%,-5%)}80%{transform:translate(-2%,4%)}100%{transform:translate(2%,-2%)}}
+
+/* ---- portón: las puertas del guardarropas ---- */
+body.trabado{overflow:hidden;height:100svh}
+#porton{position:fixed;inset:0;z-index:3000;display:grid;place-items:center;background:var(--papel)}
+#porton .hoja{position:absolute;top:0;bottom:0;width:50.5%;background:var(--g06);border-right:1px solid var(--g25)}
+#porton .hoja.izq{left:0}
+#porton .hoja.der{right:0;border-right:none;border-left:1px solid var(--g25)}
+#porton .centro{position:relative;z-index:2;display:grid;justify-items:center;gap:22px;width:min(340px,82vw);text-align:center}
+#porton svg{width:min(132px,26vw);height:auto}
+#porton .trazo-p{stroke-dasharray:2300;stroke-dashoffset:2300;animation:dibujar 1.9s ease-out .25s forwards}
+#porton .mancha-p{opacity:0;animation:apoyar-p .45s ease-out forwards}
+#porton .mancha-p.a{animation-delay:1.7s}
+#porton .mancha-p.b{animation-delay:1.95s}
+#porton .clave{display:grid;gap:12px;justify-items:center;width:100%;opacity:0;animation:apoyar-p .5s ease 2.1s forwards}
+#porton .titulo{font-family:var(--marca);text-transform:uppercase;letter-spacing:.06em;font-size:clamp(15px,4vw,19px);color:var(--tinta)}
+#porton input{font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.26em;text-transform:uppercase;text-align:center;
+  background:transparent;border:none;border-bottom:1px solid var(--g25);padding:12px 6px;color:var(--tinta);width:min(250px,68vw);min-height:44px;border-radius:0}
+#porton input:focus{outline:none;border-bottom-color:var(--ultramar)}
+#porton .entrar{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.24em;text-transform:uppercase;
+  background:transparent;border:none;color:var(--tinta);cursor:pointer;padding:12px 10px;min-height:44px;position:relative}
+#porton .entrar::after{content:"";position:absolute;left:10px;right:10px;bottom:8px;height:2px;background:var(--ultramar);
+  transform:scaleX(.3);transform-origin:left;transition:transform .35s ease}
+#porton .entrar:hover::after,#porton .entrar:focus-visible::after{transform:scaleX(1)}
+#porton .err{min-height:15px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--ultramar)}
+#porton.mal .centro{animation:sacudir .38s}
+@keyframes sacudir{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+#porton.abre{pointer-events:none}
+#porton.abre .centro{animation:porton-svg .4s ease forwards}
+#porton.abre .hoja.izq{animation:hoja-izq .9s cubic-bezier(.7,0,.2,1) .15s forwards}
+#porton.abre .hoja.der{animation:hoja-der .9s cubic-bezier(.7,0,.2,1) .15s forwards}
+@keyframes hoja-izq{to{transform:translateX(-101%)}}
+@keyframes hoja-der{to{transform:translateX(101%)}}
+@keyframes porton-svg{to{opacity:0}}
+@keyframes porton-fin{to{visibility:hidden}}
+@keyframes apoyar-p{to{opacity:1}}
+@keyframes dibujar{to{stroke-dashoffset:0}}
+
+/* ---- voces ---- */
+.v-marca{font-family:var(--marca);text-transform:uppercase;letter-spacing:.02em}
+.v-datos{font-family:var(--display);font-weight:600;text-transform:uppercase;
+  letter-spacing:.32em;font-size:11px;color:var(--g75)}
+.v-datos.chica{font-size:10px}
+.display{font-weight:400;line-height:.92;letter-spacing:-.01em}
+.display.xl{font-size:clamp(52px,9.5vw,128px);line-height:.88}
+h2.display{font-size:clamp(38px,6vw,84px)}
+h3{font-weight:600;font-size:clamp(19px,2.2vw,24px);line-height:1.25}
+p{max-width:62ch}
+strong{font-weight:700}
+.lead{font-size:clamp(18px,2vw,22px);line-height:1.5}
+.mut{color:var(--g75)}
+.ac{color:var(--ultramar)}
+section{padding-block:clamp(72px,11vh,140px);position:relative}
+
+/* ---- número de acto vertical (cartelería) ---- */
+.acto-v{position:absolute;top:clamp(76px,11vh,144px);right:clamp(8px,2.2vw,26px);
+  writing-mode:vertical-rl;font-family:var(--display);font-weight:600;font-size:11px;
+  letter-spacing:.32em;text-transform:uppercase;color:var(--g50)}
+@media(max-width:700px){.acto-v{display:none}}
+
+/* ---- esquinas habladas ---- */
+.hero{min-height:100svh;display:grid;align-content:center;position:relative;padding-block:140px}
+.corner{position:absolute;z-index:3}
+.corner.tl{top:34px;left:clamp(20px,6.5vw,88px)}
+.corner.tr{top:38px;right:clamp(20px,6.5vw,88px)}
+.corner.bl{bottom:34px;left:clamp(20px,6.5vw,88px)}
+.corner.br{bottom:34px;right:clamp(20px,6.5vw,88px)}
+.corner .v-marca{font-size:clamp(18px,2vw,26px);letter-spacing:.04em;color:var(--tinta)}
+.hero-grid{display:grid;grid-template-columns:minmax(180px,300px) 1fr;gap:clamp(24px,5vw,80px);align-items:center}
+.hero-face svg{width:100%;height:auto}
+@media(max-width:700px){.hero-grid{grid-template-columns:1fr}.hero-face{max-width:210px}}
+
+/* la línea del hero se dibuja (2299,9 pt medidos del vector) */
+.trazo{stroke-dasharray:2300;stroke-dashoffset:2300}
+.dibujada .trazo{animation:dibujar 2.2s ease-out forwards}
+.mancha{opacity:0;transform:scale(.92);transform-origin:center}
+.dibujada .mancha{animation:apoyar .7s ease-out forwards}
+.dibujada .mancha.m1{animation-delay:2.3s}
+.dibujada .mancha.m2{animation-delay:2.7s}
+@keyframes apoyar{to{opacity:1;transform:scale(1)}}
+
+/* ---- marquesinas ---- */
+.mq{overflow:hidden;white-space:nowrap;border-top:1px solid var(--g06);border-bottom:1px solid var(--g06);padding:13px 0}
+.mq span{display:inline-block;font-family:var(--display);font-weight:600;font-size:11px;
+  letter-spacing:.32em;text-transform:uppercase;color:var(--g75);animation:mqa 38s linear infinite}
+.mq:hover span{animation-play-state:paused}
+.nocturna .mq{border-color:var(--g75)}
+.nocturna .mq span{color:var(--g25)}
+@keyframes mqa{to{transform:translateX(-50%)}}
+
+/* ---- rotulado de acto ---- */
+.acto{display:flex;align-items:baseline;gap:18px;margin-bottom:clamp(28px,5vh,56px)}
+.acto .num{font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.28em;color:var(--ultramar)}
+.subrayado{position:relative;display:inline-block}
+.subrayado::after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:100%;
+  background:var(--ultramar);transform:scaleX(0);transform-origin:left;transition:transform .9s ease .2s}
+.vis .subrayado::after{transform:scaleX(1)}
+
+/* ---- revelado suave ---- */
+.rev{opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease}
+.vis .rev,.rev.vis{opacity:1;transform:none}
+.rev.d1{transition-delay:.06s}.rev.d2{transition-delay:.12s}.rev.d3{transition-delay:.18s}
+.rev.d4{transition-delay:.24s}.rev.d5{transition-delay:.3s}
+
+/* ---- tarjetas / grillas ---- */
+.card{background:var(--g06);border-radius:2px;padding:clamp(18px,2.6vw,30px)}
+.card.borde{background:var(--papel);border:1px solid var(--g25)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+
+/* ---- figuras del vestidor ---- */
+figure.marco{margin:0;display:flex;flex-direction:column;gap:9px}
+figure.marco img{width:100%;object-fit:cover;border-radius:2px;background:var(--g06)}
+figure.marco figcaption{font-family:var(--display);font-weight:600;font-size:10px;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--g75)}
+.r34 img{aspect-ratio:3/4}
+.r169 img{aspect-ratio:16/9}
+/* el color como recompensa: gris hasta el tacto (solo puntero fino) */
+@media (hover:hover) and (pointer:fine){
+  .revela img{filter:grayscale(1) contrast(1.05);transition:filter .5s ease}
+  .revela:hover img,.revela:focus-within img{filter:grayscale(0) contrast(1)}
+}
+
+/* ---- métricas ---- */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:14px}
+.tile{background:var(--g06);border-radius:2px;padding:22px 18px;display:flex;flex-direction:column;gap:8px}
+.tile .cifra{font-size:clamp(34px,4.2vw,54px);font-weight:400;line-height:1;font-variant-numeric:tabular-nums}
+.tile .unidad{font-size:15px;color:var(--g75)}
+.tile.oscuro{background:var(--tinta);color:var(--papel)}
+.tile.oscuro .unidad{color:var(--g25)}
+.tile.oscuro .v-datos{color:var(--menta)}
+
+/* ---- barras ---- */
+.barra{display:grid;grid-template-columns:minmax(120px,220px) 1fr 64px;gap:14px;align-items:center;padding-block:9px;border-bottom:1px solid var(--g06)}
+.barra .pista{height:3px;background:var(--g06);position:relative;border-radius:2px}
+.barra .lleno{position:absolute;inset:0 auto 0 0;width:var(--w,0%);background:var(--tinta);border-radius:2px;
+  transform:scaleX(0);transform-origin:left;transition:transform 1s ease .15s}
+.barra .lleno.ac{background:var(--ultramar)}
+.vis .barra .lleno{transform:scaleX(1)}
+.barra .val{font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.08em;text-align:right;color:var(--g75);font-variant-numeric:tabular-nums}
+.barra .rotulo{font-size:14px;line-height:1.25}
+
+/* ---- paleta ---- */
+.fam{margin-bottom:26px}
+.sw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:10px;margin-top:12px}
+.sw{border-radius:2px;overflow:hidden;border:1px solid var(--g06)}
+.sw .chip{height:58px}
+.sw figcaption{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.1em;padding:6px 8px;color:var(--g75);text-transform:uppercase}
+
+/* ---- niveles: percheros apilados ---- */
+.percha{position:sticky;top:0;min-height:100svh;display:grid;align-content:center;
+  background:var(--papel);border-top:1px solid var(--g25);padding-block:clamp(48px,7vh,90px)}
+.percha .inner{display:grid;grid-template-columns:minmax(260px,1fr) minmax(280px,1.2fr);gap:clamp(22px,4vw,60px);align-items:center}
+@media(max-width:840px){.percha{position:static;min-height:0}.percha .inner{grid-template-columns:1fr}}
+.percha .kanji{font-size:clamp(40px,6vw,64px);line-height:1;color:var(--g25)}
+.percha .fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.intensidad{display:flex;gap:5px;margin-top:14px}
+.intensidad i{width:26px;height:4px;background:var(--g25);border-radius:2px}
+.intensidad i.on{background:var(--ultramar)}
+
+/* ---- matriz ---- */
+.matriz{overflow-x:auto}
+.matriz table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+.matriz th{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--g75);text-align:left;padding:10px 12px;border-bottom:2px solid var(--tinta)}
+.matriz td{padding:11px 12px;border-bottom:1px solid var(--g06);vertical-align:top}
+.punto{display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid var(--tinta);vertical-align:middle}
+.punto.lleno{background:var(--ultramar);border-color:var(--ultramar)}
+.punto.medio{background:linear-gradient(90deg,var(--ultramar) 50%,transparent 50%)}
+
+/* ---- productos ---- */
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.prod{border:1px solid var(--g25);border-radius:2px;overflow:hidden;display:flex;flex-direction:column;background:var(--papel)}
+.prod .ph{aspect-ratio:3/4;background:var(--g06);overflow:hidden}
+.prod .ph img{width:100%;height:100%;object-fit:cover}
+@media (hover:hover) and (pointer:fine){
+  .prod .ph img{filter:grayscale(1) contrast(1.06);transition:filter .5s ease}
+  .prod:hover .ph img,.prod:focus-within .ph img{filter:grayscale(0) contrast(1)}
+}
+.prod .cuerpo{padding:14px 16px 16px;display:flex;flex-direction:column;gap:7px;flex:1}
+.prod .marca-p{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--g75)}
+.prod .nombre{font-weight:600;font-size:15px;line-height:1.3}
+.prod .precio{font-size:15px;font-variant-numeric:tabular-nums}
+.prod .meta{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--g75)}
+.prod .meta .ok{color:var(--ultramar)}
+.prod .nombre,.prod .meta,.prod .marca-p{overflow-wrap:anywhere}
+.prod.agotado,.prod.caido{border-style:dashed}
+.prod.agotado .ph,.prod.caido .ph{opacity:.42}
+.prod.agotado .meta .ok,.prod.caido .meta .ok{color:var(--g75)}
+.prod.agotado .precio,.prod.caido .precio{color:var(--g75)}
+.prod a.link{margin-top:auto;font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--tinta);padding-top:10px;position:relative;width:max-content}
+.prod a.link::after{content:"";position:absolute;left:0;bottom:-3px;width:100%;height:2px;background:var(--ultramar);transform:scaleX(.35);transform-origin:left;transition:transform .35s ease}
+.prod a.link:hover::after,.prod a.link:focus-visible::after{transform:scaleX(1)}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-block:18px 26px}
+.filtros button{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  background:var(--papel);border:1px solid var(--g25);border-radius:2px;padding:12px 16px;cursor:pointer;color:var(--tinta);min-height:44px}
+.filtros button[aria-pressed="true"]{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.filtros button:focus-visible{outline:2px solid var(--ultramar);outline-offset:2px}
+
+/* ---- pregunta de transición ---- */
+.pregunta{padding-block:clamp(80px,14vh,150px)}
+.pregunta .display{max-width:16ch}
+
+/* ---- nocturna: el interior del guardarropas ---- */
+.nocturna{background:var(--tinta);color:var(--papel)}
+.nocturna .mut{color:var(--g25)}
+.nocturna .v-datos{color:var(--g25)}
+.nocturna .ac{color:var(--menta)}
+.nocturna .subrayado::after{background:var(--menta)}
+.nocturna .card{background:var(--lapiz);border:1px solid var(--g75)}
+.nocturna a{color:var(--papel)}
+.nocturna .acto .num{color:var(--menta)}
+.nocturna figure.marco figcaption{color:var(--g25)}
+.nocturna figure.marco img{background:var(--lapiz)}
+
+/* ---- glosario ---- */
+.glos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1px;background:var(--g25);border:1px solid var(--g25);border-radius:2px;overflow:hidden}
+.glos div{background:var(--papel);padding:18px 20px}
+.glos dt{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.24em;text-transform:uppercase;margin-bottom:7px;border-bottom:3px solid var(--ultramar);width:max-content;padding-bottom:3px}
+.glos dd{font-size:14px;color:var(--g75)}
+
+/* ---- cita ---- */
+.cita{border-left:3px solid var(--ultramar);padding-left:clamp(18px,3vw,34px);font-size:clamp(20px,2.6vw,28px);line-height:1.35;max-width:30ch}
+
+/* ---- cursor de doble masa ---- */
+#cur,#cur-ring{position:fixed;top:0;left:0;z-index:4000;pointer-events:none;mix-blend-mode:difference;display:none}
+@media (hover:hover) and (pointer:fine){#cur,#cur-ring{display:block}}
+#cur{width:6px;height:6px;background:#fff;border-radius:50%;margin:-3px 0 0 -3px}
+#cur-ring{width:34px;height:34px;border:1px solid #fff;border-radius:50%;margin:-17px 0 0 -17px;transition:width .3s,height .3s,margin .3s}
+#cur-ring.activo{width:70px;height:70px;margin:-35px 0 0 -35px}
+
+a:focus-visible,button:focus-visible{outline:2px solid var(--ultramar);outline-offset:3px}
+::selection{background:var(--menta);color:var(--tinta)}
+
+
+/* ═══ INSTRUMENTOS: los gráficos se operan, no se miran ═══ */
+.inst{border:1px solid var(--g25);border-radius:2px;padding:clamp(16px,2.8vw,32px);background:var(--papel)}
+.inst-cab{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;
+  margin-bottom:clamp(14px,2.4vw,24px);border-bottom:1px solid var(--g06);padding-bottom:12px}
+.inst-lec{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--g75);font-variant-numeric:tabular-nums;white-space:nowrap}
+.inst :focus-visible{outline:2px solid var(--ultramar);outline-offset:3px}
+
+/* — la rueda — */
+.rueda-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:clamp(18px,3vw,40px);align-items:start}
+.rueda-caja{display:grid;gap:14px;justify-items:center}
+.mapa,.disco-inv{width:100%;height:auto;max-width:430px;overflow:visible}
+.eje{stroke:var(--g25);stroke-width:1.5}
+.orbita{fill:none;stroke:var(--g06);stroke-width:1}
+.polo{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.18em;fill:var(--g75)}
+.cuad{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.12em;fill:var(--g75)}
+.est{cursor:pointer}
+.est .hit{fill:none;pointer-events:all}
+.est .halo{fill:none;stroke:var(--ultramar);stroke-width:1.5;opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.7);transition:opacity .3s,transform .3s}
+.est .disco{transform-box:fill-box;transform-origin:center;transition:transform .3s ease}
+.est:hover .disco,.est:focus-visible .disco{transform:scale(1.12)}
+.est[aria-checked="true"] .halo{opacity:1;transform:scale(1)}
+.est.tuya .disco{stroke:var(--tinta);stroke-width:2}
+.vis .est .disco{animation:apoyar-e .5s ease-out backwards;animation-delay:calc(.9s + var(--dl))}
+@keyframes apoyar-e{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+.vis .mapa .eje{stroke-dasharray:520;stroke-dashoffset:520;animation:dibujar .9s ease-out forwards}
+.lectura{font-size:14px;line-height:1.4;text-align:center;min-height:44px;max-width:34ch}
+.lectura b{display:block;font-family:var(--marca);text-transform:uppercase;font-weight:400;
+  font-size:clamp(17px,2.4vw,22px);letter-spacing:.03em;margin-bottom:3px}
+.lectura span{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--g75)}
+.lectura .tuya-tag{color:var(--ultramar)}
+.gajo{cursor:pointer;transition:transform .3s ease;transform-origin:250px 250px}
+.gajo:hover,.gajo:focus-visible,.gajo[aria-checked="true"]{transform:translate(var(--tx),var(--ty))}
+.vis .gajo{animation:girar .5s ease-out backwards;animation-delay:calc(.9s + var(--dl))}
+@keyframes girar{from{opacity:0;transform:rotate(-14deg) scale(.9)}to{opacity:1;transform:none}}
+.hexlec{font-family:var(--display);font-weight:400;font-size:29px;fill:var(--tinta);font-variant-numeric:tabular-nums}
+.hexnom{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.2em;fill:var(--g75);text-transform:uppercase}
+.neutros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.neu{border:1px solid var(--g25);border-radius:2px;background:var(--papel);cursor:pointer;padding:5px;
+  width:46px;height:46px;display:grid;place-items:center}
+.neu[aria-pressed="true"]{border-color:var(--ultramar);border-width:2px}
+.chip-n{display:block;width:100%;height:100%;border-radius:1px}
+.vis .neu{animation:apoyar-e .5s ease-out backwards;animation-delay:calc(.9s + var(--dl))}
+
+/* — el probador — */
+.probador{display:grid;grid-template-columns:minmax(200px,1fr) minmax(240px,1.15fr);gap:clamp(18px,3vw,44px);align-items:center}
+@media(max-width:700px){.probador{grid-template-columns:1fr}}
+.cara-caja{justify-self:center;width:100%;max-width:280px}
+.cara-svg{width:100%;height:auto}
+.rostro{fill:none;stroke:var(--lapiz);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.vis .rostro{stroke-dasharray:900;stroke-dashoffset:900;animation:dibujar 1.6s ease-out forwards}
+.marco-g{opacity:0;pointer-events:none}
+.marco-g.puesto{opacity:1}
+.fr{fill:none;stroke:var(--ultramar);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.marco-g[data-ok="0"] .fr{stroke:var(--g50)}
+.tacha{fill:none;stroke:var(--lapiz);stroke-width:1.6;stroke-linecap:round;opacity:.62}
+.marco-g.puesto .fr{stroke-dasharray:620;stroke-dashoffset:620;animation:dibujar .6s ease-out forwards}
+.marco-g.puesto .tacha{stroke-dasharray:280;stroke-dashoffset:280;animation:dibujar .5s ease-out .45s forwards}
+.marcos-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.btn-marco{display:grid;gap:5px;justify-items:center;background:var(--papel);border:1px solid var(--g25);
+  border-radius:2px;padding:9px 6px;cursor:pointer;min-height:64px;color:var(--tinta)}
+.btn-marco svg{width:100%;max-width:74px;height:26px}
+.fr-ico{fill:none;stroke:var(--g75);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.btn-marco span{font-family:var(--display);font-weight:600;font-size:9px;letter-spacing:.11em;text-transform:uppercase;color:var(--g75);text-align:center}
+.btn-marco[aria-pressed="true"]{border-color:var(--tinta);background:var(--g06)}
+.btn-marco[aria-pressed="true"] .fr-ico{stroke:var(--tinta)}
+.btn-marco[aria-pressed="true"] span{color:var(--tinta)}
+.veredicto{margin-top:16px;font-size:14.5px;line-height:1.45;min-height:66px;max-width:42ch}
+.veredicto b{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.24em;
+  text-transform:uppercase;display:block;margin-bottom:5px}
+.veredicto.si b{color:var(--ultramar)}
+.veredicto.no b{color:var(--g75)}
+
+/* — un solo foco — */
+.bloques-grid{display:grid;grid-template-columns:minmax(160px,.8fr) minmax(230px,1.2fr);gap:clamp(18px,3vw,40px);align-items:center}
+@media(max-width:640px){.bloques-grid{grid-template-columns:1fr}}
+.cuerpo{width:100%;height:auto;max-width:250px;justify-self:center}
+.fig{fill:none;stroke:var(--lapiz);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.vis .fig{stroke-dasharray:1200;stroke-dashoffset:1200;animation:dibujar 1.8s ease-out forwards}
+.corte{stroke:var(--g25);stroke-width:1;stroke-dasharray:4 5}
+.banda{fill:var(--ultramar);opacity:0;transition:opacity .45s ease}
+.banda.foco{opacity:.13}
+.obs:not(.vis) .banda.foco{opacity:0}
+.vis .banda{animation:apoyar-b .5s ease-out 1.8s backwards}
+@keyframes apoyar-b{from{opacity:0}}
+.rot-b{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.16em;fill:var(--g75);transition:fill .3s}
+.rot-b.foco{fill:var(--ultramar)}
+.zona{cursor:pointer}
+.bl-tit{font-weight:600;font-size:clamp(19px,2.4vw,25px);line-height:1.2;margin:6px 0 4px}
+.bl-zona{color:var(--g75)}
+.bl-txt{font-size:15px;line-height:1.5;margin-top:12px;min-height:96px;max-width:44ch}
+
+
+/* — el regulador — */
+.ctx-sel{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:clamp(22px,4vw,38px)}
+.ctx{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;
+  background:var(--papel);border:1px solid var(--g25);border-radius:2px;padding:12px 13px;cursor:pointer;
+  color:var(--g75);min-height:44px}
+.ctx[aria-checked="true"]{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.pista{position:relative;padding-top:26px}
+.riel{position:absolute;top:12px;left:16.6%;right:16.6%;height:1.5px;background:var(--g25)}
+.vis .riel{transform-origin:left;animation:crecer-riel .8s ease-out forwards}
+@keyframes crecer-riel{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.aguja{position:absolute;top:5px;left:16.6%;width:15px;height:15px;margin-left:-7.5px;border-radius:50%;
+  background:var(--ultramar);transition:left .55s cubic-bezier(.6,0,.2,1)}
+.vis .aguja{animation:apoyar-aguja .45s ease-out .82s backwards}
+@keyframes apoyar-aguja{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+.paradas{display:grid;grid-template-columns:repeat(3,1fr)}
+.parada{display:grid;justify-items:center;gap:5px;background:transparent;border:none;cursor:pointer;
+  padding:12px 4px;min-height:44px;color:var(--tinta)}
+.parada .k{font-size:19px;color:var(--g25);line-height:1;transition:color .3s}
+.parada .nb{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.parada .edo{font-family:var(--display);font-weight:600;font-size:9.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--g75)}
+.parada[aria-checked="true"] .k{color:var(--ultramar)}
+.parada .punto{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--tinta);display:block}
+.parada .punto.lleno{background:var(--ultramar);border-color:var(--ultramar)}
+.parada .punto.medio{background:linear-gradient(90deg,var(--ultramar) 50%,transparent 50%)}
+.reg-lec{margin-top:clamp(16px,2.6vw,26px);font-size:15px;line-height:1.5;min-height:70px;max-width:56ch}
+.reg-lec b{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.24em;
+  text-transform:uppercase;display:block;margin-bottom:6px;color:var(--ultramar)}
+.reg-lec.evitar b{color:var(--g75)}
+
+/* — la proporción — */
+.cinta{display:flex;height:56px;border-radius:2px;overflow:hidden;gap:1px;background:var(--g06)}
+.cel{flex:1 1 0;min-width:0;opacity:var(--op,1);transition:opacity .4s ease,transform .4s ease;transform-origin:bottom}
+.cel.apagada{--op:.16}
+.cel.viva{transform:scaleY(1)}
+.vis .cel{animation:subir-cel .45s ease-out backwards;animation-delay:calc(.2s + var(--dl))}
+@keyframes subir-cel{from{transform:scaleY(.12);opacity:0}to{transform:scaleY(1);opacity:var(--op,1)}}
+.chips-f{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chip-f{display:flex;align-items:center;gap:8px;background:var(--papel);border:1px solid var(--g25);
+  border-radius:2px;padding:10px 12px;cursor:pointer;min-height:44px;color:var(--g75)}
+.chip-f[aria-checked="true"]{border-color:var(--tinta);color:var(--tinta);background:var(--g06)}
+.pt-f{width:13px;height:13px;border-radius:50%;border:1px solid var(--g25);flex:none}
+.nm-f{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
+.ct-f{font-family:var(--display);font-weight:600;font-size:11px;font-variant-numeric:tabular-nums;color:var(--ultramar)}
+.prop-lec{margin-top:16px;font-size:15px;line-height:1.5;min-height:62px;max-width:58ch}
+.prop-lec b{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.24em;
+  text-transform:uppercase;display:block;margin-bottom:6px;color:var(--ultramar)}
+.prop-lec i{font-style:normal;color:var(--g75);display:block;margin-top:5px;font-size:14px}
+
+
+/* — los rieles: núcleo, afines y periferia — */
+.leyenda-n{display:flex;flex-wrap:wrap;gap:20px;margin:6px 0 4px;font-size:13px;color:var(--g75)}
+.leyenda-n i{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:7px}
+.i-nuc{background:var(--tinta)}.i-afi{background:var(--ultramar)}
+.i-per{background:var(--papel);border:1.6px solid var(--ultramar)}
+.riel-m{border-top:1px solid var(--g25);padding:clamp(18px,2.8vw,30px) 0;display:grid;
+  grid-template-columns:minmax(150px,.62fr) minmax(230px,1.55fr) minmax(170px,.85fr);gap:clamp(14px,2.4vw,32px)}
+.riel-m:last-of-type{border-bottom:1px solid var(--g25)}
+@media(max-width:900px){.riel-m{grid-template-columns:1fr;gap:14px}}
+.riel-m h3{font-weight:600;font-size:clamp(19px,2.2vw,23px);line-height:1.15;margin-bottom:7px}
+.riel-m .txt{font-size:13.5px;line-height:1.45;color:var(--g75)}
+.cab-col{display:flex;align-items:baseline;gap:8px;margin-bottom:11px}
+.cab-col .n{font-family:var(--display);font-weight:600;font-size:11px;color:var(--ultramar);font-variant-numeric:tabular-nums}
+.anclas{display:flex;flex-wrap:wrap;gap:5px;margin-top:11px}
+.anclas span{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.1em;text-transform:uppercase;
+  background:var(--tinta);color:var(--papel);border-radius:2px;padding:9px 10px;display:inline-flex;align-items:center;min-height:36px}
+.chips-m{display:flex;flex-wrap:wrap;gap:6px}
+.chips-m a{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;
+  text-decoration:none;border:1px solid var(--g25);border-radius:2px;padding:10px 11px;min-height:44px;
+  display:inline-flex;align-items:center;color:var(--tinta)}
+.chips-m a:hover,.chips-m a:focus-visible{border-color:var(--ultramar);color:var(--ultramar)}
+.chips-m.per a{border-style:dashed;color:var(--g75)}
+.chips-m.per a:hover,.chips-m.per a:focus-visible{border-color:var(--ultramar);color:var(--ultramar)}
+.falta{font-size:11.5px;color:var(--g75);margin-top:9px;line-height:1.4}
+.prop{display:flex;height:7px;border-radius:2px;overflow:hidden;margin-top:16px;background:var(--g06)}
+.prop i{display:block}
+.prop .p-nuc{background:var(--tinta)}.prop .p-afi{background:var(--ultramar)}
+.prop .p-per{background:var(--papel);box-shadow:inset 0 0 0 1px var(--ultramar)}
+.total-m{display:flex;gap:24px;flex-wrap:wrap;font-size:13px;color:var(--g75);margin-top:24px}
+/* — los percheros: nueve rieles de prendas — */
+.perch{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
+.perch button{display:flex;align-items:center;gap:9px;background:var(--papel);border:1px solid var(--g25);
+  border-radius:2px;padding:10px 13px;cursor:pointer;min-height:44px;color:var(--g75);
+  font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
+.perch button::before{content:'';flex:none;width:9px;height:9px;border-radius:50%;
+  border:1.5px solid var(--g25);background:transparent;transition:none}
+.perch button:hover{border-color:var(--ultramar);color:var(--ultramar)}
+.perch button:hover::before{border-color:var(--ultramar)}
+.perch button[aria-checked="true"],.perch button[aria-checked="true"]:hover{
+  background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.perch button[aria-checked="true"]::before{background:var(--menta);border-color:var(--menta)}
+.perch .n{font-variant-numeric:tabular-nums;color:var(--ultramar)}
+.perch button:hover .n{color:var(--ultramar)}
+.perch button[aria-checked="true"] .n,.perch button[aria-checked="true"]:hover .n{color:var(--menta)}
+.tamiz{display:flex;flex-wrap:wrap;gap:16px;align-items:center;padding:12px 0 4px;border-top:1px solid var(--g06)}
+.tamiz .juego{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.tamiz .rot{font-family:var(--display);font-weight:600;font-size:9.5px;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--g75);margin-right:3px}
+.tamiz button{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+  background:var(--papel);border:1px solid var(--g25);border-radius:2px;padding:9px 10px;min-height:44px;min-width:44px;cursor:pointer;color:var(--g75)}
+.tamiz button[aria-pressed="true"]{border-color:var(--tinta);color:var(--tinta);background:var(--g06)}
+/* — el cuarto tamiz: la tienda — */
+.tamiz.seguida{border-top:none;padding-top:0}
+.desple{position:relative}
+.tamiz .desple-b{display:flex;align-items:center;gap:11px;font-family:var(--display);font-weight:600;font-size:10px;
+  letter-spacing:.12em;text-transform:uppercase;background:var(--papel);border:1px solid var(--g25);
+  border-radius:2px;padding:9px 11px;min-height:44px;min-width:210px;cursor:pointer;color:var(--tinta)}
+.tamiz .desple-b:hover{border-color:var(--ultramar);color:var(--ultramar)}
+.tamiz .desple-b[aria-expanded="true"]{border-color:var(--tinta);color:var(--tinta)}
+.tamiz .desple-b .n{font-variant-numeric:tabular-nums;color:var(--ultramar)}
+.tamiz .desple-b .flecha{margin-left:auto;flex:none;width:7px;height:7px;
+  border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;
+  transform:translateY(-2px) rotate(45deg)}
+.tamiz .desple-b[aria-expanded="true"] .flecha{transform:translateY(1px) rotate(225deg)}
+.desple-p{display:none;position:absolute;top:calc(100% + 5px);left:0;z-index:60;min-width:100%;white-space:nowrap;
+  max-height:min(340px,58vh);overflow-y:auto;background:var(--papel);border:1px solid var(--tinta);
+  border-radius:2px;list-style:none;margin:0;padding:4px;box-shadow:0 8px 26px rgba(32,32,32,.15)}
+.desple-p[data-abierto]{display:block}
+.desple-p li{display:flex;align-items:center;gap:14px;font-family:var(--display);font-weight:600;font-size:10px;
+  letter-spacing:.12em;text-transform:uppercase;padding:0 10px;min-height:44px;cursor:pointer;
+  color:var(--tinta);border-radius:2px}
+.desple-p li.foco{background:var(--g06);color:var(--tinta)}
+.desple-p li[aria-selected="true"]{background:var(--tinta);color:var(--papel)}
+.desple-p li .n{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--ultramar)}
+.desple-p li[aria-selected="true"] .n{color:var(--menta)}
+.desple-p .raya{height:1px;background:var(--g06);margin:4px 6px;padding:0;min-height:0;pointer-events:none}
+@media (hover:hover){.desple-p li:hover{background:var(--g06);color:var(--tinta)}
+  .desple-p li[aria-selected="true"]:hover{background:var(--tinta);color:var(--papel)}}
+#mi-placard b{font-size:13px}
+#mi-placard a{color:var(--ultramar)}
+.cuenta{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--g75);margin:16px 0 12px;font-variant-numeric:tabular-nums}
+.prod .sello{position:absolute;top:8px;left:8px;font-family:var(--display);font-weight:600;font-size:8.5px;
+  letter-spacing:.16em;text-transform:uppercase;background:var(--tinta);color:var(--papel);padding:5px 7px;border-radius:2px}
+.prod{position:relative}
+.mas{display:block;margin:22px auto 0;font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.22em;
+  text-transform:uppercase;background:var(--papel);border:1px solid var(--tinta);border-radius:2px;
+  padding:15px 26px;min-height:44px;cursor:pointer;color:var(--tinta)}
+.mas[hidden]{display:none}
+.vacio{color:var(--g75);font-size:15px;padding:26px 0}
+/* — el header: siempre presente, arriba de todo — */
+.menu{position:sticky;top:0;z-index:2500;display:flex;align-items:center;gap:clamp(7px,1.5vw,20px);
+  padding:11px clamp(16px,5vw,44px);background:rgba(255,255,255,.94);border-bottom:1px solid var(--g06)}
+@supports (backdrop-filter:blur(6px)){.menu{backdrop-filter:blur(8px)}}
+.menu .mono{width:22px;height:22px;flex:none;color:var(--tinta)}
+.menu .firma{font-family:var(--marca);text-transform:uppercase;letter-spacing:.04em;font-size:15px;
+  color:var(--tinta);margin-right:4px;white-space:nowrap}
+.menu a{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+  text-decoration:none;color:var(--g75);padding:12px 4px;min-height:44px;display:inline-flex;align-items:center;
+  position:relative;white-space:nowrap}
+.menu a::after{content:"";position:absolute;left:4px;right:4px;bottom:9px;height:2px;background:var(--ultramar);
+  transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.menu a:hover::after,.menu a:focus-visible::after{transform:scaleX(1)}
+.menu a[aria-current="page"]{color:var(--tinta)}
+.menu a[aria-current="page"]::after{transform:scaleX(1)}
+.menu .hueco{margin-left:auto}
+@media(max-width:660px){.menu .firma{display:none}}
+@media(max-width:470px){.menu .ig{display:none}}
+.hero{min-height:calc(100svh - 64px)}
+/* — el boton de tu placard — */
+.prod{position:relative}
+.tengo-btn{position:absolute;top:8px;right:8px;z-index:2;width:38px;height:38px;border-radius:50%;
+  border:1px solid var(--g25);background:rgba(255,255,255,.94);cursor:pointer;display:grid;place-items:center;
+  font-size:15px;line-height:1;color:var(--g50);padding:0}
+.tengo-btn:hover{border-color:var(--ultramar);color:var(--ultramar)}
+.tengo-btn[aria-pressed="true"]{background:var(--ultramar);border-color:var(--ultramar);color:#fff}
+.prod.mio{border-color:var(--ultramar)}
+.prod .sello ~ .sello-mio{top:37px}
+.prod .sello-mio{position:absolute;top:8px;left:8px;z-index:2;font-family:var(--display);font-weight:600;
+  font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;background:var(--ultramar);color:var(--papel);
+  padding:5px 7px;border-radius:2px}
+/* — ponerlo al día: el botón relee las tiendas de verdad — */
+.aldia{border:1px solid var(--g25);border-radius:2px;padding:clamp(18px,3vw,32px);
+  display:grid;grid-template-columns:minmax(240px,1.25fr) minmax(210px,.8fr);gap:clamp(18px,3vw,38px);align-items:center;
+  margin-top:clamp(30px,5vw,52px)}
+@media(max-width:760px){.aldia{grid-template-columns:1fr}}
+.aldia h3{font-weight:600;font-size:clamp(20px,2.6vw,26px);line-height:1.2;margin:6px 0 9px}
+.aldia p{font-size:14.5px;line-height:1.5;color:var(--g75);max-width:52ch}
+.aldia .ojo{color:var(--tinta)}
+.aldia .aldia-ultima{margin-top:14px;padding-top:12px;border-top:1px solid var(--g25);font-size:13px}
+.aldia-ultima b{color:var(--tinta);font-weight:600}
+.boton-ext{display:inline-flex;align-items:center;gap:9px;font-family:var(--display);font-weight:600;font-size:11px;
+  letter-spacing:.2em;text-transform:uppercase;text-decoration:none;background:var(--tinta);color:var(--papel);
+  border:0;border-radius:2px;padding:17px 22px;min-height:44px;cursor:pointer}
+.boton-ext:hover,.boton-ext:focus-visible{background:var(--ultramar)}
+.boton-ext[disabled]{background:var(--g06);color:var(--g75);box-shadow:inset 0 0 0 1px var(--g25);cursor:default}
+.boton-ext .pulso{width:8px;height:8px;border-radius:50%;background:var(--menta);display:none}
+.boton-ext[data-corriendo] .pulso{display:inline-block;animation:pulso 1.2s ease-in-out infinite}
+@keyframes pulso{50%{opacity:.25}}
+.aldia #aldia-estado{font-size:12.5px;margin-top:12px;line-height:1.45;min-height:2.9em}
+#aldia-estado a{color:var(--ultramar)}
+@media (prefers-reduced-motion:reduce){
+  .vis .riel,.vis .cel,.vis .aguja{animation:none!important;transform:none}
+  .aguja{transition:none}
+  .cel{transition:none}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .vis .est .disco,.vis .gajo,.vis .neu,.vis .mapa .eje,.vis .rostro,.vis .fig,
+  .marco-g.puesto .fr,.marco-g.puesto .tacha{animation:none!important;stroke-dashoffset:0;opacity:1;transform:none}
+  .vis .banda{animation:none!important}
+  .est .halo,.est .disco,.gajo,.banda,.rot-b{transition:none}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  body::after{animation:none}
+  #porton .clave{opacity:1;animation:none}
+  #porton.abre .centro,#porton.abre .hoja.izq,#porton.abre .hoja.der,#porton.mal .centro{animation:none}
+  #cur,#cur-ring{display:none!important}
+  .mq span{animation:none;transform:none}
+  .trazo,#porton .trazo-p{stroke-dashoffset:0;animation:none!important}
+  .mancha,#porton .mancha-p{opacity:1;transform:none;animation:none!important}
+  .rev{opacity:1;transform:none;transition:none}
+  .subrayado::after{transform:scaleX(1);transition:none}
+  .barra .lleno{transform:scaleX(1);transition:none}
+  .prod a.link::after{transition:none}
+  .revela img,.prod .ph img{filter:none!important;transition:none}
+  .percha{position:static;min-height:0}
+}
+</style>
+<link rel="stylesheet" href="../comun/pulido.css">
+<script src="../comun/pulido.js" defer></script>
+</head>
+<body class="trabado">
+
+<!-- ══════ EL PORTÓN: las puertas del guardarropas se abren ══════ -->
+<div id="porton" role="dialog" aria-modal="true" aria-labelledby="porton-t">
+  <div class="hoja izq"></div>
+  <div class="hoja der"></div>
+  <div class="centro">
+    <svg viewBox="96.8 166.9 305.2 474.9" aria-hidden="true">
+      <path class="mancha-p a" fill="#29C4A6" fill-rule="evenodd" d="M 357.51 242.63 C 338.75 248.93, 301.68 231.99, 261.25 231.20 C 220.82 230.42, 177.03 245.79, 161.24 237.91 C 145.45 230.04, 157.64 198.91, 198.29 184.92 C 238.94 170.93, 308.05 174.07, 342.38 190.42 C 376.71 206.77, 376.27 236.32, 357.51 242.63"/>
+      <path class="mancha-p b" fill="#1A02AF" fill-rule="evenodd" d="M 130.92 406.32 C 128.56 426.35, 131.54 460.79, 145.76 487.30 C 159.99 513.80, 185.46 532.37, 202.74 547.39 C 220.01 562.41, 229.09 573.89, 235.98 560.69 C 242.88 547.48, 247.59 509.58, 249.16 477.28 C 250.73 444.98, 249.16 418.29, 231.88 402.19 C 214.61 386.09, 181.63 380.59, 161.29 380.65 C 140.96 380.70, 133.27 386.30, 130.92 406.32"/>
+      <path class="trazo-p" fill="none" stroke="#231F20" stroke-width="1.84" stroke-linecap="round" stroke-linejoin="round" d="M 375.83 265.88 C 373.44 252.12, 371.05 238.37, 352.21 228.80 C 333.37 219.23, 298.09 213.85, 264.60 215.04 C 231.12 216.24, 199.42 224.01, 180.29 236.27 C 161.15 248.53, 154.57 265.28, 162.65 278.13 C 170.72 290.99, 193.44 299.96, 221.25 301.75 C 249.06 303.55, 281.94 298.16, 292.71 287.10 C 303.47 276.04, 292.11 259.30, 276.26 254.81 C 260.42 250.33, 240.09 258.10, 235.90 268.56 C 231.71 279.03, 243.67 292.18, 266.40 297.27 C 289.12 302.35, 322.61 299.36, 349.82 293.08 C 377.02 286.80, 397.95 277.24, 375.83 265.88 C 353.70 254.51, 288.52 241.36, 230.22 240.46 C 171.92 239.56, 120.49 250.92, 110.62 295.77 C 100.76 340.62, 132.45 418.96, 166.83 481.15 C 201.22 543.34, 238.29 589.38, 265.20 613.00 C 292.11 636.62, 308.85 637.82, 319.02 627.35 C 329.19 616.89, 332.77 594.76, 333.07 581.61 C 333.37 568.45, 330.38 564.27, 318.42 564.27 C 306.46 564.27, 285.53 568.45, 288.52 572.04 C 291.51 575.63, 318.42 578.62, 341.15 575.33 C 363.87 572.04, 382.41 562.47, 386.59 555.00 C 390.78 547.52, 380.61 542.14, 365.36 543.34 C 350.11 544.53, 329.78 552.31, 311.55 555.60 C 293.31 558.88, 277.16 557.69, 275.37 552.61 C 273.57 547.52, 286.13 538.55, 296.00 530.18 C 305.86 521.81, 313.04 514.04, 319.02 514.34 C 325.00 514.63, 329.78 523.01, 335.76 520.91 C 341.74 518.82, 348.92 506.26, 360.58 510.45 C 372.24 514.63, 388.39 535.56, 385.69 539.15 C 383.00 542.74, 361.48 528.99, 351.01 511.94 C 340.55 494.90, 341.15 474.57, 348.02 462.91 C 354.90 451.25, 368.05 448.26, 374.03 453.01 C 380.01 457.77, 378.82 470.27, 371.64 474.16 C 364.47 478.04, 351.31 473.32, 335.76 469.16 C 320.22 465.00, 302.28 461.41, 293.90 463.78 C 285.53 466.14, 286.73 474.45, 293.01 478.61 C 299.29 482.77, 310.65 482.77, 314.54 459.18 C 318.42 435.58, 314.83 388.40, 312.14 363.32 C 309.45 338.23, 307.66 335.24, 305.86 332.25"/>
+    </svg>
+    <form class="clave" id="fclave" autocomplete="off" novalidate>
+      <p class="titulo" id="porton-t">Guía de estilo de Vicky</p>
+      <label class="v-datos chica" for="pw">Clave</label>
+      <input id="pw" name="pw" type="password" spellcheck="false" autocapitalize="off" autocomplete="off">
+      <button type="submit" class="entrar">Entrar</button>
+      <p class="err" id="pw-e" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
+<div id="cur" aria-hidden="true"></div>
+<div id="cur-ring" aria-hidden="true"></div>
+
+<header class="menu"><a href="../" aria-label="Majo Ciancaglini, inicio" style="padding-left:0;padding-right:0"><svg class="mono" viewBox="96.8 166.9 305.2 474.9" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" d="M375.8 265.9C373.4 252.1 371.1 238.4 352.2 228.8 333.4 219.2 298.1 213.9 264.6 215 231.1 216.2 199.4 224 180.3 236.3 161.2 248.5 154.6 265.3 162.7 278.1 170.7 291 193.4 300 221.3 301.8 249.1 303.6 281.9 298.2 292.7 287.1 303.5 276 292.1 259.3 276.3 254.8 260.4 250.3 240.1 258.1 235.9 268.6 231.7 279 243.7 292.2 266.4 297.3 289.1 302.4 322.6 299.4 349.8 293.1 377 286.8 398 277.2 375.8 265.9 353.7 254.5 288.5 241.4 230.2 240.5 171.9 239.6 120.5 250.9 110.6 295.8 100.8 340.6 132.5 419 166.8 481.2 201.2 543.3 238.3 589.4 265.2 613 292.1 636.6 308.9 637.8 319 627.4 329.2 616.9 332.8 594.8 333.1 581.6"/></svg></a><span class="firma">Majo Ciancaglini</span><a href="index.html">Tu guía</a><a href="shop.html" aria-current="page">Tu shop</a><a href="looks.html">Tus looks</a><span class="hueco"></span><a class="ig" href="https://instagram.com/majocian" target="_blank" rel="noopener">@majocian</a></header>
+
+<header class="hero wrap" id="portada">
+  <p class="corner bl v-datos">Septiembre 2026</p>
+  <p class="corner br v-datos">majo.cianca@gmail.com</p>
+
+  <div class="hero-grid">
+    <div class="hero-face" id="cara">
+      <svg viewBox="96.8 166.9 305.2 474.9" role="img" aria-label="Isologo de Majo Ciancaglini: rostro dibujado con una sola línea continua, con una mancha menta en la corona y una ultramar en la mejilla">
+        <path class="mancha m1" fill="#29C4A6" fill-rule="evenodd" d="M 357.51 242.63 C 338.75 248.93, 301.68 231.99, 261.25 231.20 C 220.82 230.42, 177.03 245.79, 161.24 237.91 C 145.45 230.04, 157.64 198.91, 198.29 184.92 C 238.94 170.93, 308.05 174.07, 342.38 190.42 C 376.71 206.77, 376.27 236.32, 357.51 242.63"/>
+        <path class="mancha m2" fill="#1A02AF" fill-rule="evenodd" d="M 130.92 406.32 C 128.56 426.35, 131.54 460.79, 145.76 487.30 C 159.99 513.80, 185.46 532.37, 202.74 547.39 C 220.01 562.41, 229.09 573.89, 235.98 560.69 C 242.88 547.48, 247.59 509.58, 249.16 477.28 C 250.73 444.98, 249.16 418.29, 231.88 402.19 C 214.61 386.09, 181.63 380.59, 161.29 380.65 C 140.96 380.70, 133.27 386.30, 130.92 406.32"/>
+        <path class="trazo" fill="none" stroke="#231F20" stroke-width="1.84" stroke-linecap="round" stroke-linejoin="round" d="M 375.83 265.88 C 373.44 252.12, 371.05 238.37, 352.21 228.80 C 333.37 219.23, 298.09 213.85, 264.60 215.04 C 231.12 216.24, 199.42 224.01, 180.29 236.27 C 161.15 248.53, 154.57 265.28, 162.65 278.13 C 170.72 290.99, 193.44 299.96, 221.25 301.75 C 249.06 303.55, 281.94 298.16, 292.71 287.10 C 303.47 276.04, 292.11 259.30, 276.26 254.81 C 260.42 250.33, 240.09 258.10, 235.90 268.56 C 231.71 279.03, 243.67 292.18, 266.40 297.27 C 289.12 302.35, 322.61 299.36, 349.82 293.08 C 377.02 286.80, 397.95 277.24, 375.83 265.88 C 353.70 254.51, 288.52 241.36, 230.22 240.46 C 171.92 239.56, 120.49 250.92, 110.62 295.77 C 100.76 340.62, 132.45 418.96, 166.83 481.15 C 201.22 543.34, 238.29 589.38, 265.20 613.00 C 292.11 636.62, 308.85 637.82, 319.02 627.35 C 329.19 616.89, 332.77 594.76, 333.07 581.61 C 333.37 568.45, 330.38 564.27, 318.42 564.27 C 306.46 564.27, 285.53 568.45, 288.52 572.04 C 291.51 575.63, 318.42 578.62, 341.15 575.33 C 363.87 572.04, 382.41 562.47, 386.59 555.00 C 390.78 547.52, 380.61 542.14, 365.36 543.34 C 350.11 544.53, 329.78 552.31, 311.55 555.60 C 293.31 558.88, 277.16 557.69, 275.37 552.61 C 273.57 547.52, 286.13 538.55, 296.00 530.18 C 305.86 521.81, 313.04 514.04, 319.02 514.34 C 325.00 514.63, 329.78 523.01, 335.76 520.91 C 341.74 518.82, 348.92 506.26, 360.58 510.45 C 372.24 514.63, 388.39 535.56, 385.69 539.15 C 383.00 542.74, 361.48 528.99, 351.01 511.94 C 340.55 494.90, 341.15 474.57, 348.02 462.91 C 354.90 451.25, 368.05 448.26, 374.03 453.01 C 380.01 457.77, 378.82 470.27, 371.64 474.16 C 364.47 478.04, 351.31 473.32, 335.76 469.16 C 320.22 465.00, 302.28 461.41, 293.90 463.78 C 285.53 466.14, 286.73 474.45, 293.01 478.61 C 299.29 482.77, 310.65 482.77, 314.54 459.18 C 318.42 435.58, 314.83 388.40, 312.14 363.32 C 309.45 338.23, 307.66 335.24, 305.86 332.25"/>
+      </svg>
+    </div>
+    <div>
+      <h1 class="display xl">Tu shop<br>a <span class="ac">medida</span></h1>
+      <p class="lead" style="margin-top:26px;max-width:46ch">Todo lo que tus marcas tienen hoy y <strong>pasa tu análisis</strong>: tu paleta de otoño cálido, la silueta que te corresponde y tu talle comprable.</p>
+      <p class="v-datos" style="margin-top:22px" data-scramble>12 percheros · XS y XXS · stock del día</p>
+    </div>
+  </div>
+</header>
+
+<div class="mq" aria-hidden="true"><span>
+  XS · XXS · OTOÑO CÁLIDO · TIRO ALTO · CINTURA MARCADA · ESCOTE EN V · METALES DORADOS &nbsp;·&nbsp;
+  XS · XXS · OTOÑO CÁLIDO · TIRO ALTO · CINTURA MARCADA · ESCOTE EN V · METALES DORADOS &nbsp;·&nbsp;
+</span></div>
+
+<section class="wrap obs" id="guardarropa">
+  <div class="acto"><span class="num">Tu shop</span><span class="v-datos" data-scramble>Doce percheros</span></div>
+  <h2 class="display rev">En tu talle,<br>con <span class="subrayado">stock</span></h2>
+  <p class="rev d1" style="margin-top:26px;max-width:64ch">Cada prenda pasó el filtro completo antes de entrar acá. Las que llevan el sello <em>elegida</em> son por las que empezaría. Precios y stock relevados el <strong>21/12/2026</strong>: el stock de estas marcas es chico y rota, así que es una foto del día, no una promesa. <strong>Ninguna marca pagó por estar acá</strong>: la selección sale de tu análisis, no de acuerdos comerciales.</p>
+
+  <div class="perch" role="radiogroup" aria-label="Los percheros de tu guardarropa"><button type="button" role="radio" aria-checked="true" tabindex="0" data-c="0">Pantalones<span class="n">5</span></button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="1">Faldas<span class="n">2</span></button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="2">Vestidos<span class="n">2</span></button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="3">Blusas y camisas<span class="n">7</span></button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="4">Remeras<span class="n">6</span></button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="5">Tejidos<span class="n">6</span></button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="6">Sacos y blazers<span class="n">3</span></button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="7">Abrigos<span class="n">7</span></button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="8">Calzado<span class="n">6</span></button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="9">Carteras<span class="n">9</span></button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="10">Joyas<span class="n">14</span></button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="11">Accesorios<span class="n">12</span></button></div>
+  <div class="tamiz">
+    <div class="juego" role="group" aria-label="Bloque del cuerpo"><span class="rot">Bloque</span><button type="button" data-b="" aria-pressed="true">Todos</button><button type="button" data-b="0" aria-pressed="false">B1</button><button type="button" data-b="1" aria-pressed="false">B2</button><button type="button" data-b="2" aria-pressed="false">B3</button><button type="button" data-b="3" aria-pressed="false">B4</button></div>
+    <div class="juego" role="group" aria-label="Nivel de intensidad"><span class="rot">Nivel</span><button type="button" data-n="" aria-pressed="true">Todos</button><button type="button" data-n="0" aria-pressed="false">Base</button><button type="button" data-n="1" aria-pressed="false">Puente</button><button type="button" data-n="2" aria-pressed="false">Expresión</button></div>
+    <div class="juego" role="group" aria-label="Orden de la lista"><span class="rot">Orden</span><button type="button" data-o="c" aria-pressed="true">Elegidas primero</button><button type="button" data-o="asc" aria-pressed="false">Precio ↑</button><button type="button" data-o="desc" aria-pressed="false">Precio ↓</button></div>
+  </div>
+  <div class="tamiz seguida">
+    <div class="juego">
+      <span class="rot" id="tienda-rot">Tienda</span>
+      <div class="desple">
+        <button type="button" class="desple-b" id="tienda-b" aria-haspopup="listbox"
+          aria-expanded="false" aria-labelledby="tienda-rot tienda-b"><span id="tienda-txt">Todas</span>
+          <span class="flecha" aria-hidden="true"></span></button>
+        <ul class="desple-p" id="tienda-p" role="listbox" aria-labelledby="tienda-rot" tabindex="-1"></ul>
+      </div>
+    </div>
+  </div>
+  <p class="cuenta" id="pc-cuenta" role="status" aria-live="polite"></p>
+  <p class="cuenta" id="mi-placard" style="color:var(--ultramar);margin-top:-6px"></p>
+  <div class="prod-grid" id="pc-grid"></div>
+  <button type="button" class="mas" id="pc-mas" hidden>Ver 24 más</button>
+  <div id="prod-resumen" style="margin-top:44px">
+    <div class="grid3">
+      <div class="tile"><span class="v-datos">Tu arranque mínimo</span><span class="cifra" style="font-size:clamp(26px,3vw,40px)">$ 279.900</span><span class="unidad">MOM NEGRO + Blazer de Clara Negro + Suecos Bella Negro: tu base</span></div>
+      <div class="tile"><span class="v-datos">Todo lo que pasa el filtro</span><span class="cifra" style="font-size:clamp(26px,3vw,40px)">79</span><span class="unidad">prendas en 12 percheros · de $ 12.000 a $ 719.100</span></div>
+      <div class="tile oscuro"><span class="v-datos">Por nivel</span><span class="unidad" style="font-size:15px;line-height:1.8"><span lang="ja" aria-hidden="true">基</span> base · 22<br><span lang="ja" aria-hidden="true">橋</span> puente · 27<br><span lang="ja" aria-hidden="true">表現</span> expresión · 30</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="nocturna obs">
+  <div class="wrap" style="padding-block:clamp(70px,10vh,130px)">
+    <p class="v-datos rev" style="color:var(--menta)" data-scramble>El sistema</p>
+    <p class="display rev d1" style="font-size:clamp(32px,5vw,66px);margin-top:20px;max-width:17ch">Comprar es la parte <span class="ac">fácil</span>.</p>
+    <p class="rev d2" style="margin-top:26px;max-width:56ch">Lo difícil ya está resuelto: saber qué buscar. Si dudás de una prenda, volvé a tu guía — ahí está el criterio que la deja entrar o la deja afuera.</p>
+    <p class="rev d2" style="margin-top:22px"><a href="index.html" class="v-datos" style="color:var(--menta);text-decoration:none;border-bottom:2px solid var(--menta);padding-bottom:4px">← Volver a tu guía de estilo</a></p>
+    <div class="rev d3" style="margin-top:64px;display:flex;flex-wrap:wrap;gap:34px;justify-content:space-between;align-items:end">
+      <div>
+        <p class="v-marca" style="font-size:22px">Majo Ciancaglini</p>
+        <p class="v-datos" style="margin-top:8px">Imagen personal · cel. 11 4995 5858 · @majocian</p>
+      </div>
+      <p class="v-datos" style="text-align:right">Tu shop · relevado el 21/12/2026</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* ── El portón pide la palabra ─────────────────────────────────────────
+     Cortina, no cerradura: sirve para que el enlace no quede a la vista de
+     cualquiera ni de los buscadores. El contenido viaja en esta misma página.
+     ──────────────────────────────────────────────────────────────────── */
+  var CLAVE='03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4';
+  var MEMORIA='mc-guia-vicky';
+
+  /* SHA-256 propio: idéntico por http, https y file:// */
+  function sha256(ascii){
+    function rr(v,a){return (v>>>a)|(v<<(32-a));}
+    var mp=Math.pow, mw=mp(2,32), i,j, res='';
+    var words=[], bits=ascii.length*8;
+    var hash=sha256.h=sha256.h||[], k=sha256.k=sha256.k||[], pc=k.length, comp={};
+    for(var c=2; pc<64; c++){
+      if(!comp[c]){
+        for(i=0;i<313;i+=c){comp[i]=c;}
+        hash[pc]=(mp(c,.5)*mw)|0; k[pc++]=(mp(c,1/3)*mw)|0;
+      }
+    }
+    ascii+='\x80';
+    while(ascii.length%64-56) ascii+='\x00';
+    for(i=0;i<ascii.length;i++){
+      j=ascii.charCodeAt(i);
+      if(j>>8) return '';
+      words[i>>2]|=j<<((3-i)%4)*8;
+    }
+    words[words.length]=((bits/mw)|0); words[words.length]=(bits);
+    for(j=0;j<words.length;){
+      var w=words.slice(j,j+=16), old=hash;
+      hash=hash.slice(0,8);
+      for(i=0;i<64;i++){
+        var w15=w[i-15], w2=w[i-2], a=hash[0], e=hash[4];
+        var t1=hash[7]+(rr(e,6)^rr(e,11)^rr(e,25))+((e&hash[5])^((~e)&hash[6]))+k[i]
+          +(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]+(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);
+        var t2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
+        hash=[(t1+t2)|0].concat(hash); hash[4]=(hash[4]+t1)|0;
+      }
+      for(i=0;i<8;i++){hash[i]=(hash[i]+old[i])|0;}
+    }
+    for(i=0;i<8;i++){for(j=3;j+1;j--){var b=(hash[i]>>(j*8))&255;res+=((b<16)?0:'')+b.toString(16);}}
+    return res;
+  }
+
+  var RMg=false;
+  try{RMg=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+  var porton=document.getElementById('porton');
+  var form=document.getElementById('fclave');
+  var input=document.getElementById('pw');
+  var err=document.getElementById('pw-e');
+  var abierto=false;
+
+  function abrir(directo){
+    if(abierto)return; abierto=true;
+    document.body.classList.remove('trabado');
+    if(porton){
+      if(directo||RMg){porton.remove();}
+      else{porton.classList.add('abre');setTimeout(function(){if(porton)porton.remove();},1150);}
+    }
+    iniciar();
+  }
+
+  var recordado=false;
+  try{recordado=localStorage.getItem(MEMORIA)==='1';}catch(e){}
+  if(recordado){abrir(true);}
+  else if(form){
+    form.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var v=(input.value||'').trim().toLowerCase();
+      if(sha256(v)===CLAVE){
+        try{localStorage.setItem(MEMORIA,'1');}catch(e){}
+        err.textContent='';
+        abrir(false);
+      } else {
+        err.textContent='No es esa';
+        porton.classList.remove('mal');
+        void porton.offsetWidth;
+        porton.classList.add('mal');
+        input.value=''; input.focus();
+      }
+    });
+    setTimeout(function(){try{input.focus();}catch(e){}}, RMg?0:2400);
+  } else { abrir(true); }
+
+  /* ── La guía ──────────────────────────────────────────────────────── */
+  function iniciar(){
+    var RM=false;
+    try{RM=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+    var tieneIO='IntersectionObserver' in window;
+
+    /* la línea del hero se dibuja */
+    var cara=document.getElementById('cara');
+    if(cara){ if(RM){cara.classList.add('dibujada');} else {requestAnimationFrame(function(){cara.classList.add('dibujada');});} }
+
+    /* revelados por sección */
+    function todoVisible(){document.querySelectorAll('.obs').forEach(function(s){s.classList.add('vis');});}
+    if(RM||!tieneIO){todoVisible();}
+    else{
+      var obs=new IntersectionObserver(function(es){
+        es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target);}});
+      },{rootMargin:'0px 0px -120px 0px',threshold:0});
+      document.querySelectorAll('.obs').forEach(function(s){obs.observe(s);});
+    }
+
+    /* scramble: el rótulo se revela barajando el charset de la casa */
+    if(!RM&&tieneIO){
+      var CH='>#/:·.-01';
+      var io2=new IntersectionObserver(function(es){es.forEach(function(e){
+        if(!e.isIntersecting||e.target.dataset.hecho)return;
+        e.target.dataset.hecho='1';io2.unobserve(e.target);
+        var el=e.target,fin=el.textContent,f=0,total=14;
+        var t=setInterval(function(){
+          f++;
+          el.textContent=fin.split('').map(function(c,i){
+            if(c===' ')return ' ';
+            return i<f*(fin.length/total)?c:CH[Math.floor(Math.random()*CH.length)];
+          }).join('');
+          if(f>=total){el.textContent=fin;clearInterval(t);}
+        },34);
+      });},{threshold:.6});
+      document.querySelectorAll('[data-scramble]').forEach(function(el){io2.observe(el);});
+    }
+
+    /* cursor de doble masa: el punto es la tinta, el anillo es el gesto */
+    var fino=false;
+    try{fino=matchMedia('(hover: hover) and (pointer: fine)').matches}catch(e){}
+    if(fino&&!RM){
+      var cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
+      var mx=innerWidth/2,my=innerHeight/2,px=mx,py=my,rx=mx,ry=my;
+      addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY;},{passive:true});
+      document.querySelectorAll('a,button').forEach(function(el){
+        el.addEventListener('pointerenter',function(){ring.classList.add('activo');});
+        el.addEventListener('pointerleave',function(){ring.classList.remove('activo');});
+      });
+      (function loop(){
+        if(!document.hidden){
+          px+=(mx-px)*.55;py+=(my-py)*.55;
+          rx+=(mx-rx)*.13;ry+=(my-ry)*.13;
+          cur.style.transform='translate('+px+'px,'+py+'px)';
+          ring.style.transform='translate('+rx+'px,'+ry+'px)';
+        }
+        requestAnimationFrame(loop);
+      })();
+    } else {
+      var c1=document.getElementById('cur'),c2=document.getElementById('cur-ring');
+      if(c1)c1.remove(); if(c2)c2.remove();
+    }
+
+    /* filtros de productos */
+    var botones=document.querySelectorAll('.filtros button');
+    var prods=document.querySelectorAll('.prod');
+    botones.forEach(function(b){
+      b.addEventListener('click',function(){
+        botones.forEach(function(x){x.setAttribute('aria-pressed','false');});
+        b.setAttribute('aria-pressed','true');
+        var f=b.getAttribute('data-f');
+        prods.forEach(function(p){
+          var mostrar=f==='todos'||p.getAttribute('data-b')===f||p.getAttribute('data-n')===f;
+          p.style.display=mostrar?'':'none';
+        });
+      });
+    });
+
+  function grupoRadio(items,alSeleccionar,sinHover){
+    function sel(i,foco){
+      items.forEach(function(el,k){
+        var on=k===i;
+        el.setAttribute('aria-checked',on?'true':'false');
+        el.setAttribute('tabindex',on?'0':'-1');
+      });
+      alSeleccionar(i);
+      if(foco&&items[i].focus)items[i].focus();
+    }
+    items.forEach(function(el,i){
+      el.addEventListener('click',function(){sel(i,false);});
+      if(!sinHover) el.addEventListener('mouseenter',function(){sel(i,false);});
+      el.addEventListener('keydown',function(ev){
+        var k=ev.key,n=null;
+        if(k==='ArrowRight'||k==='ArrowDown')n=(i+1)%items.length;
+        else if(k==='ArrowLeft'||k==='ArrowUp')n=(i-1+items.length)%items.length;
+        else if(k==='Home')n=0; else if(k==='End')n=items.length-1;
+        else if(k===' '||k==='Enter'){ev.preventDefault();sel(i,true);return;}
+        if(n!==null){ev.preventDefault();sel(n,true);}
+      });
+    });
+    return sel;
+  }
+
+  /* — tu placard: la llave es la URL, asi sobrevive a un rebarrido — */
+  var PLACARD='mc-placard-vicky';
+  var mio={};
+  try{mio=JSON.parse(localStorage.getItem(PLACARD)||'{}')}catch(e){}
+  function esMio(u){return !!mio[u];}
+  function guardarPlacard(){try{localStorage.setItem(PLACARD,JSON.stringify(mio))}catch(e){}}
+  function cuantosMios(){return Object.keys(mio).length;}
+
+  /* — los percheros — */
+  var PC={"pref":[],"cats":["pantalon","falda","vestido","blusa","remera","tejido","saco","abrigo","calzado","cartera","joya","accesorio"],"items":[["Bolso Obsidiana","https://www.shoplulumartins.com.ar/productos/bolso-obsidiana-3lvfa","https://acdn-us.mitiendanube.com/stores/096/261/products/50205025-d408-4ff3-b3b5-78cfbe1962e6-665454219494fbc62917723096408005-1024-1024.webp",115000,9,1,0,"T. único: 3 u.","Terciopelo negro en la mano, lejos de la cara: la cartera de base con un guiño dramático para la noche.",1,0,"Lulu Martins","U"],["Bota Camille Negro","https://ommshop.com.ar/productos/bota-camille-negro-qdg2l","https://acdn-us.mitiendanube.com/stores/002/343/737/products/camille-negro-charol-2-9aa65eb425f5090b7317762678243159-1024-1024.webp",89900,8,3,0,"35: 4 u. · 36: 7 u. · 37: 10 u.","Bota negra de charol con taco bajo: base de cuero que aguanta oficina y depósito y le suma carácter a cualquier jean.",1,0,"OMM","35,36,37"],["Collar de perlas Mosque","https://www.egoaccesorios.com.ar/productos/collar-de-perlas-mosque","https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0891-1eaa00bfefd452219e17908895323865-1024-1024.webp",75000,10,0,2,"T. único: 1 u.","Perlas barrocas marfil sobre el escote: el lado romántico, con forma irregular, para las ocasiones o con camisa abierta.",0,0,"EGO Accesorios","U"],["Remera Depa Chocolate","https://ommshop.com.ar/productos/remera-depa-chocolate-145k2","https://acdn-us.mitiendanube.com/stores/002/343/737/products/gemini_generated_image_cz6vjucz6vjucz6v-ef3a7861057c70e76817913064116197-1024-1024.webp",38000,4,0,1,"T. único: 1 u.","Chocolate pegado a la cara con brillos en los hombros: una remera de base que ya viene vestida para salir.",0,0,"OMM","U"],["Collar Polaris Cadena Dorado","https://www.shoplulumartins.com.ar/productos/collar-polaris-cadena-dorado-5z8vq","https://acdn-us.mitiendanube.com/stores/096/261/products/bcd1ef07-da16-42eb-a495-4bb8904275ae-5c9e553b6fa0d8b05017769003485091-1024-1024.webp",145000,10,0,2,"T. único: 2 u.","Cadena dorada larga con estrella: arma una V sobre el pecho y trae tu costado artístico, un poco Tim Burton.",0,0,"Lulu Martins","U"],["Pulsera Jaspe Turquesa Africana","https://www.egoaccesorios.com.ar/productos/pulsera-jaspe-turquesa-africana-ggz8j","https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0403-89426f755d7b9bac6117865021668164-1024-1024.webp",32000,10,1,2,"T. único: 1 u.","Jaspe oliva con una cuenta tostada: color de tu paleta en la muñeca, textura natural para el look de todos los días.",0,0,"EGO Accesorios","U"],["Pulsera Bay Naranja","https://www.egoaccesorios.com.ar/productos/pulsera-bay-naranja-dyvxg","https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0437-c9760b046d8eb01c3c17865031159706-1024-1024.webp",29000,10,1,2,"T. único: 1 u.","Cristal con un pececito naranja: un detalle juguetón en tu color más especiado, que da conversación sin cambiar de ropa.",0,0,"EGO Accesorios","U"],["MEDIAS RIDE CHOCOLATE","https://justapetra.com/productos/medias-ride-chocolate-153q9","https://acdn-us.mitiendanube.com/stores/246/124/products/030b36ab-c408-49d2-834d-851dc6f87286-9e6bde97b7ac851c5117897737520215-1024-1024.jpg",37600,11,3,2,"T. único: 28 u.","Medias chocolate con brillitos: el destello va en los pies y convierte un mocasín de diario en un look con intención.",0,0,"Justa Petra","U"],["Remera Misuri Camel","https://ommshop.com.ar/productos/remera-misuri-camel-1k737","https://acdn-us.mitiendanube.com/stores/002/343/737/products/1000393184-790d5e735b39e3498917788575437576-1024-1024.webp",36000,4,0,1,"T. único: 2 u.","Caramelo con escote en V: el tono te ilumina la cara y el morley marca la figura adentro del pantalón.",0,0,"OMM","U"],["Suecos Bella Negro","https://ommshop.com.ar/productos/suecos-bella-negro","https://acdn-us.mitiendanube.com/stores/002/343/737/products/1000228879-46c78c46a17b22ae5817594431064636-1024-1024.webp",79900,8,3,0,"36: 1 u. · 37: 2 u.","Mocasín abierto negro con hebilla: cuero cómodo para la semana, se calza en un segundo y queda prolijo con todo.",1,0,"OMM","35,36,37"],["Pantalon Bliss","https://melocoton.com.ar/productos/pantalon-bliss","https://acdn-us.mitiendanube.com/stores/007/506/458/products/7650212_1-cd6cd2755fa437c67417919230856864-1024-1024.webp",198000,0,2,1,"T. XS: 3 u.","Tiro alto en manteca y pierna ancha: alarga la pierna y suaviza los marrones y caramelos que lleves arriba.",1,0,"Melocoton","XS"],["Top Antioquia","https://melocoton.com.ar/productos/top-antioquia-tostado","https://acdn-us.mitiendanube.com/stores/007/506/458/products/f78aa3d122ef4b72-e8abc201b8f1ebe1b217890861215545-1024-1024.webp",53000,3,0,0,"T. XS: 1 u.","Camel con tiras finas: deja hombros y cuello libres y es la base perfecta para llevar abajo de un blazer.",1,0,"Melocoton","XS"],["Sweater Lambeth Camel","https://ommshop.com.ar/productos/sweater-lambeth-camel-wnb1a","https://acdn-us.mitiendanube.com/stores/002/343/737/products/1000379784-7e43ead18dac71583a17772966995242-1024-1024.webp",46000,5,0,1,"T. único: 1 u.","Jacquard mostaza y crema con estrellas: tu paleta con un guiño artístico, para sumar a un jean sin pensarlo demasiado.",0,0,"OMM","U"],["Anillo Escarabajo","https://www.shoplulumartins.com.ar/productos/anillo-escarabajo-1t7qi","https://acdn-us.mitiendanube.com/stores/096/261/products/2a27872d-6798-4ff3-8e87-caaf446a117c-6f282f4532ff3614b417885396964006-1024-1024.webp",165000,10,1,2,"T. único: 1 u.","Escarabajo dorado en la mano: el toque dramático con humor, muy tu costado Tim Burton, que se nota en cada gesto.",0,0,"Lulu Martins","U"],["Blusa Paer Chocolate","https://ommshop.com.ar/productos/blusa-paer-chocolate-34bym","https://acdn-us.mitiendanube.com/stores/002/343/737/products/whatsapp-image-2026-04-30-at-09-47-31-1-8f65524e32fc45768717775537141949-1024-1024.webp",54000,3,0,1,"T. único: 1 u.","Gasa chocolate con volados en V: romántica y pegada a la cara en tu mejor neutro, para la noche o con blazer.",0,0,"OMM","U"],["COLLAR WIND","https://justapetra.com/productos/collar-wind-8ktja","https://acdn-us.mitiendanube.com/stores/246/124/products/949d3c17-6d8e-473e-8e66-4ba7566551d0-63ff85624d50d0db8f17914776004614-1024-1024.jpg",117000,10,0,2,"T. único: 7 u.","Cadena dorada con llave y corazón: dorado cálido que estira el cuello y le suma una historia a la remera más simple.",0,0,"Justa Petra","U"],["Blazer Cruzado Tencel Negro","https://www.floppykenny.com/productos/blazer-cruzado-tencel-negro","https://acdn-us.mitiendanube.com/stores/195/999/products/blazer-cruzado-sastrero-negro-2-1a65f308beb37019b417830198383106-1024-1024.webp",263992,6,0,0,"T. 0: 3 u.","Blazer cruzado negro, abierto sobre caramelo o crema: la estructura clásica de base, con tu color cerca de la cara.",1,0,"Floppy Kenny","0"],["Boho Woodstock Chocolate / (Bota 3 en 1)","https://www.rakhi.com.ar/productos/boho-woodstock-chocolate-bota-3-en-1","https://acdn-us.mitiendanube.com/stores/866/350/products/2-dbc3f460e79d33f0b217576958244190-1024-1024.webp",382500,8,3,2,"35: 2 u. · 36: 4 u. · 37: 2 u.","Texanas chocolate con flecos que se sacan: el dramatismo va en los pies y se vuelven bota lisa para la semana.",1,0,"Rakhi","35,36,37"],["Pantalón con Solapa Negro","https://www.floppykenny.com/productos/pantalon-con-solapa-negro","https://acdn-us.mitiendanube.com/stores/195/999/products/pantalon-solapa-sastrero-negro-3-0e5fe53769d64d1db517830299293286-1024-1024.webp",179990,0,2,0,"T. 0: 3 u.","Pantalón negro de tiro alto y pierna amplia: alarga la figura y sostiene cualquier color fuerte que lleves arriba.",1,0,"Floppy Kenny","0"],["Tapado Porcelana","https://www.shoplulumartins.com.ar/productos/tapado-porcelana-m69eb","https://acdn-us.mitiendanube.com/stores/096/261/products/c190ce45-e883-42e6-863c-5d39de0b83e5-f7227aea40b2ba127817905252990291-1024-1024.webp",330000,7,0,2,"T. único: 2 u.","Macetas y frascos estampados sobre crema: una pieza de artista que da calidez y se vuelve el centro del look.",0,0,"Lulu Martins","U"],["Sweater Ortalia Ladrillo","https://ommshop.com.ar/productos/sweater-ortalia-ladrillo-10n84","https://acdn-us.mitiendanube.com/stores/002/343/737/products/1000379783-beeeaf0b1957d25f7317772967215395-1024-1024.webp",42000,5,0,1,"T. único: 2 u.","Calado naranja con rayas rojas: el color especiado pegado a la cara, que levanta un jean o un pantalón negro.",1,0,"OMM","U"],["Sweater Norteño Fausta [19]","https://www.santaclaratejidoss.ar/productos/sweater-norteno-fausta-19-18m3d","https://acdn-us.mitiendanube.com/stores/005/410/285/products/img_6139-6fe6afd81d34019d0817900097315578-1024-1024.webp",250000,5,0,1,"T. único: 1 u.","Crema con guarda en tonos tierra: un abrigo de punto natural que te ilumina y se suma a jeans y botas sin pensar.",0,0,"Santa Clara Tejidos","U"],["LATIDO – dorado","https://amoramarilloaccesorios.com.ar/producto/latido-dorado","https://amoramarilloaccesorios.com.ar/wp-content/uploads/2026/05/aros-aptos-agua13.jpg",52000,10,0,2,"T. único","Argollas doradas con corazón de vidrio: elegí el rojo, romántico y cálido junto a la cara, y cambia el look entero.",0,0,"Amor Amarillo Accesorios","U"],["Medias Calzini","https://demiracolo.com.ar/productos/medias-calzini1","https://acdn-us.mitiendanube.com/stores/966/024/products/captura-de-pantalla-2024-04-03-a-las-13-03-11-5c3a76808a3a7a2d7817121602124668-1024-1024.webp",12800,11,3,2,"T. único: 205 u.","Rombos petróleo y rojo en los pies: el color vibrante va lejos de la cara y le da juego a un mocasín negro.",0,0,"Demiracolo","U"],["CAMPERA SIENA","https://www.mymcueros.com.ar/productos/campera-siena","https://acdn-us.mitiendanube.com/stores/004/766/541/products/image_2fe4a529-712c-4f0e-b531-2a7b109382bf-06b94a60eef82e7de917208177701257-1024-1024.webp",550000,7,1,1,"T. XS: 3 u.","Cuero chocolate con volado en la cintura: marca tu foco natural y le suma un costado romántico a la campera de siempre.",0,0,"MYM Cueros","XS"],["Blusa Animal","https://melocoton.com.ar/productos/blusa-animal-petit-animal","https://acdn-us.mitiendanube.com/stores/007/506/458/products/df408e36226e02ed-715c961b324a6382d317890865748894-1024-1024.webp",55500,3,0,1,"T. XS: 3 u.","Animal print camel con escote en V: color de tu paleta pegado a la cara, con carácter, adentro del tiro alto.",0,0,"Melocoton","XS"],["Vestido Catia","https://melocoton.com.ar/productos/vestido-catia-negro","https://acdn-us.mitiendanube.com/stores/007/506/458/products/8427886ae460e609-c3c57579804060d84317890870193355-1024-1024.webp",143500,2,1,2,"T. XS: 4 u.","Chocolate con hombros al aire y falda ajustada: el vestido de ocasión que deja el cuello libre en tu mejor neutro.",0,0,"Melocoton","XS"],["Camiseta Escote Redondo Chocolate","https://www.floppykenny.com/productos/camiseta-escote-redondo-chocolate-mrkvr","https://acdn-us.mitiendanube.com/stores/195/999/products/camiseta-escote-redondo-morley-chocolate-6-1203fdf5d211910a2717956988239351-1024-1024.webp",64990,4,0,0,"T. 0: 4 u.","Chocolate entallada: la remera de base que va adentro del pantalón y marca la cintura sin pensar la combinación.",1,0,"Floppy Kenny","0"],["AROS CRISTAL – dorado","https://amoramarilloaccesorios.com.ar/producto/cristal-dorado-copia","https://amoramarilloaccesorios.com.ar/wp-content/uploads/2026/07/aros-piedras-energeticas-cuarzo-rosa-ojo-de-tigre-obsidiana4.png",52000,10,0,2,"T. único","Argollas doradas con ojo de tigre: el tono tierra junto a la cara, discreto para la oficina y con presencia propia.",1,0,"Amor Amarillo Accesorios","U"],["Falda Larga Cruzada Twill Negro","https://www.floppykenny.com/productos/falda-larga-cruzada-twill-negro","https://acdn-us.mitiendanube.com/stores/195/999/products/falda-larga-cruzada-twill-negro-3-feb39b67f5ad1dea8017944861405931-1024-1024.webp",134990,1,2,0,"T. 0: 1 u.","Falda negra cruzada con lazo: marca la cintura y deja que el color vaya arriba, de base para toda la semana.",0,0,"Floppy Kenny","0"],["Top Sirena","https://www.shoplulumartins.com.ar/productos/top-sirena","https://acdn-us.mitiendanube.com/stores/096/261/products/bce3bf75-fe63-48e6-81db-94f48aa4f828-e47ac376f1002a113e17568445375222-1024-1024.webp",115000,3,0,1,"T. único: 27 u.","Crema con brillitos bordados y tiras finas: romántico, con hombros libres y un tono que te ilumina la cara.",0,0,"Lulu Martins","U"],["aros FLOR – dorado","https://amoramarilloaccesorios.com.ar/producto/aros-flor-dorado-2","https://amoramarilloaccesorios.com.ar/wp-content/uploads/2026/05/aros-aptos-agua17.jpg",52000,10,0,2,"T. único","Argollas doradas con florcita: elegí ámbar u oliva, un detalle dulce en tu paleta que cambia el look sin esfuerzo.",0,0,"Amor Amarillo Accesorios","U"],["Anillo Mariposa","https://www.shoplulumartins.com.ar/productos/anillo-mariposa-1t87h","https://acdn-us.mitiendanube.com/stores/096/261/products/d6a591b8-797c-421f-8079-aa5111671e88-36c46970e704f21be017885396898483-1024-1024.webp",180000,10,1,2,"T. único: 6 u.","Mariposa dorada en la mano: romántica y escultural, hace juego con los aros de mariposa y suma presencia al gesto.",0,0,"Lulu Martins","U"],["Pantalon Coral","https://melocoton.com.ar/productos/pantalon-coral-rojo","https://acdn-us.mitiendanube.com/stores/007/506/458/products/1c376142bd022084-e0b138b2523266b53517890862215054-1024-1024.webp",121500,0,2,1,"T. XS: 1 u.","Pantalón paprika de tiro alto: el color fuerte que te gusta va lejos de la cara y te alarga la pierna.",1,0,"Melocoton","XS"],["CAMPERA BIKER KELLY","https://www.mymcueros.com.ar/productos/pre-venta-rockera-kelly-negra","https://acdn-us.mitiendanube.com/stores/004/766/541/products/image_78f03e77-2730-48ab-9a33-f5f10a3037d8-1d233a78cfa1c5050117208177101266-1024-1024.webp",599000,7,0,2,"T. XS: 3 u.","Biker de cuero con flecos: el costado dramático de tu estilo, abierta sobre crema o caramelo para que la cara brille.",0,0,"MYM Cueros","XS"],["Remera Catalina","https://melocoton.com.ar/productos/remera-catalina3","https://acdn-us.mitiendanube.com/stores/007/506/458/products/a82c3749aed40565-f185080f1f1ac1ed0f17890618722475-1024-1024.webp",65000,4,0,0,"T. XS: 4 u.","Oliva tostado de base: una remera que va adentro del pantalón y combina con todos tus marrones y caramelos.",1,0,"Melocoton","XS"],["Top Ribetes Chocolate","https://www.floppykenny.com/productos/top-ribetes-chocolate-c8wnk","https://acdn-us.mitiendanube.com/stores/195/999/products/top-ribetes-morley-chocolate-3-bf6c8a60fc206f9fb417956964743334-1024-1024.webp",54990,3,0,0,"T. 0: 3 u.","Musculosa chocolate con hombros libres: la base que pega con todo, en el neutro oscuro que mejor te queda cerca de la cara.",0,0,"Floppy Kenny","0"],["Aros Cho","https://www.shoplulumartins.com.ar/productos/aros-cho-ni5so","https://acdn-us.mitiendanube.com/stores/096/261/products/162c0fbe-a490-4fb3-8d52-99f4048294b6-e6f8ea2e3ae3b6f62e17885396985251-1024-1024.webp",110000,10,0,2,"T. único: 4 u.","Mariposas doradas con perla: romanticismo y metal cálido junto a la cara, para la reunión y para el cumpleaños.",1,0,"Lulu Martins","U"],["Blazer Adele","https://www.mymcueros.com.ar/productos/blazer-adele-16ixc","https://acdn-us.mitiendanube.com/stores/004/766/541/products/juliane_0481-4362fd8d376e61225217901293568437-1024-1024.webp",711000,6,0,1,"T. único","Blazer cruzado de gamuza tabaco: estructura clásica en tu color, que levanta un jean y una remera crema.",1,0,"MYM Cueros","U"],["Billetera 430","https://www.mymcueros.com.ar/productos/art430","https://acdn-us.mitiendanube.com/stores/004/766/541/products/image_01c0c722-5f72-420c-9133-2bcd8254b38b-cb89c5bf80c9a64e9017208175319270-1024-1024.webp",50451,9,1,0,"T. único: 4 u.","Billetera de cuero suela: un neutro cálido de base, de esos que acompañan cualquier cartera durante años.",0,0,"MYM Cueros","U"],["Tapado Strega","https://demiracolo.com.ar/productos/tapado-strega1","https://acdn-us.mitiendanube.com/stores/966/024/products/copia-de-demiracolo_fw25165450-e527cdc8f06e5d7fec17411963088650-1024-1024.webp",320000,7,0,1,"T. único: 1 u.","Tapado escocés crema, naranja y oliva: tu paleta entera en una sola prenda, que alarga y abriga con alegría.",0,0,"Demiracolo","U"],["CAMISA MIRANDA","https://www.mymcueros.com.ar/productos/camisa-miranda","https://acdn-us.mitiendanube.com/stores/004/766/541/products/image_127fde79-c35b-49e7-a783-2a82b4d75467-b777adf102bf266b0817208175734165-1024-1024.webp",429000,3,0,1,"T. XS: 4 u.","Camisa de cuero chocolate: abierta en V y adentro del tiro alto, una base con textura para el día y la noche.",0,0,"MYM Cueros","XS"],["CINTURON CUERO LISO SLIM 76","https://melocoton.com.ar/productos/cinturon-cuero-liso-slim-76-1gi3o","https://acdn-us.mitiendanube.com/stores/007/506/458/products/d3856c04ebc79f7c-b4e684449e78bda15417970167570012-1024-1024.webp",55000,11,1,0,"T. único: 1 u.","Cinturón de cuero marrón finito: marca la cintura sobre una camisa adentro o un vestido, el foco que buscás.",0,0,"Melocoton","U"],["Bag Charm tanger","https://www.egoaccesorios.com.ar/productos/bag-charm-tanger","https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0328-6fb08859036db6119717452791209347-1024-1024.webp",32000,9,1,2,"T. único: 1 u.","Charm dorado con piedras ámbar y un sol: convierte cualquier cartera lisa en tu tono más cálido.",0,0,"EGO Accesorios","U"],["Medias Calzini","https://demiracolo.com.ar/productos/medias-calzini","https://acdn-us.mitiendanube.com/stores/966/024/products/captura-de-pantalla-2024-04-03-a-las-12-58-51-ab7ccb21a2ffbc8d9b17121600218866-1024-1024.webp",12800,11,3,2,"T. único: 1 u.","Rombos rojo y crema en los pies: el color fuerte que te gusta, lejos de la cara, con un mocasín o una bota.",1,0,"Demiracolo","U"],["MOM NEGRO","https://www.limaydenim.com/productos/mom-negro","https://acdn-us.mitiendanube.com/stores/007/164/758/products/2811010142-2-dcc0c42025adbbfe4517894927894057-1024-1024.webp",125000,0,2,0,"T. 34: 18 u.","Mom negro de tiro alto: acompaña cadera y cola y es la base que aguanta oficina, depósito y plaza con Fran.",1,0,"Limay Denim","34"],["COLLAR BLOSSOM","https://justapetra.com/productos/collar-blossom","https://acdn-us.mitiendanube.com/stores/246/124/products/b7228066-e0a0-4258-958e-cd38bdb92c5c-662a97574460caa8dc17806673871993-1024-1024.jpg",100800,10,0,2,"T. único: 5 u.","Cadenas doradas con estrella de mar y caracol: varios largos que arman una V sobre el escote y llenan de luz la cara.",0,0,"Justa Petra","U"],["cinto euge [ambar]","https://www.egoaccesorios.com.ar/productos/cinto-euge-ambar","https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0788-68b38cb4e77a958c4517330856257475-1024-1024.webp",79000,11,1,2,"T. único: 1 u.","Cinto con flores doradas y ámbar: una joya para la cintura, el foco del look sobre un vestido liso o un tapado.",0,0,"EGO Accesorios","U"],["Sweater Santa Belha","https://www.santaclaratejidoss.ar/productos/sweater-santa-belha-4k7fl","https://acdn-us.mitiendanube.com/stores/005/410/285/products/tezza-9908-f55e24bb28b46f947617813766096616-1024-1024.webp",85000,5,0,1,"T. único: 1 u.","Crema con mangas de broderie: romántico y luminoso pegado a la cara; con un tiro alto, la cintura queda marcada.",0,0,"Santa Clara Tejidos","U"],["CARTERA BALI","https://justapetra.com/productos/cartera-bali","https://acdn-us.mitiendanube.com/stores/246/124/products/9bb06491-2405-4ef5-8757-2ba371db1ff0-8819a198f9bd4a505b17806673387248-1024-1024.jpg",320775,9,1,0,"T. único: 2 u.","Bolso de cuero crema con nudos: un neutro cálido de base que levanta el negro y el chocolate.",0,0,"Justa Petra","U"],["Cinto gala [ambar]","https://www.egoaccesorios.com.ar/productos/cinto-gala-ambar","https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0784-61a2f5047de3f1519617330850206498-1024-1024.webp",79000,11,1,2,"T. único: 1 u.","Cinto con piedras ámbar y doradas: marca la cintura y le da el golpe dramático a un vestido liso.",0,0,"EGO Accesorios","U"],["Chaleco Adoro","https://www.santaclaratejidoss.ar/productos/chaleco-adoro-1utcz","https://acdn-us.mitiendanube.com/stores/005/410/285/products/16320575-b60d-4cdb-af41-5efa46921ceb-3e8800d67484c6d06517901843138328-1024-1024.webp",120000,5,0,1,"T. único","Chaleco tejido crudo con bordado chico: textura artesanal sobre una camisa, sin pensar una combinación nueva.",0,0,"Santa Clara Tejidos","U"],["Pañuelo Kamakura Rojo","https://www.shoplulumartins.com.ar/productos/panuelo-kamakura-rojo-10g3n","https://acdn-us.mitiendanube.com/stores/096/261/products/2428bdf1-a395-4c56-93ba-3af2b7663aa3-9a4bdb9590070fb0c117881282864597-1024-1024.webp",35000,11,0,2,"T. único: 25 u.","Rojo anaranjado con grullas, anudado al cuello: enciende la cara y cambia el look sin cambiar de ropa.",0,0,"Lulu Martins","U"],["CINTURON VERDE","https://www.limaydenim.com/productos/cinturon-verde-xo9b1","https://acdn-us.mitiendanube.com/stores/007/164/758/products/emptyname-1085-a2bba2dcd393f03b6d17938016455359-1024-1024.webp",25000,11,1,1,"T. único: 5 u.","Cinto de lona oliva: marca la cintura en el jean del fin de semana con un verde de tu paleta.",1,0,"Limay Denim","U"],["Blazer de Clara Negro","https://www.santaclaratejidoss.ar/productos/blazer-de-clara-negro-1f44i","https://acdn-us.mitiendanube.com/stores/005/410/285/products/img_0390-2c7a07eea363dfc7ff17777464334472-1024-1024.webp",75000,6,1,0,"T. único: 2 u.","Blazer negro cruzado, abierto sobre una blusa crema: estructura clásica para la oficina y tu color cerca de la cara.",0,0,"Santa Clara Tejidos","U"],["Bolso Cristal","https://www.shoplulumartins.com.ar/productos/bolso-cristal-1esj6","https://acdn-us.mitiendanube.com/stores/096/261/products/092e3dc7-ac85-49e3-8997-fb50f0325217-17cd9092d84826478217723740648727-1024-1024.webp",92000,9,1,1,"T. único: 7 u.","Terciopelo arena con nudo en el asa: suave y romántico, acompaña toda tu base cálida.",1,0,"Lulu Martins","U"],["Chaleco Ruby","https://www.mymcueros.com.ar/productos/chaleco-ruby-2-d45kt","https://acdn-us.mitiendanube.com/stores/004/766/541/products/ruby_0645-270f47f7f7970ba06117900809581182-1024-1024.webp",405000,5,0,1,"T. único","Gamuza chocolate con hombros marcados: el toque dramático arriba, corto justo para dejar ver la cintura.",0,0,"MYM Cueros","U"],["Campera Margot","https://www.mymcueros.com.ar/productos/013-smoking-2h4vh","https://acdn-us.mitiendanube.com/stores/004/766/541/products/simone_0537-383c474471b000aa9317900797519398-1024-1024.webp",719100,7,1,0,"T. único","Cuero negro que termina en la cintura: base con actitud, abierta sobre tus tonos cálidos.",0,0,"MYM Cueros","U"],["COLLAR HYPNOTIC","https://justapetra.com/productos/collar-hypnotic","https://acdn-us.mitiendanube.com/stores/246/124/products/d283c6cc-e5f9-491f-9789-51c49b6f1f97-ac3d492138dc92909c17806640111846-1024-1024.jpg",55440,10,0,2,"T. único: 7 u.","Collar dorado con esmaltes verdes: tu costado artístico pegado al escote, sobre cualquier remera lisa.",0,0,"Justa Petra","U"],["CARTERA ROYAL VAINILLA","https://justapetra.com/productos/cartera-royal-vainilla-itja1","https://acdn-us.mitiendanube.com/stores/246/124/products/c69ec8b0-ca0f-4da2-bc94-0474df54c14a-2665dd4f6dd50b26c217806673049535-1024-1024.jpg",340200,9,1,1,"T. único: 1 u.","Cuero vainilla con costura a mano: clara y cálida, levanta los marrones y el negro de la semana.",1,0,"Justa Petra","U"],["CHELSEA","https://www.simonashoes.com/productos/chelsea","https://acdn-us.mitiendanube.com/stores/231/701/products/4982895f-3fe3-42fb-bc8a-cdd27175dc52-fcc37e439136f5596c17090716839752-1024-1024.webp",128000,8,3,0,"T. único: 2 u.","Chelsea de cuero oliva oscuro: cómodo para el depósito y en un tono tierra que va con toda tu base.",1,0,"Simona Shoes","U"],["COLLAR SEASTAR","https://justapetra.com/productos/collar-seastar","https://acdn-us.mitiendanube.com/stores/246/124/products/ab89562d-e3ee-4068-b52c-fa10e6b31cb2-04dbe0fc984a1a0dbc17918635498661-1024-1024.jpg",66150,10,0,2,"T. único: 4 u.","Cordón óxido con estrella dorada: el color justo pegado al cuello, lindo sobre un escote en V.",0,0,"Justa Petra","U"],["CARTERA CASIOPEA","https://www.mymcueros.com.ar/productos/cartera-casiopea","https://acdn-us.mitiendanube.com/stores/004/766/541/products/bolso-bolsillo-negro-2-da1901bd88a8d9746917573515899000-1024-1024.webp",245000,9,1,0,"T. único: 1 u.","Tote de cuero negro donde entra todo: la cartera de la semana, de la oficina al depósito.",1,0,"MYM Cueros","U"],["Remera Copenaghen","https://www.santaclaratejidoss.ar/productos/remera-11ar3","https://acdn-us.mitiendanube.com/stores/005/410/285/products/tezza-0406-510703f372edf86e7217872454823674-1024-1024.webp",70000,4,0,1,"T. único: 3 u.","Rayas turquesa y chocolate en punto, cuello abierto: color vivo cerca de la cara, adentro de un tiro alto.",0,0,"Santa Clara Tejidos","U"],["Woodstock Chocolate / Sin Bordado (Bota 3 en 1)","https://www.rakhi.com.ar/productos/woodstock-chocolate-sin-bordado-bota-3-en-1","https://acdn-us.mitiendanube.com/stores/866/350/products/goodstock-chocolate_1-479873eecd0783eafc17422358574830-1024-1024.webp",364500,8,3,1,"35: 3 u. · 36: 1 u. · 37: 3 u.","Bota alta de cuero chocolate hasta la rodilla: no corta la pierna y suma el aire dramático que te va.",1,0,"Rakhi","35,36,37"],["Cinturón trenzado","https://www.rakhi.com.ar/productos/cinturon-trenzado-1px1j","https://acdn-us.mitiendanube.com/stores/866/350/products/5a5f1305-64d8-4d37-8360-77ecc61ebf07-667708bef6ad5b7f0a17952236526454-1024-1024.webp",75000,11,1,0,"T. único: 2 u.","Cinto trenzado de cuero marrón: marca la cintura sobre jeans o vestidos, con textura y sin ruido.",1,0,"Rakhi","U"],["Cinturón reversible (2 en 1)","https://www.rakhi.com.ar/productos/cinturon-reversible-2-en-1-127yo","https://acdn-us.mitiendanube.com/stores/866/350/products/63-34890a2b3e4d49aa1f17950357126241-1024-1024.webp",70000,11,1,0,"T. único: 5 u.","Cinto fino reversible, negro de un lado y chocolate del otro: dos bases para marcar la cintura con uno solo.",0,0,"Rakhi","U"],["Vestido Ophelia","https://www.shoplulumartins.com.ar/productos/vestido-ophelia-a6ih7","https://acdn-us.mitiendanube.com/stores/096/261/products/4291ea3a-ff07-4bf5-97cd-0a52244c9f1f-4527bf9839c025cfa917746357199011-1024-1024.webp",320000,2,1,2,"T. XS: 2 u.","Flores en ocre, oliva y chocolate con cintura marcada y tiritas: el vestido romántico que es tu paleta entera.",1,0,"Lulu Martins","XS"],["CARTERA TOLEDO NEGRO","https://justapetra.com/productos/cartera-toledo1","https://acdn-us.mitiendanube.com/stores/246/124/products/e14af421-edbb-482b-9ac2-92e6c2ea0c4a-a3a76d8ba23aa92c9617919060493402-1024-1024.jpg",350000,9,1,1,"T. único: 8 u.","Tote negra con costura crema a mano: la base de siempre con un detalle artesanal que la levanta.",0,0,"Justa Petra","U"],["Pañuelo Akane","https://www.shoplulumartins.com.ar/productos/panuelo-akane-1rxsw","https://acdn-us.mitiendanube.com/stores/096/261/products/037194b6-9af6-433a-af79-2ad2437eda3f-1eb08dcf67d0867aa117881283010663-1024-1024.webp",35000,11,0,2,"T. único: 4 u.","Durazno con árboles rojo óxido: un pañuelo suave al cuello que ilumina la cara sin pedir protagonismo.",0,0,"Lulu Martins","U"],["Jeans Fusili","https://demiracolo.com.ar/productos/jeans-fusili","https://acdn-us.mitiendanube.com/stores/966/024/products/remera-nonna-negra-4-dba9a1cacc600046c317894024434492-1024-1024.webp",198000,0,2,0,"T. 0: 1 u.","Jean azul recto a la cintura: la base de la semana, alarga la pierna con botas o mocasines.",1,0,"Demiracolo","0"],["Remera Galgo","https://demiracolo.com.ar/productos/remera-galgo","https://acdn-us.mitiendanube.com/stores/966/024/products/demiracolo-ss266265-341cfa0eddc87de23017568020309250-1024-1024.webp",69592,4,0,1,"T. único: 98 u.","Rayas chocolate sobre crema con galgo bordado: un básico con humor, adentro del tiro alto para marcar la cintura.",1,0,"Demiracolo","U"],["Mini Woodstock Chocolate / (Bota 3 en 1)","https://www.rakhi.com.ar/productos/mini-woodstock-chocolate-bota-3-en-1","https://acdn-us.mitiendanube.com/stores/866/350/products/rakhi-janis-choco_1-034b865f2e48848a1017448326072868-1024-1024.webp",342000,8,3,1,"35: 1 u. · 36: 3 u. · 37: 1 u.","Bota corta de cuero óxido con argolla: calienta jeans y polleras largas con tu marrón más cálido.",1,0,"Rakhi","35,36,37"],["Cartera Hokkaido","https://www.shoplulumartins.com.ar/productos/cartera-hokkaido-1head","https://acdn-us.mitiendanube.com/stores/096/261/products/a09052a8-9a8d-4592-bdb4-955d7d120c90-fece3e47c4b0c3703e17953889572880-1024-1024.webp",60000,9,1,2,"T. único: 3 u.","Estampa de paisaje en oliva y arena: una cartera con mirada de artista que acompaña la base sin pelear.",0,0,"Lulu Martins","U"],["MEDIAS DESIERTO","https://www.limaydenim.com/productos/medias-desierto","https://acdn-us.mitiendanube.com/stores/007/164/758/products/whatsapp-image-2026-10-19-at-2-30-39-pm-bca32a3452aef2f1ad17924315608973-1024-1024.webp",12000,11,3,2,"T. único: 48 u.","Azul francia con pie óxido: un color que te gusta, lejos de la cara, asomando entre pantalón y zapato.",0,0,"Limay Denim","U"],["Chaqueta Marga Lotus","https://www.kempel.com.ar/productos/chaqueta-marga-lotus-r4lbx","https://acdn-us.mitiendanube.com/stores/312/090/products/photo-output-84735367b717e0b40417970193530803-1024-1024.webp",130000,7,0,1,"T. único: 2 u.","Coral en jacquard con botones: color con textura cerca de la cara, abierta sobre un liso crudo.",0,0,"Kempel","U"],["Camisa Olivetti","https://www.kempel.com.ar/productos/camisa-olivetti-728yk","https://acdn-us.mitiendanube.com/stores/312/090/products/img_7288-fb2511eeef50b39c2617739553612091-1024-1024.webp",91000,3,0,0,"T. único: 2 u.","Camisa caqui de cuello abierto, con cinto por encima: tierra suave cerca de la cara para la oficina.",0,0,"Kempel","U"],["Campera San Cristóbal","https://www.santaclaratejidoss.ar/productos/campera-san-cristobal-1doeo","https://acdn-us.mitiendanube.com/stores/005/410/285/products/tezza-4000-e42ffbb5954441814917781934768310-1024-1024.webp",95000,7,1,1,"T. único: 3 u.","Denim azul con botones dorados y corte a la cintura: el guiño militar y dramático sobre crudo o camel.",0,0,"Santa Clara Tejidos","U"],["Pollera Mariposa","https://www.santaclaratejidoss.ar/productos/pollera-mariposa-6ff7s","https://acdn-us.mitiendanube.com/stores/005/410/285/products/99143454-6a45-4e0c-922f-8b86a214e629-009f94d26da3207a7c17910450805183-1024-1024.webp",75000,1,2,2,"T. único: 1 u.","Mariposas azules sobre crudo en una pollera larga plisada: tu lado artístico de la cintura para abajo.",0,0,"Santa Clara Tejidos","U"]]};
+  (function(){
+    var grid=document.getElementById('pc-grid'), cuenta=document.getElementById('pc-cuenta'),
+        mas=document.getElementById('pc-mas');
+    if(!grid) return;
+    var cat=0, blo='', niv='', ord='c', tie='', tope=24;
+    var pesos=function(n){return '$ '+String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.');};
+    var img=function(v){return (typeof v==='string')?v:(PC.pref[v[0]]+v[1]);};
+    function filtrar(){
+      var l=PC.items.filter(function(f){
+        return f[4]===cat && (blo===''||f[5]===+blo) && (niv===''||f[6]===+niv) && (tie===''||f[11]===tie);
+      });
+      if(ord==='asc') l=l.slice().sort(function(a,b){return (a[3]||1e9)-(b[3]||1e9);});
+      else if(ord==='desc') l=l.slice().sort(function(a,b){return (b[3]||0)-(a[3]||0);});
+      // lo que hoy se puede comprar va primero; lo agotado o caído queda al final, en el mismo orden
+      return l.map(function(f,i){return [f,i];})
+        .sort(function(x,y){return (x[0][10]?1:0)-(y[0][10]?1:0) || x[1]-y[1];})
+        .map(function(x){return x[0];});
+    }
+    var NIVN=['Base','Puente','Expresión'], BLON=['B1','B2','B3','B4'];
+    function ficha(f){
+      var art=document.createElement('article');
+      art.className='prod'+(f[10]?' agotado':'')+(esMio(f[1])?' mio':'');
+      art.innerHTML=
+        (f[2]?'<div class="ph"><img src="'+img(f[2])+'" alt="Foto de producto: '+f[0].replace(/"/g,'&quot;')+
+          '" loading="lazy" width="640" height="853" referrerpolicy="no-referrer"></div>':'')+
+        (f[9]?'<span class="sello">Elegida</span>':'')+
+        (esMio(f[1])?'<span class="sello-mio">Lo tenés</span>':'')+
+        '<button class="tengo-btn" aria-pressed="'+(esMio(f[1])?'true':'false')+'" aria-label="'+
+          (esMio(f[1])?'Sacar de tu placard: ':'Guardar en tu placard: ')+f[0].replace(/"/g,'&quot;')+'">'+
+          (esMio(f[1])?'\u2713':'+')+'</button>'+
+        '<div class="cuerpo"><p class="marca-p">'+f[11]+'</p>'+
+        '<p class="nombre">'+f[0]+'</p>'+
+        '<p class="precio">'+(f[3]?pesos(f[3]):'—')+'</p>'+
+        '<p class="meta"><span class="ok">'+f[7]+'</span></p>'+
+        '<p class="meta">'+BLON[f[5]]+' · '+NIVN[f[6]]+'</p>'+
+        '<p style="font-size:13px;color:var(--g75)">'+f[8]+'</p>'+
+        '<a class="link" href="'+f[1]+'" target="_blank" rel="noopener">Ficha ↗</a></div>';
+      art.querySelector('.tengo-btn').addEventListener('click',function(e){
+        e.stopPropagation();
+        if(mio[f[1]]) delete mio[f[1]]; else mio[f[1]]=1;
+        guardarPlacard(); marcador();
+        var t=art.querySelector('.tengo-btn'), s=esMio(f[1]);
+        t.setAttribute('aria-pressed',s?'true':'false'); t.textContent=s?'✓':'+';
+        t.setAttribute('aria-label',(s?'Sacar de tu placard: ':'Guardar en tu placard: ')+f[0]);
+        art.classList.toggle('mio',s);
+        var se=art.querySelector('.sello-mio');
+        if(s&&!se){se=document.createElement('span');se.className='sello-mio';se.textContent='Lo tenés';art.insertBefore(se,t);}
+        if(!s&&se) se.remove();
+      });
+      return art;
+    }
+    function tiendasVivas(){
+      var m={};
+      PC.items.forEach(function(f){
+        if(f[4]!==cat) return;
+        if(blo!=='' && f[5]!==+blo) return;
+        if(niv!=='' && f[6]!==+niv) return;
+        m[f[11]]=(m[f[11]]||0)+1;
+      });
+      return Object.keys(m).sort(function(x,y){return m[y]-m[x] || x.localeCompare(y,'es');})
+        .map(function(k){return [k,m[k]];});
+    }
+    function repintar(){ if(window.pulido) pulido.transicion(function(){pintar(true);}); else pintar(true); }
+    function pintar(reinicio){
+      if(reinicio) sincronizarTiendas();
+      var l=filtrar();
+      if(reinicio){grid.innerHTML=''; tope=24;}
+      var hasta=Math.min(tope,l.length);
+      var frag=document.createDocumentFragment();
+      for(var i=grid.children.length;i<hasta;i++) frag.appendChild(ficha(l[i]));
+      grid.appendChild(frag);
+      var hoy=l.filter(function(f){return !f[10];}).length;
+      cuenta.textContent=l.length? ('Mostrando '+hasta+' de '+l.length+' · '+(hoy===1?'1 disponible':hoy+' disponibles')+' hoy en tu talle') : 'Nada con ese filtro';
+      marcador();
+      grid.style.display=l.length?'':'none';
+      mas.hidden = hasta>=l.length;
+      mas.textContent='Ver '+Math.min(24,l.length-hasta)+' más';
+    }
+    function marcador(){
+      var m=document.getElementById('mi-placard');
+      if(!m) return;
+      var n=cuantosMios();
+      m.innerHTML = n
+        ? 'Tu placard · <b>'+n+'</b> '+(n===1?'prenda':'prendas')+' <a href="looks.html#placard">verlo y armar ↗</a>'
+        : 'Tu placard está vacío · el <b>+</b> de cada ficha guarda lo que ya tenés';
+    }
+
+    /* — el desplegable de tienda — */
+    var dBoton=document.getElementById('tienda-b'), dPanel=document.getElementById('tienda-p'),
+        dTexto=document.getElementById('tienda-txt'), dVivas=[], dFoco=-1;
+
+    function sincronizarTiendas(){
+      dVivas=tiendasVivas();
+      var hay=dVivas.some(function(t){return t[0]===tie;});
+      if(tie!=='' && !hay) tie='';
+      var total=dVivas.reduce(function(s,t){return s+t[1];},0);
+      dTexto.innerHTML = tie===''
+        ? 'Todas <span class="n">'+total+'</span>'
+        : tie.toUpperCase()+' <span class="n">'+(dVivas.filter(function(t){return t[0]===tie;})[0]||[0,0])[1]+'</span>';
+      dPanel.innerHTML='';
+      var fila=function(valor,rot,n){
+        var li=document.createElement('li');
+        li.setAttribute('role','option');
+        li.setAttribute('aria-selected', tie===valor?'true':'false');
+        li.dataset.v=valor;
+        li.innerHTML='<span>'+rot+'</span><span class="n">'+n+'</span>';
+        li.addEventListener('click',function(){elegirTienda(valor);});
+        dPanel.appendChild(li);
+        return li;
+      };
+      fila('','Todas',total);
+      var raya=document.createElement('li'); raya.className='raya'; raya.setAttribute('aria-hidden','true');
+      dPanel.appendChild(raya);
+      dVivas.forEach(function(t){fila(t[0],t[0],t[1]);});
+    }
+    function opciones(){return [].slice.call(dPanel.querySelectorAll('li:not(.raya)'));}
+    function abrirD(){
+      dPanel.setAttribute('data-abierto',''); dBoton.setAttribute('aria-expanded','true');
+      var o=opciones(); dFoco=Math.max(0,o.map(function(x){return x.dataset.v;}).indexOf(tie));
+      marcarFoco();
+      var f=o[dFoco]; if(f) f.scrollIntoView({block:'nearest'});
+      dPanel.focus();
+    }
+    function cerrarD(devolver){
+      dPanel.removeAttribute('data-abierto'); dBoton.setAttribute('aria-expanded','false');
+      dFoco=-1; if(devolver) dBoton.focus();
+    }
+    function marcarFoco(){
+      var o=opciones();
+      o.forEach(function(x,i){x.classList.toggle('foco',i===dFoco);});
+      if(o[dFoco]){ if(!o[dFoco].id) o[dFoco].id='t-op-'+dFoco; dPanel.setAttribute('aria-activedescendant',o[dFoco].id); }
+    }
+    function moverFoco(paso){
+      var o=opciones(); if(!o.length) return;
+      dFoco=(dFoco+paso+o.length)%o.length; marcarFoco(); o[dFoco].scrollIntoView({block:'nearest'});
+    }
+    function elegirTienda(v){ tie=v; cerrarD(true); repintar(); }
+
+    dBoton.addEventListener('click',function(){
+      if(dPanel.hasAttribute('data-abierto')) cerrarD(false); else abrirD();
+    });
+    dBoton.addEventListener('keydown',function(e){
+      if(e.key==='ArrowDown'||e.key==='ArrowUp'||e.key==='Enter'||e.key===' '){
+        e.preventDefault(); if(!dPanel.hasAttribute('data-abierto')) abrirD();
+      } else if(e.key==='Escape') cerrarD(false);
+    });
+    dPanel.addEventListener('keydown',function(e){
+      if(e.key==='ArrowDown'){e.preventDefault();moverFoco(1);}
+      else if(e.key==='ArrowUp'){e.preventDefault();moverFoco(-1);}
+      else if(e.key==='Home'){e.preventDefault();dFoco=0;marcarFoco();}
+      else if(e.key==='End'){e.preventDefault();dFoco=opciones().length-1;marcarFoco();}
+      else if(e.key==='Enter'||e.key===' '){e.preventDefault();var o=opciones()[dFoco]; if(o) elegirTienda(o.dataset.v);}
+      else if(e.key==='Escape'){e.preventDefault();cerrarD(true);}
+      else if(e.key==='Tab') cerrarD(false);
+    });
+    document.addEventListener('click',function(e){
+      if(!dPanel.hasAttribute('data-abierto')) return;
+      if(!e.target.closest('.desple')) cerrarD(false);
+    });
+
+    var perchas=[].slice.call(document.querySelectorAll('.perch button'));
+    grupoRadio(perchas,function(i){cat=+perchas[i].getAttribute('data-c');repintar();},true);
+    [['[data-b]','b'],['[data-n]','n'],['[data-o]','o']].forEach(function(par){
+      var bs=[].slice.call(document.querySelectorAll('.tamiz '+par[0]));
+      bs.forEach(function(b){
+        b.addEventListener('click',function(){
+          bs.forEach(function(x){x.setAttribute('aria-pressed','false');});
+          b.setAttribute('aria-pressed','true');
+          var v=b.getAttribute('data-'+par[1]);
+          if(par[1]==='b') blo=v; else if(par[1]==='n') niv=v; else ord=v;
+          repintar();
+        });
+      });
+    });
+    mas.addEventListener('click',function(){var desde=grid.children.length;tope+=24;pintar(false);
+      var f=grid.children[desde]; if(f&&f.querySelector('a'))f.querySelector('a').focus();});
+    pintar(true);
+  })();
+
+  }
+
+
+})();
+
+</script>
+</body>
+</html>

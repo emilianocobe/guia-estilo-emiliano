@@ -470,37 +470,6 @@
    }
   },
   {
-   "marca": "Outfix",
-   "origen": "afin",
-   "eje": "denim",
-   "nombre": "Pantalon Jean Jogger | Cross | T.46",
-   "url": "https://outfix.com.ar/productos/pantalon-jean-jogger-cross",
-   "imagen": "https://acdn-us.mitiendanube.com/stores/004/972/408/products/web-1-42ff47c4325d25e88617843915253647-1024-1024.webp",
-   "categoria": "pantalon",
-   "precio": 49999,
-   "talle_txt": "T. único: 1 u.",
-   "talle_obj": "U",
-   "color": {
-    "lab": [
-     0.8,
-     0.0,
-     -0.0
-    ],
-    "tono": "#000000",
-    "familia": "Neutros fríos",
-    "de": 0.5
-   },
-   "grupo": "tuyo",
-   "decision": {
-    "incluir": true,
-    "motivo": "",
-    "bloque": 2,
-    "nivel": 2,
-    "tono": "#000000",
-    "por_que": "Denim negro lavado con cruces estampadas en gris y puño en tobillo: volumen tipo babucha en tono de base, para noche o día libre."
-   }
-  },
-  {
    "marca": "Luxo",
    "origen": "shop",
    "eje": null,
@@ -2451,37 +2420,6 @@
     "nivel": 2,
     "tono": "#1C1D1F",
     "por_que": "Paño negro cepillado con Fuji en petróleo y sakura pintados a mano: kimono literal, con obi que marca la cintura sobre el abrigo."
-   }
-  },
-  {
-   "marca": "Juan Perez",
-   "origen": "shop",
-   "eje": null,
-   "nombre": "NIKE  Zapatillas  Negro  Talle 44,5",
-   "url": "https://juanperez.com.ar/products/nike-zapatillas-negro-talle-445-4b20",
-   "imagen": "https://cdn.shopify.com/s/files/1/0555/2537/6301/files/5730428_282_29.jpg?v=1775427471",
-   "categoria": "calzado",
-   "precio": 255000,
-   "talle_txt": "T. único",
-   "talle_obj": "U",
-   "color": {
-    "lab": [
-     13.4,
-     -1.1,
-     -3.5
-    ],
-    "tono": "#202529",
-    "familia": "Neutros fríos",
-    "de": 0.6
-   },
-   "grupo": "tuyo",
-   "decision": {
-    "incluir": true,
-    "motivo": "",
-    "bloque": 3,
-    "nivel": 1,
-    "tono": "#000000",
-    "por_que": "Malla y nobuk negros con swoosh plateado y cámara de aire visible: runner dosmilero con suela de cuerpo que ancla el B4."
    }
   },
   {

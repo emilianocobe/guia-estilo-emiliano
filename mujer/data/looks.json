@@ -1,0 +1,90 @@
+[
+ {
+  "id": "oficina",
+  "n": "La oficina",
+  "ctx": "Oficina",
+  "niv": 0,
+  "piezas": [
+   "https://www.floppykenny.com/productos/blazer-cruzado-tencel-negro",
+   "https://melocoton.com.ar/productos/top-antioquia-tostado",
+   "https://www.floppykenny.com/productos/pantalon-con-solapa-negro",
+   "https://ommshop.com.ar/productos/bota-camille-negro-qdg2l",
+   "https://amoramarilloaccesorios.com.ar/producto/cristal-dorado-copia"
+  ],
+  "tesis": "Camel pegado a la cara y negro en la estructura. El blazer ordena, el pantalón alarga, y vos resolvés el día sin pensar en la ropa.",
+  "nota": "El top camel con tiras deja el cuello libre y el blazer cruzado abierto arma la V que te favorece. El tiro alto sube la cintura y la pierna ancha cae hasta la bota: una sola línea de arriba a abajo. El único gesto cálido está junto a la cara, en el ojo de tigre de los aros."
+ },
+ {
+  "id": "deposito",
+  "n": "El depósito",
+  "ctx": "Depósito",
+  "niv": 0,
+  "piezas": [
+   "https://www.floppykenny.com/productos/camiseta-escote-redondo-chocolate-mrkvr",
+   "https://demiracolo.com.ar/productos/jeans-fusili",
+   "https://www.simonashoes.com/productos/chelsea",
+   "https://www.rakhi.com.ar/productos/cinturon-trenzado-1px1j",
+   "https://www.mymcueros.com.ar/productos/cartera-casiopea"
+  ],
+  "tesis": "Chocolate, denim y cuero oliva. Todo aguanta el movimiento del día, y todo sigue hablando tu paleta.",
+  "nota": "La remera chocolate entallada va adentro del jean y el cinto trenzado marca la cintura: aun con ropa práctica, tu foco natural queda a la vista. Los chelsea son cómodos para estar de pie y su oliva acompaña el marrón sin competir. En la tote entra todo."
+ },
+ {
+  "id": "fran",
+  "n": "El día con Fran",
+  "ctx": "Día con Fran",
+  "niv": 1,
+  "piezas": [
+   "https://ommshop.com.ar/productos/sweater-ortalia-ladrillo-10n84",
+   "https://www.limaydenim.com/productos/mom-negro",
+   "https://ommshop.com.ar/productos/suecos-bella-negro",
+   "https://demiracolo.com.ar/productos/medias-calzini",
+   "https://www.shoplulumartins.com.ar/productos/bolso-cristal-1esj6"
+  ],
+  "tesis": "El ladrillo arriba, el negro abajo y un juego en los pies. Práctico para moverte, con un color que te ilumina.",
+  "nota": "El calado naranja con rayas rojas es tu color especiado pegado a la cara; el mom negro de tiro alto lo sostiene y acompaña cadera y cola. Las medias de rombos asoman entre el sueco y el pantalón: el quiebre va lejos de la cara, donde se ve sin pedir atención."
+ },
+ {
+  "id": "reunion",
+  "n": "La reunión importante",
+  "ctx": "Reunión importante",
+  "niv": 1,
+  "piezas": [
+   "https://www.mymcueros.com.ar/productos/blazer-adele-16ixc",
+   "https://melocoton.com.ar/productos/remera-catalina3",
+   "https://melocoton.com.ar/productos/pantalon-bliss",
+   "https://www.rakhi.com.ar/productos/mini-woodstock-chocolate-bota-3-en-1",
+   "https://justapetra.com/productos/cartera-royal-vainilla-itja1"
+  ],
+  "tesis": "Gamuza tabaco, oliva y manteca. Una presencia clásica, en colores que nadie más en la sala va a tener.",
+  "nota": "El blazer cruzado de gamuza da la estructura de siempre en tu propio color; abajo, la remera oliva y el pantalón manteca de tiro alto bajan la intensidad y alargan la figura. La bota corta óxido y la cartera vainilla repiten la temperatura del blazer: todo de la misma familia, nada se corta."
+ },
+ {
+  "id": "finde",
+  "n": "El fin de semana",
+  "ctx": "Fin de semana",
+  "niv": 2,
+  "piezas": [
+   "https://demiracolo.com.ar/productos/remera-galgo",
+   "https://melocoton.com.ar/productos/pantalon-coral-rojo",
+   "https://www.rakhi.com.ar/productos/boho-woodstock-chocolate-bota-3-en-1",
+   "https://www.limaydenim.com/productos/cinturon-verde-xo9b1"
+  ],
+  "tesis": "Rayas con humor, paprika y texanas con flecos. El fin de semana es para que se vea tu costado artístico.",
+  "nota": "La remera del galgo va adentro y el cinto oliva marca la cintura sobre el pantalón paprika: el color fuerte que te gusta, lejos de la cara. El foco está en los pies, en las texanas chocolate; el resto acompaña. Si refresca, el tapado escocés de tu shop suma toda tu paleta encima."
+ },
+ {
+  "id": "evento",
+  "n": "El evento",
+  "ctx": "Evento",
+  "niv": 2,
+  "piezas": [
+   "https://www.shoplulumartins.com.ar/productos/vestido-ophelia-a6ih7",
+   "https://www.rakhi.com.ar/productos/woodstock-chocolate-sin-bordado-bota-3-en-1",
+   "https://www.shoplulumartins.com.ar/productos/aros-cho-ni5so",
+   "https://www.shoplulumartins.com.ar/productos/bolso-obsidiana-3lvfa"
+  ],
+  "tesis": "Flores ocre, oliva y chocolate con la cintura marcada. El vestido es el foco; el resto lo sostiene en tu paleta.",
+  "nota": "El Ophelia tiene escote con tiritas y cintura definida: deja cuello y hombros libres y arma tu línea más femenina. La bota alta de cuero llega a la rodilla y no corta la pierna. Las mariposas doradas con perla son el toque romántico junto a la cara; el terciopelo negro queda en la mano."
+ }
+]

@@ -24,7 +24,9 @@ WooCommerce (data-product_variations) y, como último recurso, JSON-LD.
 import argparse, concurrent.futures as fut, html as H, json, os, re, sys, time, urllib.error, urllib.request
 from datetime import datetime, timezone
 
-RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# el dossier de Emiliano vive en hombre/ (la raíz del sitio es la home)
+RAIZ = os.path.join(_REPO, "hombre") if os.path.isdir(os.path.join(_REPO, "hombre")) else _REPO
 REGISTRO = os.path.join(RAIZ, "data")
 
 def _donde_viven_las_prendas():

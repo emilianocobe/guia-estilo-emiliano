@@ -1,0 +1,5619 @@
+{
+ "fecha": "2026-12-21T20:45:29+00:00",
+ "modelo": "curaduría en sesión (Claude, hojas de contacto)",
+ "gasto_usd": 0,
+ "revisadas": 181,
+ "curadas": [
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Pulsera Murano clear",
+   "url": "https://www.egoaccesorios.com.ar/productos/pulsera-murano-aqua-ncll2",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0405-a4058a351932ade11317865027667366-1024-1024.webp",
+   "categoria": "joya",
+   "precio": 29000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     66.4,
+     9.5,
+     30.6
+    ],
+    "tono": "#C29A6A",
+    "familia": "Cremas y arenas",
+    "de": 0.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "verde agua helado",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#C29A6A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Bolso Obsidiana",
+   "url": "https://www.shoplulumartins.com.ar/productos/bolso-obsidiana-3lvfa",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/50205025-d408-4ff3-b3b5-78cfbe1962e6-665454219494fbc62917723096408005-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 115000,
+   "talle_txt": "T. único: 3 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     9.4,
+     0.7,
+     1.4
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 0.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": "Terciopelo negro en la mano, lejos de la cara: la cartera de base con un guiño dramático para la noche."
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Bota Camille Negro",
+   "url": "https://ommshop.com.ar/productos/bota-camille-negro-qdg2l",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/camille-negro-charol-2-9aa65eb425f5090b7317762678243159-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 89900,
+   "talle_txt": "35: 4 u. · 36: 7 u. · 37: 10 u.",
+   "talle_obj": "35,36,37",
+   "color": {
+    "lab": [
+     9.8,
+     1.2,
+     1.3
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 1.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": "Bota negra de charol con taco bajo: base de cuero que aguanta oficina y depósito y le suma carácter a cualquier jean."
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Collar de perlas Mosque",
+   "url": "https://www.egoaccesorios.com.ar/productos/collar-de-perlas-mosque",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0891-1eaa00bfefd452219e17908895323865-1024-1024.webp",
+   "categoria": "joya",
+   "precio": 75000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     62.0,
+     8.7,
+     20.3
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 1.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#FFFFF0",
+    "por_que": "Perlas barrocas marfil sobre el escote: el lado romántico, con forma irregular, para las ocasiones o con camisa abierta."
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Remera Depa Chocolate",
+   "url": "https://ommshop.com.ar/productos/remera-depa-chocolate-145k2",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/gemini_generated_image_cz6vjucz6vjucz6v-ef3a7861057c70e76817913064116197-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 38000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     23.4,
+     12.6,
+     12.0
+    ],
+    "tono": "#4B2F27",
+    "familia": "Tierras y chocolates",
+    "de": 1.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#4B2F27",
+    "por_que": "Chocolate pegado a la cara con brillos en los hombros: una remera de base que ya viene vestida para salir."
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Collar Polaris Cadena Dorado",
+   "url": "https://www.shoplulumartins.com.ar/productos/collar-polaris-cadena-dorado-5z8vq",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/bcd1ef07-da16-42eb-a495-4bb8904275ae-5c9e553b6fa0d8b05017769003485091-1024-1024.webp",
+   "categoria": "joya",
+   "precio": 145000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     61.7,
+     7.7,
+     18.3
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 1.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#D6AC6A",
+    "por_que": "Cadena dorada larga con estrella: arma una V sobre el pecho y trae tu costado artístico, un poco Tim Burton."
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Pulsera Jaspe Turquesa Africana",
+   "url": "https://www.egoaccesorios.com.ar/productos/pulsera-jaspe-turquesa-africana-ggz8j",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0403-89426f755d7b9bac6117865021668164-1024-1024.webp",
+   "categoria": "joya",
+   "precio": 32000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     65.5,
+     9.6,
+     29.1
+    ],
+    "tono": "#C29A6A",
+    "familia": "Cremas y arenas",
+    "de": 1.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#7B7A3B",
+    "por_que": "Jaspe oliva con una cuenta tostada: color de tu paleta en la muñeca, textura natural para el look de todos los días."
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Pulsera Bay Naranja",
+   "url": "https://www.egoaccesorios.com.ar/productos/pulsera-bay-naranja-dyvxg",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0437-c9760b046d8eb01c3c17865031159706-1024-1024.webp",
+   "categoria": "joya",
+   "precio": 29000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     65.8,
+     10.1,
+     33.8
+    ],
+    "tono": "#C29A6A",
+    "familia": "Cremas y arenas",
+    "de": 1.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#FF7519",
+    "por_que": "Cristal con un pececito naranja: un detalle juguetón en tu color más especiado, que da conversación sin cambiar de ropa."
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Choker Elena crema negro",
+   "url": "https://www.egoaccesorios.com.ar/productos/choker-elena-crema-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0377-3c77e921b052bb50bb17532281089443-1024-1024.webp",
+   "categoria": "joya",
+   "precio": 14400,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     91.5,
+     1.8,
+     11.5
+    ],
+    "tono": "#FAEBD7",
+    "familia": "Blancos cálidos",
+    "de": 1.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "cordón negro pegado al cuello",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#FAEBD7",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Levanzo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Scrunchie TDV",
+   "url": "https://www.levanzo.com.ar/productos/scrunchie-tdv-1tg45",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/179/385/products/historias-diciembre-2-b3464816b1e8e327c017975553752950-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 14900,
+   "talle_txt": "T. único: 60 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     24.7,
+     11.0,
+     9.9
+    ],
+    "tono": "#4B2F27",
+    "familia": "Tierras y chocolates",
+    "de": 1.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "estampa en pasteles fríos",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#4B2F27",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "MEDIAS RIDE CHOCOLATE",
+   "url": "https://justapetra.com/productos/medias-ride-chocolate-153q9",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/030b36ab-c408-49d2-834d-851dc6f87286-9e6bde97b7ac851c5117897737520215-1024-1024.jpg",
+   "categoria": "accesorio",
+   "precio": 37600,
+   "talle_txt": "T. único: 28 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     10.7,
+     1.5,
+     2.8
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 1.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 2,
+    "tono": "#4B2F27",
+    "por_que": "Medias chocolate con brillitos: el destello va en los pies y convierte un mocasín de diario en un look con intención."
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Remera Misuri Camel",
+   "url": "https://ommshop.com.ar/productos/remera-misuri-camel-1k737",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/1000393184-790d5e735b39e3498917788575437576-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 36000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     56.8,
+     20.4,
+     43.1
+    ],
+    "tono": "#B97435",
+    "familia": "Mostazas, ocres y naranjas",
+    "de": 1.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#B97435",
+    "por_que": "Caramelo con escote en V: el tono te ilumina la cara y el morley marca la figura adentro del pantalón."
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Borcegos Lucien Negro",
+   "url": "https://ommshop.com.ar/productos/botas-lucien-negro-190ya",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/1000380833-d826a579db0595c3e117773998956704-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 99000,
+   "talle_txt": "36: 1 u. · 37: 1 u.",
+   "talle_obj": "35,36,37",
+   "color": {
+    "lab": [
+     12.3,
+     0.2,
+     3.0
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 1.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "borcego militar, ajeno a su estilo",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Falda Donato",
+   "url": "https://melocoton.com.ar/productos/falda-donato1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/7620701_1-ef09d1913feeea17e917921739415078-1024-1024.webp",
+   "categoria": "falda",
+   "precio": 125000,
+   "talle_txt": "T. XS: 2 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     9.8,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 1.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "casi igual a la falda cruzada negra (60)",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Blusa Besty Negro",
+   "url": "https://ommshop.com.ar/productos/blusa-besty-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/untitled-design-9-4db3026a2525173efb17610559849363-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 45000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     10.3,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 1.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "negro pegado a la cara",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Suecos Bella Negro",
+   "url": "https://ommshop.com.ar/productos/suecos-bella-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/1000228879-46c78c46a17b22ae5817594431064636-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 79900,
+   "talle_txt": "36: 1 u. · 37: 2 u.",
+   "talle_obj": "35,36,37",
+   "color": {
+    "lab": [
+     10.7,
+     -0.7,
+     2.4
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 1.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": "Mocasín abierto negro con hebilla: cuero cómodo para la semana, se calza en un segundo y queda prolijo con todo."
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Pantalon Bliss",
+   "url": "https://melocoton.com.ar/productos/pantalon-bliss",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/7650212_1-cd6cd2755fa437c67417919230856864-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 198000,
+   "talle_txt": "T. XS: 3 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     91.3,
+     0.2,
+     18.0
+    ],
+    "tono": "#F2E4BE",
+    "familia": "Neutros",
+    "de": 1.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#F4E1AE",
+    "por_que": "Tiro alto en manteca y pierna ancha: alarga la pierna y suaviza los marrones y caramelos que lleves arriba."
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Bermuda Tiro Alto Denim Negro",
+   "url": "https://www.floppykenny.com/productos/bermuda-tiro-alto-denim-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/fk-enero-20372-fd6ac85f64ac75764b17679646182966-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 77990,
+   "talle_txt": "T. 0: 4 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     11.4,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 1.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "bermuda que corta la pierna",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Top Antioquia",
+   "url": "https://melocoton.com.ar/productos/top-antioquia-tostado",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/f78aa3d122ef4b72-e8abc201b8f1ebe1b217890861215545-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 53000,
+   "talle_txt": "T. XS: 1 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     72.3,
+     12.4,
+     24.5
+    ],
+    "tono": "#D4AC8A",
+    "familia": "Cremas y arenas",
+    "de": 2.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#D4AC8A",
+    "por_que": "Camel con tiras finas: deja hombros y cuello libres y es la base perfecta para llevar abajo de un blazer."
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Top Antioquia",
+   "url": "https://melocoton.com.ar/productos/top-antioquia-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/137df94bd053036c-b347b950eab7e5868c17890861182888-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 53000,
+   "talle_txt": "T. XS: 1 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     72.3,
+     12.4,
+     24.5
+    ],
+    "tono": "#D4AC8A",
+    "familia": "Cremas y arenas",
+    "de": 2.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "foto repetida del 18 (no se ve el negro)",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#D4AC8A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Remera Delfina",
+   "url": "https://ommshop.com.ar/productos/remera-delfina-1rqzd",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/1000516773-c815894bf9c612a1fc17925291600398-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 30000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     62.6,
+     6.4,
+     16.3
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 2.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "rayas con lila frío cerca de la cara",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#B39377",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Remera Pinar Negro",
+   "url": "https://ommshop.com.ar/productos/remera-pinar-blanco-6vtd4",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/fitting-aw26-omm-21-eb5dafc8dc14229c4c17913070618353-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 36000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     11.8,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 2.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "negro pegado a la cara",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Sweater Lambeth Camel",
+   "url": "https://ommshop.com.ar/productos/sweater-lambeth-camel-wnb1a",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/1000379784-7e43ead18dac71583a17772966995242-1024-1024.webp",
+   "categoria": "tejido",
+   "precio": 46000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     72.2,
+     8.0,
+     19.9
+    ],
+    "tono": "#D4AC8A",
+    "familia": "Cremas y arenas",
+    "de": 2.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#DBA621",
+    "por_que": "Jacquard mostaza y crema con estrellas: tu paleta con un guiño artístico, para sumar a un jean sin pensarlo demasiado."
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Blusa Selenka Negro",
+   "url": "https://ommshop.com.ar/productos/blusa-selenka-negro-1u95j",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/1000517036-b247be59ef7e8193d017925812141064-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 58000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     12.3,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 2.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "negro pegado a la cara",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Sandalia Rita Negro",
+   "url": "https://ommshop.com.ar/productos/sandalia-rita-negro-nj6z7",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/1000231806-5e0a446ad6d528902717597623420283-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 79900,
+   "talle_txt": "36: 2 u. · 37: 2 u.",
+   "talle_obj": "35,36,37",
+   "color": {
+    "lab": [
+     9.7,
+     -1.0,
+     2.3
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 2.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "sandalia chunky, aire deportivo",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Amor Amarillo Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "JOYA oro – ágata",
+   "url": "https://amoramarilloaccesorios.com.ar/producto/joyaoroagata",
+   "imagen": "https://amoramarilloaccesorios.com.ar/wp-content/uploads/2025/08/1J4A6119-scaled.jpg",
+   "categoria": "joya",
+   "precio": 94500,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     67.6,
+     12.6,
+     29.0
+    ],
+    "tono": "#D5A173",
+    "familia": "Cremas y arenas",
+    "de": 2.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "ya hay cadenas doradas parecidas",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#D5A173",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Anillo Escarabajo",
+   "url": "https://www.shoplulumartins.com.ar/productos/anillo-escarabajo-1t7qi",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/2a27872d-6798-4ff3-8e87-caaf446a117c-6f282f4532ff3614b417885396964006-1024-1024.webp",
+   "categoria": "joya",
+   "precio": 165000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     65.7,
+     5.9,
+     31.1
+    ],
+    "tono": "#C29A6A",
+    "familia": "Cremas y arenas",
+    "de": 2.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#D6AC6A",
+    "por_que": "Escarabajo dorado en la mano: el toque dramático con humor, muy tu costado Tim Burton, que se nota en cada gesto."
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Collar Ballena",
+   "url": "https://www.shoplulumartins.com.ar/productos/collar-ballena1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/372f6f7c-5b2a-46b9-bac4-3a566cbdfba0-681d9d26f753b31cce17568444351951-1024-1024.webp",
+   "categoria": "joya",
+   "precio": 69000,
+   "talle_txt": "T. único: 3 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     61.4,
+     9.8,
+     21.0
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 2.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "aguas claros y aire juvenil",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#B39377",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Ojotas Mia Chocolate",
+   "url": "https://ommshop.com.ar/productos/ojota-mia-chocolate-lw9g0",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/ojota-mia-choco-e8fa4a9d0d605ba3ce17978072779673-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 59900,
+   "talle_txt": "35: 2 u. · 36: 4 u. · 37: 6 u.",
+   "talle_obj": "35,36,37",
+   "color": {
+    "lab": [
+     25.0,
+     10.2,
+     8.7
+    ],
+    "tono": "#4B2F27",
+    "familia": "Tierras y chocolates",
+    "de": 2.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "ojota, muy casual",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#4B2F27",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Chaleco Santa Rosa",
+   "url": "https://www.santaclaratejidoss.ar/productos/chaleco-santa-rosa-81xw7",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/img_0187-68d17d5edece27a94017776542893612-1024-1024.webp",
+   "categoria": "tejido",
+   "precio": 120000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     70.2,
+     11.7,
+     26.1
+    ],
+    "tono": "#D5A173",
+    "familia": "Cremas y arenas",
+    "de": 2.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "rosa empolvado y aire juvenil",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#D5A173",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Remera Helena 74",
+   "url": "https://melocoton.com.ar/productos/remera-helena-74-amarillo",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/78df3c9ee752445e-ebd645ee25ded8df6e17890853069333-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 33500,
+   "talle_txt": "T. XS: 1 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     90.4,
+     -1.4,
+     33.2
+    ],
+    "tono": "#F4E1AE",
+    "familia": "Cremas y arenas",
+    "de": 2.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "amarillo limón pálido, cuello cerrado",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#F4E1AE",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Blusa Paer Chocolate",
+   "url": "https://ommshop.com.ar/productos/blusa-paer-chocolate-34bym",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/whatsapp-image-2026-04-30-at-09-47-31-1-8f65524e32fc45768717775537141949-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 54000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     25.4,
+     11.0,
+     11.8
+    ],
+    "tono": "#4B2F27",
+    "familia": "Tierras y chocolates",
+    "de": 2.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#4B2F27",
+    "por_que": "Gasa chocolate con volados en V: romántica y pegada a la cara en tu mejor neutro, para la noche o con blazer."
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "COLLAR WIND",
+   "url": "https://justapetra.com/productos/collar-wind-8ktja",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/949d3c17-6d8e-473e-8e66-4ba7566551d0-63ff85624d50d0db8f17914776004614-1024-1024.jpg",
+   "categoria": "joya",
+   "precio": 117000,
+   "talle_txt": "T. único: 7 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     73.3,
+     11.6,
+     20.3
+    ],
+    "tono": "#D4AC8A",
+    "familia": "Cremas y arenas",
+    "de": 2.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#D6AC6A",
+    "por_que": "Cadena dorada con llave y corazón: dorado cálido que estira el cuello y le suma una historia a la remera más simple."
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Musculosa Sally",
+   "url": "https://melocoton.com.ar/productos/musculosa-sally-qrrff",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/8c31580c2fb2343d-0ddf1c07281a9313a417926852337180-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 52000,
+   "talle_txt": "T. XS: 3 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     88.8,
+     -3.9,
+     27.4
+    ],
+    "tono": "#F4E1AE",
+    "familia": "Cremas y arenas",
+    "de": 2.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "amarillo limón pálido cerca de la cara",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#F4E1AE",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Blazer Cruzado Tencel Negro",
+   "url": "https://www.floppykenny.com/productos/blazer-cruzado-tencel-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/blazer-cruzado-sastrero-negro-2-1a65f308beb37019b417830198383106-1024-1024.webp",
+   "categoria": "saco",
+   "precio": 263992,
+   "talle_txt": "T. 0: 3 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     9.6,
+     1.7,
+     -0.2
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 2.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": "Blazer cruzado negro, abierto sobre caramelo o crema: la estructura clásica de base, con tu color cerca de la cara."
+   }
+  },
+  {
+   "marca": "Rakhi",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Boho Woodstock Chocolate / (Bota 3 en 1)",
+   "url": "https://www.rakhi.com.ar/productos/boho-woodstock-chocolate-bota-3-en-1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/866/350/products/2-dbc3f460e79d33f0b217576958244190-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 382500,
+   "talle_txt": "35: 2 u. · 36: 4 u. · 37: 2 u.",
+   "talle_obj": "35,36,37",
+   "color": {
+    "lab": [
+     21.7,
+     8.9,
+     9.5
+    ],
+    "tono": "#4B2F27",
+    "familia": "Tierras y chocolates",
+    "de": 2.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 2,
+    "tono": "#664223",
+    "por_que": "Texanas chocolate con flecos que se sacan: el dramatismo va en los pies y se vuelven bota lisa para la semana."
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "FERIA | Top Hombreras Manga Larga Negro",
+   "url": "https://www.floppykenny.com/productos/top-hombreras-manga-larga-negro-63kg1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/top-hombreras-manga-larga-negro-6-2ce30d53af2667e40317830364951458-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 30000,
+   "talle_txt": "T. 0: 2 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     8.2,
+     1.6,
+     -0.0
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 2.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "negro con cuello cerrado",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Pantalón con Solapa Negro",
+   "url": "https://www.floppykenny.com/productos/pantalon-con-solapa-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/pantalon-solapa-sastrero-negro-3-0e5fe53769d64d1db517830299293286-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 179990,
+   "talle_txt": "T. 0: 3 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     8.7,
+     1.4,
+     -0.3
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 2.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": "Pantalón negro de tiro alto y pierna amplia: alarga la figura y sostiene cualquier color fuerte que lleves arriba."
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Falda Recortes Bull Verde",
+   "url": "https://www.floppykenny.com/productos/falda-recortes-bull-verde",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/falda-recortes-bull-verde-2-0-00-00-00-1c168acd3de6f09fd217915532570863-1024-1024.webp",
+   "categoria": "falda",
+   "precio": 119990,
+   "talle_txt": "T. 0: 1 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     6.8,
+     -0.3,
+     2.5
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 2.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "mini muy corta (en la foto es verde oscuro)",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Vestido Picaflor Amarillo",
+   "url": "https://ommshop.com.ar/productos/vestido-picaflor-amarillo",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/untitled-design-18-c636a26e238860d87117611520951401-1024-1024.webp",
+   "categoria": "vestido",
+   "precio": 58000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     86.6,
+     -1.0,
+     19.5
+    ],
+    "tono": "#F2E4BE",
+    "familia": "Neutros",
+    "de": 2.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "amarillo pálido, sin cintura",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#F2E4BE",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Tapado Porcelana",
+   "url": "https://www.shoplulumartins.com.ar/productos/tapado-porcelana-m69eb",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/c190ce45-e883-42e6-863c-5d39de0b83e5-f7227aea40b2ba127817905252990291-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 330000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     74.4,
+     8.0,
+     18.1
+    ],
+    "tono": "#D4AC8A",
+    "familia": "Cremas y arenas",
+    "de": 2.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#FFFDD0",
+    "por_que": "Macetas y frascos estampados sobre crema: una pieza de artista que da calidez y se vuelve el centro del look."
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Pantalón Recortes Gabardina Negro",
+   "url": "https://www.floppykenny.com/productos/pantalon-recortes-gabardina-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/pantalon-recortes-gabardina-negro-5-74eafe3c77803e68ee17830082176415-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 95990,
+   "talle_txt": "T. 0: 1 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     7.7,
+     1.5,
+     -0.0
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 2.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "cargo; ya está el negro de tiro alto",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Falda Corta Cruzada Twill Negro",
+   "url": "https://www.floppykenny.com/productos/falda-corta-cruzada-twill-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/falda-corta-con-lazo-twill-negro-5-18684c687b2baeb62a17963136003195-1024-1024.webp",
+   "categoria": "falda",
+   "precio": 99990,
+   "talle_txt": "T. 0: 3 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     12.3,
+     1.7,
+     -0.2
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 2.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "mini negra muy corta",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "OMM",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Sweater Ortalia Ladrillo",
+   "url": "https://ommshop.com.ar/productos/sweater-ortalia-ladrillo-10n84",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/002/343/737/products/1000379783-beeeaf0b1957d25f7317772967215395-1024-1024.webp",
+   "categoria": "tejido",
+   "precio": 42000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     58.1,
+     23.0,
+     46.0
+    ],
+    "tono": "#B97435",
+    "familia": "Mostazas, ocres y naranjas",
+    "de": 2.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#DBA621",
+    "por_que": "Calado naranja con rayas rojas: el color especiado pegado a la cara, que levanta un jean o un pantalón negro."
+   }
+  },
+  {
+   "marca": "Kempel",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Remera crop Love Songs",
+   "url": "https://www.kempel.com.ar/productos/remera-crop-love-songs-1yazk",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/312/090/products/img_9182-cb21a99c8305e8e03f17898511734428-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 52000,
+   "talle_txt": "T. único: 6 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     64.7,
+     5.4,
+     16.8
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 2.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "crop blanco estampado, juvenil",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#B39377",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "MEDIAS RIDE GRIS",
+   "url": "https://justapetra.com/productos/medias-ride-gris-1kvbx",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/22dab0d7-6802-4ce6-8539-d20b11d8498d-c36793a929e092d94117806685631961-1024-1024.jpg",
+   "categoria": "accesorio",
+   "precio": 37600,
+   "talle_txt": "T. único: 36 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     30.1,
+     -0.2,
+     2.8
+    ],
+    "tono": "#444139",
+    "familia": "Tierras y chocolates",
+    "de": 2.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "gris frío; ya están las chocolate",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#444139",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Top Maravista",
+   "url": "https://melocoton.com.ar/productos/top-maravista-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/a820824a751a4caf-33ccee37aa5e8fb0be17890860838001-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 57500,
+   "talle_txt": "T. XS: 3 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     60.5,
+     9.8,
+     19.3
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 2.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "negro pegado a la cara",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#B39377",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Top Crop Fit 76",
+   "url": "https://melocoton.com.ar/productos/top-crop-fit-761",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/05f4931c89ef77af-43d9c417decff38e9517890649607475-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 39000,
+   "talle_txt": "T. XS: 4 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     71.3,
+     11.3,
+     20.0
+    ],
+    "tono": "#D4AC8A",
+    "familia": "Cremas y arenas",
+    "de": 2.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "top deportivo",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#D4AC8A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Sweater Norteño Fausta [19]",
+   "url": "https://www.santaclaratejidoss.ar/productos/sweater-norteno-fausta-19-18m3d",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/img_6139-6fe6afd81d34019d0817900097315578-1024-1024.webp",
+   "categoria": "tejido",
+   "precio": 250000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     62.1,
+     5.9,
+     21.8
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 2.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#F2E4BE",
+    "por_que": "Crema con guarda en tonos tierra: un abrigo de punto natural que te ilumina y se suma a jeans y botas sin pensar."
+   }
+  },
+  {
+   "marca": "Amor Amarillo Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "LATIDO – dorado",
+   "url": "https://amoramarilloaccesorios.com.ar/producto/latido-dorado",
+   "imagen": "https://amoramarilloaccesorios.com.ar/wp-content/uploads/2026/05/aros-aptos-agua13.jpg",
+   "categoria": "joya",
+   "precio": 52000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     79.8,
+     7.0,
+     21.0
+    ],
+    "tono": "#E4BB9B",
+    "familia": "Cremas y arenas",
+    "de": 2.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#B12222",
+    "por_que": "Argollas doradas con corazón de vidrio: elegí el rojo, romántico y cálido junto a la cara, y cambia el look entero."
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Medias Calzini",
+   "url": "https://demiracolo.com.ar/productos/medias-calzini1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/captura-de-pantalla-2024-04-03-a-las-13-03-11-5c3a76808a3a7a2d7817121602124668-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 12800,
+   "talle_txt": "T. único: 205 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     50.1,
+     -28.1,
+     -4.9
+    ],
+    "tono": "#008080",
+    "familia": "Azules y petróleos",
+    "de": 3.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 2,
+    "tono": "#008080",
+    "por_que": "Rombos petróleo y rojo en los pies: el color vibrante va lejos de la cara y le da juego a un mocasín negro."
+   }
+  },
+  {
+   "marca": "Levanzo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Collar Mardel",
+   "url": "https://www.levanzo.com.ar/productos/collar-mardel",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/179/385/products/dsc09700-167430c093f409e94317598926216480-1024-1024.webp",
+   "categoria": "joya",
+   "precio": 35000,
+   "talle_txt": "T. único: 7 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     81.8,
+     11.1,
+     19.1
+    ],
+    "tono": "#E4BB9B",
+    "familia": "Cremas y arenas",
+    "de": 3.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "azul eléctrico y aire juvenil",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#E4BB9B",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Tote Denim",
+   "url": "https://melocoton.com.ar/productos/tote-denim2",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/df31543eba192a22-f20b12877995ee40d317921670637650-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 59000,
+   "talle_txt": "T. único: 6 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     14.2,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 3.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "tote de logo, casual",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Remera Manga Regulable Negra",
+   "url": "https://www.floppykenny.com/productos/remera-manga-regubable-negra",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/fk-mayo-13992-418ced12824b6c525117786795534165-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 38493,
+   "talle_txt": "T. 0: 1 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     9.8,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 3.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "negro pegado a la cara",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CAMPERA SIENA",
+   "url": "https://www.mymcueros.com.ar/productos/campera-siena",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/image_2fe4a529-712c-4f0e-b531-2a7b109382bf-06b94a60eef82e7de917208177701257-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 550000,
+   "talle_txt": "T. XS: 3 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     25.9,
+     0.7,
+     2.8
+    ],
+    "tono": "#444139",
+    "familia": "Tierras y chocolates",
+    "de": 3.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#4B2F27",
+    "por_que": "Cuero chocolate con volado en la cintura: marca tu foco natural y le suma un costado romántico a la campera de siempre."
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Blusa Animal",
+   "url": "https://melocoton.com.ar/productos/blusa-animal-petit-animal",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/df408e36226e02ed-715c961b324a6382d317890865748894-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 55500,
+   "talle_txt": "T. XS: 3 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     65.5,
+     10.5,
+     19.3
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 3.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#C29A6A",
+    "por_que": "Animal print camel con escote en V: color de tu paleta pegado a la cara, con carácter, adentro del tiro alto."
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Vestido Catia",
+   "url": "https://melocoton.com.ar/productos/vestido-catia-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/8427886ae460e609-c3c57579804060d84317890870193355-1024-1024.webp",
+   "categoria": "vestido",
+   "precio": 143500,
+   "talle_txt": "T. XS: 4 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     23.7,
+     12.9,
+     7.0
+    ],
+    "tono": "#4B2F27",
+    "familia": "Tierras y chocolates",
+    "de": 3.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#4B2F27",
+    "por_que": "Chocolate con hombros al aire y falda ajustada: el vestido de ocasión que deja el cuello libre en tu mejor neutro."
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Camiseta Escote Redondo Chocolate",
+   "url": "https://www.floppykenny.com/productos/camiseta-escote-redondo-chocolate-mrkvr",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/camiseta-escote-redondo-morley-chocolate-6-1203fdf5d211910a2717956988239351-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 64990,
+   "talle_txt": "T. 0: 4 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     21.2,
+     12.0,
+     6.6
+    ],
+    "tono": "#4B2F27",
+    "familia": "Tierras y chocolates",
+    "de": 3.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#4B2F27",
+    "por_que": "Chocolate entallada: la remera de base que va adentro del pantalón y marca la cintura sin pensar la combinación."
+   }
+  },
+  {
+   "marca": "Amor Amarillo Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "AROS CRISTAL – dorado",
+   "url": "https://amoramarilloaccesorios.com.ar/producto/cristal-dorado-copia",
+   "imagen": "https://amoramarilloaccesorios.com.ar/wp-content/uploads/2026/07/aros-piedras-energeticas-cuarzo-rosa-ojo-de-tigre-obsidiana4.png",
+   "categoria": "joya",
+   "precio": 52000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     71.5,
+     7.0,
+     18.8
+    ],
+    "tono": "#D4AC8A",
+    "familia": "Cremas y arenas",
+    "de": 3.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#9B6616",
+    "por_que": "Argollas doradas con ojo de tigre: el tono tierra junto a la cara, discreto para la oficina y con presencia propia."
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Short Bliss",
+   "url": "https://melocoton.com.ar/productos/short-bliss1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/7659412_1-bc87003a0a1826ba7017919790313854-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 155000,
+   "talle_txt": "T. XS: 1 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     66.2,
+     8.1,
+     23.0
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 3.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "short, poco práctico para su semana",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#B39377",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Falda Larga Cruzada Twill Negro",
+   "url": "https://www.floppykenny.com/productos/falda-larga-cruzada-twill-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/falda-larga-cruzada-twill-negro-3-feb39b67f5ad1dea8017944861405931-1024-1024.webp",
+   "categoria": "falda",
+   "precio": 134990,
+   "talle_txt": "T. 0: 1 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     13.7,
+     0.5,
+     -0.7
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 3.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": "Falda negra cruzada con lazo: marca la cintura y deja que el color vaya arriba, de base para toda la semana."
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Top Sirena",
+   "url": "https://www.shoplulumartins.com.ar/productos/top-sirena",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/bce3bf75-fe63-48e6-81db-94f48aa4f828-e47ac376f1002a113e17568445375222-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 115000,
+   "talle_txt": "T. único: 27 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     78.4,
+     6.5,
+     20.6
+    ],
+    "tono": "#E4BB9B",
+    "familia": "Cremas y arenas",
+    "de": 3.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#F4E1AE",
+    "por_que": "Crema con brillitos bordados y tiras finas: romántico, con hombros libres y un tono que te ilumina la cara."
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "TOTE YORK",
+   "url": "https://justapetra.com/productos/tote-york-eb9l8",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/ebd5fbb2-7fcd-4c22-a1ff-618b1d7e47c7-157a70d9151657832b17806685585698-1024-1024.jpg",
+   "categoria": "cartera",
+   "precio": 156000,
+   "talle_txt": "T. único: 5 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     42.3,
+     0.2,
+     6.2
+    ],
+    "tono": "#675F4F",
+    "familia": "Tierras y chocolates",
+    "de": 3.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "príncipe de Gales gris frío",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#675F4F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Camiseta Alforzas Diagonales Negro",
+   "url": "https://www.floppykenny.com/productos/camiseta-alforzas-diagonales-negro-16wxk",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/camiseta-alforzas-diagonales-negra-3-870ba75ec6f162508c17857107228000-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 49592,
+   "talle_txt": "T. 0: 2 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     11.3,
+     1.3,
+     -1.4
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 3.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "negro con cuello cerrado",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Amor Amarillo Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "VERBENA SODALITA",
+   "url": "https://amoramarilloaccesorios.com.ar/producto/verbena-sodalita",
+   "imagen": "https://amoramarilloaccesorios.com.ar/wp-content/uploads/2025/05/AMOR-AMARILLO-80602-scaled.jpg",
+   "categoria": "joya",
+   "precio": 59000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     44.3,
+     22.6,
+     30.2
+    ],
+    "tono": "#A0522F",
+    "familia": "Mostazas, ocres y naranjas",
+    "de": 3.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "azul sodalita frío pegado al cuello",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#A0522F",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Cinto Black",
+   "url": "https://www.egoaccesorios.com.ar/productos/cinto-black",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0800-ed06468fde0119859017330852298189-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 68000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     8.4,
+     0.5,
+     -1.4
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 3.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "negro con strass, de noche",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "LLavero Gavea",
+   "url": "https://www.egoaccesorios.com.ar/productos/llavero-gavea",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0345-8dcef5ea999ae3eafa17250324450439-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 18000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     35.2,
+     16.0,
+     29.5
+    ],
+    "tono": "#81461C",
+    "familia": "Tierras y chocolates",
+    "de": 3.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "llavero, no suma al look",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#81461C",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CINTURON NEGRO",
+   "url": "https://www.limaydenim.com/productos/cinturon-negro-14lwy",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/emptyname-1086-a2c268e742a016afac17938001727380-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 25000,
+   "talle_txt": "T. único: 3 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     14.7,
+     1.2,
+     -0.2
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 3.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "cinto de lona, deportivo",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Amor Amarillo Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "aros FLOR – dorado",
+   "url": "https://amoramarilloaccesorios.com.ar/producto/aros-flor-dorado-2",
+   "imagen": "https://amoramarilloaccesorios.com.ar/wp-content/uploads/2026/05/aros-aptos-agua17.jpg",
+   "categoria": "joya",
+   "precio": 52000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     73.7,
+     8.5,
+     28.6
+    ],
+    "tono": "#D4AC8A",
+    "familia": "Cremas y arenas",
+    "de": 3.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#DBA621",
+    "por_que": "Argollas doradas con florcita: elegí ámbar u oliva, un detalle dulce en tu paleta que cambia el look sin esfuerzo."
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Bag Charm Sunny",
+   "url": "https://www.egoaccesorios.com.ar/productos/bag-charm-sunny",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0329-b698b38c6406f4c45b17453269195592-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 32000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     71.1,
+     3.8,
+     32.8
+    ],
+    "tono": "#D6AC6A",
+    "familia": "Neutros",
+    "de": 3.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "ya está el charm ámbar (88)",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#D6AC6A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Anillo Mariposa",
+   "url": "https://www.shoplulumartins.com.ar/productos/anillo-mariposa-1t87h",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/d6a591b8-797c-421f-8079-aa5111671e88-36c46970e704f21be017885396898483-1024-1024.webp",
+   "categoria": "joya",
+   "precio": 180000,
+   "talle_txt": "T. único: 6 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     69.0,
+     5.4,
+     26.7
+    ],
+    "tono": "#C29A6A",
+    "familia": "Cremas y arenas",
+    "de": 3.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#D6AC6A",
+    "por_que": "Mariposa dorada en la mano: romántica y escultural, hace juego con los aros de mariposa y suma presencia al gesto."
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Pantalon Coral",
+   "url": "https://melocoton.com.ar/productos/pantalon-coral-rojo",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/1c376142bd022084-e0b138b2523266b53517890862215054-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 121500,
+   "talle_txt": "T. XS: 1 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     59.9,
+     50.6,
+     40.9
+    ],
+    "tono": "#E3725D",
+    "familia": "Rojos y vinos",
+    "de": 3.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#E35823",
+    "por_que": "Pantalón paprika de tiro alto: el color fuerte que te gusta va lejos de la cara y te alarga la pierna."
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "FERIA | Body Polera Algodón Negro",
+   "url": "https://www.floppykenny.com/productos/feria-body-polera-algodon-negro-7y3bv",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/fk-marz-76168-daa0cfb8d896345e4417956216603238-1024-1024.webp",
+   "categoria": "tejido",
+   "precio": 30000,
+   "talle_txt": "T. 0: 4 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     12.4,
+     2.7,
+     3.6
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 3.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "polera negra cerrada al cuello",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Camiseta Escote Redondo Negra",
+   "url": "https://www.floppykenny.com/productos/camiseta-escote-redondo-negra",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/camiseta-escote-redondo-morley-negro-2-517c845b2e14e7392317908626584510-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 64990,
+   "talle_txt": "T. 0: 4 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     8.2,
+     2.0,
+     -0.9
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 3.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "negro pegado a la cara",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CAMPERA BIKER KELLY",
+   "url": "https://www.mymcueros.com.ar/productos/pre-venta-rockera-kelly-negra",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/image_78f03e77-2730-48ab-9a33-f5f10a3037d8-1d233a78cfa1c5050117208177101266-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 599000,
+   "talle_txt": "T. XS: 3 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     38.3,
+     1.9,
+     7.7
+    ],
+    "tono": "#675F4F",
+    "familia": "Tierras y chocolates",
+    "de": 3.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#1E1C1A",
+    "por_que": "Biker de cuero con flecos: el costado dramático de tu estilo, abierta sobre crema o caramelo para que la cara brille."
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Remera Catalina",
+   "url": "https://melocoton.com.ar/productos/remera-catalina3",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/a82c3749aed40565-f185080f1f1ac1ed0f17890618722475-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 65000,
+   "talle_txt": "T. XS: 4 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     65.9,
+     7.5,
+     14.5
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 3.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#977D45",
+    "por_que": "Oliva tostado de base: una remera que va adentro del pantalón y combina con todos tus marrones y caramelos."
+   }
+  },
+  {
+   "marca": "Mono Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "OXFORD",
+   "url": "https://www.monodenim.com.ar/productos/oxford",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/929/872/products/img_9567-0146cdb235558cac3717957804285683-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 115000,
+   "talle_txt": "36: 2 u.",
+   "talle_obj": "35,36,37",
+   "color": {
+    "lab": [
+     12.6,
+     2.7,
+     -12.3
+    ],
+    "tono": "#232A40",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 3.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "es un jean, no calzado; talle 36",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#232A40",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Top Ribetes Chocolate",
+   "url": "https://www.floppykenny.com/productos/top-ribetes-chocolate-c8wnk",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/top-ribetes-morley-chocolate-3-bf6c8a60fc206f9fb417956964743334-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 54990,
+   "talle_txt": "T. 0: 3 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     19.2,
+     12.6,
+     6.9
+    ],
+    "tono": "#4B2F27",
+    "familia": "Tierras y chocolates",
+    "de": 3.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#4B2F27",
+    "por_que": "Musculosa chocolate con hombros libres: la base que pega con todo, en el neutro oscuro que mejor te queda cerca de la cara."
+   }
+  },
+  {
+   "marca": "Floppy Kenny",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Top Ribetes Negro",
+   "url": "https://www.floppykenny.com/productos/top-ribetes-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/195/999/products/top-ribetes-morley-negro-2-cd6473f53f08b1fd4c17944880532416-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 54990,
+   "talle_txt": "T. 0: 4 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     8.4,
+     1.8,
+     -1.4
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 3.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "negro pegado a la cara",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Aros Cho",
+   "url": "https://www.shoplulumartins.com.ar/productos/aros-cho-ni5so",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/162c0fbe-a490-4fb3-8d52-99f4048294b6-e6f8ea2e3ae3b6f62e17885396985251-1024-1024.webp",
+   "categoria": "joya",
+   "precio": 110000,
+   "talle_txt": "T. único: 4 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     66.3,
+     4.8,
+     23.9
+    ],
+    "tono": "#C29A6A",
+    "familia": "Cremas y arenas",
+    "de": 3.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#D6AC6A",
+    "por_que": "Mariposas doradas con perla: romanticismo y metal cálido junto a la cara, para la reunión y para el cumpleaños."
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Bag Charm_Amy",
+   "url": "https://www.egoaccesorios.com.ar/productos/bag-charm_amy",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0427-e731d0555420a2d0c017463927921721-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 32000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     24.5,
+     -2.7,
+     4.6
+    ],
+    "tono": "#444139",
+    "familia": "Tierras y chocolates",
+    "de": 3.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "negro; ya está el charm ámbar (88)",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#444139",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Blazer Adele",
+   "url": "https://www.mymcueros.com.ar/productos/blazer-adele-16ixc",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/juliane_0481-4362fd8d376e61225217901293568437-1024-1024.webp",
+   "categoria": "saco",
+   "precio": 711000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     29.4,
+     17.1,
+     25.7
+    ],
+    "tono": "#664223",
+    "familia": "Tierras y chocolates",
+    "de": 3.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#81461C",
+    "por_que": "Blazer cruzado de gamuza tabaco: estructura clásica en tu color, que levanta un jean y una remera crema."
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Billetera 430",
+   "url": "https://www.mymcueros.com.ar/productos/art430",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/image_01c0c722-5f72-420c-9133-2bcd8254b38b-cb89c5bf80c9a64e9017208175319270-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 50451,
+   "talle_txt": "T. único: 4 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     43.7,
+     25.0,
+     25.7
+    ],
+    "tono": "#A0522F",
+    "familia": "Mostazas, ocres y naranjas",
+    "de": 3.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#A0522F",
+    "por_que": "Billetera de cuero suela: un neutro cálido de base, de esos que acompañan cualquier cartera durante años."
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Tapado Strega",
+   "url": "https://demiracolo.com.ar/productos/tapado-strega1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/copia-de-demiracolo_fw25165450-e527cdc8f06e5d7fec17411963088650-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 320000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     63.8,
+     4.1,
+     15.8
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 4.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#F2E4BE",
+    "por_que": "Tapado escocés crema, naranja y oliva: tu paleta entera en una sola prenda, que alarga y abriga con alegría."
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "BANDANA AMULETOS",
+   "url": "https://www.limaydenim.com/productos/bandana-amuletos",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/emptyname-862-6ee33b55bfcd759a9717951016358082-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 26900,
+   "talle_txt": "T. único: 21 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     60.2,
+     8.3,
+     14.4
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 4.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "pañuelo azul marino en la cabeza; no es calzado",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#B39377",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CAMISA MIRANDA",
+   "url": "https://www.mymcueros.com.ar/productos/camisa-miranda",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/image_127fde79-c35b-49e7-a783-2a82b4d75467-b777adf102bf266b0817208175734165-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 429000,
+   "talle_txt": "T. XS: 4 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     23.1,
+     1.2,
+     6.9
+    ],
+    "tono": "#444139",
+    "familia": "Tierras y chocolates",
+    "de": 4.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#4B2F27",
+    "por_que": "Camisa de cuero chocolate: abierta en V y adentro del tiro alto, una base con textura para el día y la noche."
+   }
+  },
+  {
+   "marca": "Melocoton",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CINTURON CUERO LISO SLIM 76",
+   "url": "https://melocoton.com.ar/productos/cinturon-cuero-liso-slim-76-1gi3o",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/506/458/products/d3856c04ebc79f7c-b4e684449e78bda15417970167570012-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 55000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     66.9,
+     12.5,
+     24.3
+    ],
+    "tono": "#D5A173",
+    "familia": "Cremas y arenas",
+    "de": 4.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#674523",
+    "por_que": "Cinturón de cuero marrón finito: marca la cintura sobre una camisa adentro o un vestido, el foco que buscás."
+   }
+  },
+  {
+   "marca": "Rakhi",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Cinturón gamuzado",
+   "url": "https://www.rakhi.com.ar/productos/cinturon-gamuzado-5m6m3",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/866/350/products/para-web-1d96a4c0fb7ec3393817952036501185-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 70000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     16.1,
+     0.6,
+     4.0
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 4.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "hebilla plateada; ya está el de cuero (86)",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Bag Charm tanger",
+   "url": "https://www.egoaccesorios.com.ar/productos/bag-charm-tanger",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0328-6fb08859036db6119717452791209347-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 32000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     62.8,
+     5.4,
+     33.2
+    ],
+    "tono": "#C29A6A",
+    "familia": "Cremas y arenas",
+    "de": 4.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#B97435",
+    "por_que": "Charm dorado con piedras ámbar y un sol: convierte cualquier cartera lisa en tu tono más cálido."
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Medias Calzini",
+   "url": "https://demiracolo.com.ar/productos/medias-calzini",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/captura-de-pantalla-2024-04-03-a-las-12-58-51-ab7ccb21a2ffbc8d9b17121600218866-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 12800,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     78.3,
+     5.1,
+     38.9
+    ],
+    "tono": "#D6AC6A",
+    "familia": "Neutros",
+    "de": 4.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 2,
+    "tono": "#B12222",
+    "por_que": "Rombos rojo y crema en los pies: el color fuerte que te gusta, lejos de la cara, con un mocasín o una bota."
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Vestido Rilassato",
+   "url": "https://demiracolo.com.ar/productos/vestido-rilassato-1ixl1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/vestido-rilassato-verde-2dada9b72ac43d77c017894016556664-1024-1024.webp",
+   "categoria": "vestido",
+   "precio": 176000,
+   "talle_txt": "T. único: 34 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     28.8,
+     -0.5,
+     -20.7
+    ],
+    "tono": "#2A4B7B",
+    "familia": "Azules y petróleos",
+    "de": 4.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "sin forma, borra la cintura",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#2A4B7B",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Sweater Norteño Fausta [20]",
+   "url": "https://www.santaclaratejidoss.ar/productos/sweater-norteno-fausta-20-1nd5f",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/img_6167-90f3e38075bbae60b717900099118352-1024-1024.webp",
+   "categoria": "tejido",
+   "precio": 250000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     58.2,
+     8.0,
+     20.5
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 4.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "repite el norteño 48",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#B39377",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "MOM NEGRO",
+   "url": "https://www.limaydenim.com/productos/mom-negro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/2811010142-2-dcc0c42025adbbfe4517894927894057-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 125000,
+   "talle_txt": "T. 34: 18 u.",
+   "talle_obj": "34",
+   "color": {
+    "lab": [
+     14.0,
+     1.5,
+     -1.9
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 4.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": "Mom negro de tiro alto: acompaña cadera y cola y es la base que aguanta oficina, depósito y plaza con Fran."
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "COLLAR BLOSSOM",
+   "url": "https://justapetra.com/productos/collar-blossom",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/b7228066-e0a0-4258-958e-cd38bdb92c5c-662a97574460caa8dc17806673871993-1024-1024.jpg",
+   "categoria": "joya",
+   "precio": 100800,
+   "talle_txt": "T. único: 5 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     74.4,
+     9.6,
+     15.6
+    ],
+    "tono": "#D4AC8A",
+    "familia": "Cremas y arenas",
+    "de": 4.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#D6AC6A",
+    "por_que": "Cadenas doradas con estrella de mar y caracol: varios largos que arman una V sobre el escote y llenan de luz la cara."
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "TOP STARLIGHT NEGRO",
+   "url": "https://justapetra.com/productos/top-starlight-negro-1shvk",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/72fbbc09-38af-47b1-be8a-a18339e5f57f-08b7b3f0c677dfd87e17806640291679-1024-1024.jpg",
+   "categoria": "blusa",
+   "precio": 79800,
+   "talle_txt": "T. único: 11 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     24.2,
+     13.5,
+     17.1
+    ],
+    "tono": "#4B2F27",
+    "familia": "Tierras y chocolates",
+    "de": 4.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "bandeau negro, de noche",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#4B2F27",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "cinto euge [ambar]",
+   "url": "https://www.egoaccesorios.com.ar/productos/cinto-euge-ambar",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0788-68b38cb4e77a958c4517330856257475-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 79000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     38.3,
+     0.3,
+     16.8
+    ],
+    "tono": "#675F4F",
+    "familia": "Tierras y chocolates",
+    "de": 4.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#A57C00",
+    "por_que": "Cinto con flores doradas y ámbar: una joya para la cintura, el foco del look sobre un vestido liso o un tapado."
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Sweater Santa Belha",
+   "url": "https://www.santaclaratejidoss.ar/productos/sweater-santa-belha-4k7fl",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/tezza-9908-f55e24bb28b46f947617813766096616-1024-1024.webp",
+   "categoria": "tejido",
+   "precio": 85000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     77.2,
+     5.3,
+     20.2
+    ],
+    "tono": "#E4BB9B",
+    "familia": "Cremas y arenas",
+    "de": 4.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#FFF8DC",
+    "por_que": "Crema con mangas de broderie: romántico y luminoso pegado a la cara; con un tiro alto, la cintura queda marcada."
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "SHORT BERMUDA CELESTE",
+   "url": "https://www.limaydenim.com/productos/short-bermuda-ce",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/emptyname-983-1bb86ba275ab26403e17939024152281-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 89000,
+   "talle_txt": "T. 34: 6 u.",
+   "talle_obj": "34",
+   "color": {
+    "lab": [
+     67.8,
+     9.0,
+     16.3
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 4.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "short celeste lavado",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#B39377",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "PANTALON B0.18",
+   "url": "https://www.mymcueros.com.ar/productos/b0-13-copia-1bx66",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/b0-18-negro_0979-82d899b8377ccbe85017741713456621-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 699000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     8.0,
+     1.2,
+     -2.8
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 4.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "volumen en la cadera",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CARTERA BALI",
+   "url": "https://justapetra.com/productos/cartera-bali",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/9bb06491-2405-4ef5-8757-2ba371db1ff0-8819a198f9bd4a505b17806673387248-1024-1024.jpg",
+   "categoria": "cartera",
+   "precio": 320775,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     84.6,
+     0.7,
+     17.7
+    ],
+    "tono": "#F2E4BE",
+    "familia": "Neutros",
+    "de": 4.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#F2E4BE",
+    "por_que": "Bolso de cuero crema con nudos: un neutro cálido de base que levanta el negro y el chocolate."
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Cinto gala [ambar]",
+   "url": "https://www.egoaccesorios.com.ar/productos/cinto-gala-ambar",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0784-61a2f5047de3f1519617330850206498-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 79000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     35.4,
+     0.3,
+     12.5
+    ],
+    "tono": "#675F4F",
+    "familia": "Tierras y chocolates",
+    "de": 4.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#A57C00",
+    "por_que": "Cinto con piedras ámbar y doradas: marca la cintura y le da el golpe dramático a un vestido liso."
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "LLavero Bossa",
+   "url": "https://www.egoaccesorios.com.ar/productos/llavero-bossa",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/llavero-bossa-87a12925381468dbcf17141527684496-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 18000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     57.2,
+     14.9,
+     34.8
+    ],
+    "tono": "#B97435",
+    "familia": "Mostazas, ocres y naranjas",
+    "de": 4.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "llavero, no suma al vestidor",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#FF7519",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Chaleco Adoro",
+   "url": "https://www.santaclaratejidoss.ar/productos/chaleco-adoro-1utcz",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/16320575-b60d-4cdb-af41-5efa46921ceb-3e8800d67484c6d06517901843138328-1024-1024.webp",
+   "categoria": "tejido",
+   "precio": 120000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     61.0,
+     9.4,
+     13.8
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 4.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#F5F4DE",
+    "por_que": "Chaleco tejido crudo con bordado chico: textura artesanal sobre una camisa, sin pensar una combinación nueva."
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "TAPADO CHARLES",
+   "url": "https://www.mymcueros.com.ar/productos/tapado-charles",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/image_0cd5a9d5-e6a9-4253-a611-8e56eeafa76e-febde2525fd8dd030c17208177704499-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 1161000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     15.9,
+     -1.6,
+     3.2
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 4.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "foto y corte masculinos, largo al tobillo",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "MORRAL BOSTON",
+   "url": "https://www.mymcueros.com.ar/productos/morral-boston",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/image_b9eafe58-e30c-4228-8d79-0eeb1830c08c-3a819f56a088adc11717208176540477-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 180000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     13.4,
+     -0.4,
+     -2.8
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 4.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "otra cartera negra; alcanza con las totes",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Rakhi",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Llavero porta encendedor/labial",
+   "url": "https://www.rakhi.com.ar/productos/llaveros-porta-encendedores-jrj1o",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/866/350/products/img_3464-ac09afb9bb4f9512bf17924346702844-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 25000,
+   "talle_txt": "T. único: 6 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     21.6,
+     0.0,
+     2.4
+    ],
+    "tono": "#444139",
+    "familia": "Tierras y chocolates",
+    "de": 5.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "llavero, no suma al vestidor",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "GORRA CUADRILLE",
+   "url": "https://www.limaydenim.com/productos/gorra-cuadrille",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/copia-de-gorra-cuadrille_0550-791d83bcbef8c4f2fa17894851903913-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 49000,
+   "talle_txt": "T. único: 19 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     45.7,
+     1.1,
+     12.8
+    ],
+    "tono": "#675F4F",
+    "familia": "Tierras y chocolates",
+    "de": 5.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "gorra deportiva, cuadros fríos",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#5CADC4",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Pollera Rame",
+   "url": "https://www.santaclaratejidoss.ar/productos/pollera-rame-9i1rw",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/tezza-8562-a4afbf975e22fbc3be17647045148714-1024-1024.webp",
+   "categoria": "falda",
+   "precio": 65000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     63.0,
+     4.3,
+     11.3
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 5.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "mini de crochet, aire playero",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#E0C993",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Simona Shoes",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CINTURON OJALILLOS",
+   "url": "https://www.simonashoes.com/productos/cinturon-ojalillos",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/231/701/products/127044f2-c6f4-47d8-9648-feb0ff9e2bb8-79875f571abd631b3017569363874298-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 17500,
+   "talle_txt": "T. único: 3 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     12.0,
+     4.3,
+     4.3
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 5.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "ojales plateados, más rockero que clásico",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#4B2F27",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Pañuelo Kamakura Rojo",
+   "url": "https://www.shoplulumartins.com.ar/productos/panuelo-kamakura-rojo-10g3n",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/2428bdf1-a395-4c56-93ba-3af2b7663aa3-9a4bdb9590070fb0c117881282864597-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 35000,
+   "talle_txt": "T. único: 25 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     54.9,
+     41.4,
+     31.1
+    ],
+    "tono": "#E3725D",
+    "familia": "Rojos y vinos",
+    "de": 5.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#D9361E",
+    "por_que": "Rojo anaranjado con grullas, anudado al cuello: enciende la cara y cambia el look sin cambiar de ropa."
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CINTURON VERDE",
+   "url": "https://www.limaydenim.com/productos/cinturon-verde-xo9b1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/emptyname-1085-a2bba2dcd393f03b6d17938016455359-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 25000,
+   "talle_txt": "T. único: 5 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     42.4,
+     -3.7,
+     12.6
+    ],
+    "tono": "#675F4F",
+    "familia": "Tierras y chocolates",
+    "de": 5.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#7B7A3B",
+    "por_que": "Cinto de lona oliva: marca la cintura en el jean del fin de semana con un verde de tu paleta."
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Blazer de Clara Negro",
+   "url": "https://www.santaclaratejidoss.ar/productos/blazer-de-clara-negro-1f44i",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/img_0390-2c7a07eea363dfc7ff17777464334472-1024-1024.webp",
+   "categoria": "saco",
+   "precio": 75000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     61.5,
+     2.7,
+     17.5
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 5.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": "Blazer negro cruzado, abierto sobre una blusa crema: estructura clásica para la oficina y tu color cerca de la cara."
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Billetera 380",
+   "url": "https://www.mymcueros.com.ar/productos/art380",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/image_cb7f21c3-6002-4a6d-b1f1-4b34a3de4f7b-0646673cb46f2a43ac17208175319441-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 57259,
+   "talle_txt": "T. único: 4 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     24.0,
+     0.0,
+     -0.0
+    ],
+    "tono": "#444139",
+    "familia": "Tierras y chocolates",
+    "de": 5.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "billetera, no suma al look",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Bolso Cristal",
+   "url": "https://www.shoplulumartins.com.ar/productos/bolso-cristal-1esj6",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/092e3dc7-ac85-49e3-8997-fb50f0325217-17cd9092d84826478217723740648727-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 92000,
+   "talle_txt": "T. único: 7 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     74.3,
+     3.7,
+     19.8
+    ],
+    "tono": "#D4AC8A",
+    "familia": "Cremas y arenas",
+    "de": 5.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#E0C993",
+    "por_que": "Terciopelo arena con nudo en el asa: suave y romántico, acompaña toda tu base cálida."
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Chaleco Ruby",
+   "url": "https://www.mymcueros.com.ar/productos/chaleco-ruby-2-d45kt",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/ruby_0645-270f47f7f7970ba06117900809581182-1024-1024.webp",
+   "categoria": "tejido",
+   "precio": 405000,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     14.4,
+     6.9,
+     10.0
+    ],
+    "tono": "#2F2415",
+    "familia": "Neutros",
+    "de": 5.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#4B2F27",
+    "por_que": "Gamuza chocolate con hombros marcados: el toque dramático arriba, corto justo para dejar ver la cintura."
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Campera Margot",
+   "url": "https://www.mymcueros.com.ar/productos/013-smoking-2h4vh",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/simone_0537-383c474471b000aa9317900797519398-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 719100,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     18.0,
+     0.6,
+     -1.1
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 5.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": "Cuero negro que termina en la cintura: base con actitud, abierta sobre tus tonos cálidos."
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "COLLAR HYPNOTIC",
+   "url": "https://justapetra.com/productos/collar-hypnotic",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/d283c6cc-e5f9-491f-9789-51c49b6f1f97-ac3d492138dc92909c17806640111846-1024-1024.jpg",
+   "categoria": "joya",
+   "precio": 55440,
+   "talle_txt": "T. único: 7 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     63.2,
+     15.7,
+     24.6
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 5.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#899A5C",
+    "por_que": "Collar dorado con esmaltes verdes: tu costado artístico pegado al escote, sobre cualquier remera lisa."
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CARTERA ROYAL VAINILLA",
+   "url": "https://justapetra.com/productos/cartera-royal-vainilla-itja1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/c69ec8b0-ca0f-4da2-bc94-0474df54c14a-2665dd4f6dd50b26c217806673049535-1024-1024.jpg",
+   "categoria": "cartera",
+   "precio": 340200,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     84.6,
+     2.0,
+     12.3
+    ],
+    "tono": "#FAEBD7",
+    "familia": "Blancos cálidos",
+    "de": 5.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#FAEBD7",
+    "por_que": "Cuero vainilla con costura a mano: clara y cálida, levanta los marrones y el negro de la semana."
+   }
+  },
+  {
+   "marca": "Levanzo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Gorro crochet Osada",
+   "url": "https://www.levanzo.com.ar/productos/gorro-crochet-osada",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/179/385/products/dsc09769-075a6a7b2255bb338d17597712273485-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 45000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     64.7,
+     12.6,
+     15.9
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 5.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "pañuelo de crochet blanco, muy juvenil",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#FFFFF0",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "COLLAR SHELL",
+   "url": "https://justapetra.com/productos/collar-shell",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/3aaca3fd-4199-4567-940b-3ff3a856583a-33338178b67f8354a617808561728745-1024-1024.jpg",
+   "categoria": "joya",
+   "precio": 75000,
+   "talle_txt": "T. único: 5 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     73.0,
+     12.1,
+     15.4
+    ],
+    "tono": "#D4AC8A",
+    "familia": "Cremas y arenas",
+    "de": 5.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "dije plateado, lejos de tus dorados",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#B39377",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CARTERA FORMENTERA NEGRO",
+   "url": "https://justapetra.com/productos/cartera-formentera-negro-8czms",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/5700e305-fd46-4628-bebd-0a3c9e999f42-3239935526b61d4ee917968468821640-1024-1024.jpg",
+   "categoria": "cartera",
+   "precio": 780000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     22.1,
+     -1.4,
+     0.9
+    ],
+    "tono": "#444139",
+    "familia": "Tierras y chocolates",
+    "de": 5.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "negra repetida, estilo de fiesta navideña",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Simona Shoes",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CHELSEA",
+   "url": "https://www.simonashoes.com/productos/chelsea",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/231/701/products/4982895f-3fe3-42fb-bc8a-cdd27175dc52-fcc37e439136f5596c17090716839752-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 128000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     21.6,
+     -0.2,
+     12.2
+    ],
+    "tono": "#2F2415",
+    "familia": "Neutros",
+    "de": 5.9
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#46473E",
+    "por_que": "Chelsea de cuero oliva oscuro: cómodo para el depósito y en un tono tierra que va con toda tu base."
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "COLLAR SEASTAR",
+   "url": "https://justapetra.com/productos/collar-seastar",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/ab89562d-e3ee-4068-b52c-fa10e6b31cb2-04dbe0fc984a1a0dbc17918635498661-1024-1024.jpg",
+   "categoria": "joya",
+   "precio": 66150,
+   "talle_txt": "T. único: 4 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     66.0,
+     18.6,
+     27.0
+    ],
+    "tono": "#D5A173",
+    "familia": "Cremas y arenas",
+    "de": 6.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#B64110",
+    "por_que": "Cordón óxido con estrella dorada: el color justo pegado al cuello, lindo sobre un escote en V."
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CARTERA CASIOPEA",
+   "url": "https://www.mymcueros.com.ar/productos/cartera-casiopea",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/bolso-bolsillo-negro-2-da1901bd88a8d9746917573515899000-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 245000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     19.1,
+     0.0,
+     -0.0
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 6.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": "Tote de cuero negro donde entra todo: la cartera de la semana, de la oficina al depósito."
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "BUFANDA ALPINE AZUL",
+   "url": "https://justapetra.com/productos/bufanda-alpine-azul-1c7b5",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/071d1e64-9177-4be9-93c9-c9d6f5ab43e4-62cc93929f63e47d0817806686354109-1024-1024.jpg",
+   "categoria": "accesorio",
+   "precio": 84500,
+   "talle_txt": "T. único: 3 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     33.3,
+     -2.9,
+     -0.7
+    ],
+    "tono": "#46473E",
+    "familia": "Tierras y chocolates",
+    "de": 6.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "azul marino apagado pegado a la cara",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#232A40",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Remera Copenaghen",
+   "url": "https://www.santaclaratejidoss.ar/productos/remera-11ar3",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/tezza-0406-510703f372edf86e7217872454823674-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 70000,
+   "talle_txt": "T. único: 3 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     43.1,
+     -1.6,
+     19.1
+    ],
+    "tono": "#675F4F",
+    "familia": "Tierras y chocolates",
+    "de": 6.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#56AFBD",
+    "por_que": "Rayas turquesa y chocolate en punto, cuello abierto: color vivo cerca de la cara, adentro de un tiro alto."
+   }
+  },
+  {
+   "marca": "Rakhi",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Woodstock Chocolate / Sin Bordado (Bota 3 en 1)",
+   "url": "https://www.rakhi.com.ar/productos/woodstock-chocolate-sin-bordado-bota-3-en-1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/866/350/products/goodstock-chocolate_1-479873eecd0783eafc17422358574830-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 364500,
+   "talle_txt": "35: 3 u. · 36: 1 u. · 37: 3 u.",
+   "talle_obj": "35,36,37",
+   "color": {
+    "lab": [
+     29.5,
+     15.4,
+     14.5
+    ],
+    "tono": "#4B2F27",
+    "familia": "Tierras y chocolates",
+    "de": 6.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 1,
+    "tono": "#81461C",
+    "por_que": "Bota alta de cuero chocolate hasta la rodilla: no corta la pierna y suma el aire dramático que te va."
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "MORRAL PHILADELPHIA",
+   "url": "https://www.mymcueros.com.ar/productos/morral-ph",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/image_8741e403-947c-4f25-8e97-32ed7ab0317d-9d99f6f0ed1c16e3c917208176541798-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 220000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     18.0,
+     0.1,
+     -2.0
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 6.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "otra cartera negra; alcanza con las totes",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CAMPERA B0.19",
+   "url": "https://www.mymcueros.com.ar/productos/b0-18-copia-1wpb8",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/b0-19-negro_1031-79fc185e75863a429617741715018995-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 639200,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     17.3,
+     1.2,
+     -2.5
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 6.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "volumen oversize que borra la cintura",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Rakhi",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Cinturón trenzado",
+   "url": "https://www.rakhi.com.ar/productos/cinturon-trenzado-1px1j",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/866/350/products/5a5f1305-64d8-4d37-8360-77ecc61ebf07-667708bef6ad5b7f0a17952236526454-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 75000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     19.7,
+     0.5,
+     2.7
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 6.2
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#4B2F27",
+    "por_que": "Cinto trenzado de cuero marrón: marca la cintura sobre jeans o vestidos, con textura y sin ruido."
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Gorro Capello Rayas",
+   "url": "https://demiracolo.com.ar/productos/gorro-capello-rayas",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/sombrero-rayas-4-b14b5068207f4a450c17945044866518-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 72000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     65.9,
+     13.0,
+     16.1
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 6.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "piluso playero de rayas pastel",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#F5F4DE",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Denim Clara",
+   "url": "https://www.santaclaratejidoss.ar/productos/denim-clara-anbjf",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/img_3819-ebf3737d021619c08217886232372719-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 85000,
+   "talle_txt": "T. único: 3 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     63.0,
+     2.8,
+     11.4
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 6.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "chaleco de jean celeste, frío e informal",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#5CADC4",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Rakhi",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Woodstock Chocolate / Rectas (Bota 3 en 1)",
+   "url": "https://www.rakhi.com.ar/productos/woodstock-chocolate-rectas-bota-3-en-1-1hwed",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/866/350/products/cfa7dffa-8cc9-4b20-8237-c63fac84b0df-1-59b40196b62d9531d317830263445426-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 364500,
+   "talle_txt": "35: 2 u. · 36: 2 u. · 37: 3 u.",
+   "talle_obj": "35,36,37",
+   "color": {
+    "lab": [
+     24.9,
+     4.0,
+     5.4
+    ],
+    "tono": "#444139",
+    "familia": "Tierras y chocolates",
+    "de": 6.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "casi igual a la Woodstock alta elegida",
+    "bloque": 3,
+    "nivel": 1,
+    "tono": "#4B2F27",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Levanzo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Campera Pastelito",
+   "url": "https://www.levanzo.com.ar/productos/campera-pastelito-1hnj9",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/179/385/products/foto-producto-ia-2026-12-17t111218-002-a0a2c275a8708fa6f117975172484946-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 145000,
+   "talle_txt": "T. único: 10 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     83.9,
+     1.3,
+     13.1
+    ],
+    "tono": "#FAEBD7",
+    "familia": "Blancos cálidos",
+    "de": 6.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "buzo con capucha, deportivo y juvenil",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#FFFDD0",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Rakhi",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Cinturón reversible (2 en 1)",
+   "url": "https://www.rakhi.com.ar/productos/cinturon-reversible-2-en-1-127yo",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/866/350/products/63-34890a2b3e4d49aa1f17950357126241-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 70000,
+   "talle_txt": "T. único: 5 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     29.7,
+     1.5,
+     -0.6
+    ],
+    "tono": "#444139",
+    "familia": "Tierras y chocolates",
+    "de": 6.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#4B2F27",
+    "por_que": "Cinto fino reversible, negro de un lado y chocolate del otro: dos bases para marcar la cintura con uno solo."
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Bandana Triangolo",
+   "url": "https://demiracolo.com.ar/productos/bandana-triangolo",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/bandana-rayas-2-fbaf064399b0c95e4a17945048635268-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 45000,
+   "talle_txt": "T. único: 3 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     65.5,
+     10.5,
+     12.3
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 6.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "pareo de playa en rayas pastel",
+    "bloque": 2,
+    "nivel": 2,
+    "tono": "#F5F4DE",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Vestido Ophelia",
+   "url": "https://www.shoplulumartins.com.ar/productos/vestido-ophelia-a6ih7",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/4291ea3a-ff07-4bf5-97cd-0a52244c9f1f-4527bf9839c025cfa917746357199011-1024-1024.webp",
+   "categoria": "vestido",
+   "precio": 320000,
+   "talle_txt": "T. XS: 2 u.",
+   "talle_obj": "XS",
+   "color": {
+    "lab": [
+     56.0,
+     9.0,
+     21.6
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 6.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#9B6616",
+    "por_que": "Flores en ocre, oliva y chocolate con cintura marcada y tiritas: el vestido romántico que es tu paleta entera."
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CARTERA TOLEDO NEGRO",
+   "url": "https://justapetra.com/productos/cartera-toledo1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/e14af421-edbb-482b-9ac2-92e6c2ea0c4a-a3a76d8ba23aa92c9617919060493402-1024-1024.jpg",
+   "categoria": "cartera",
+   "precio": 350000,
+   "talle_txt": "T. único: 8 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     21.7,
+     0.7,
+     -0.0
+    ],
+    "tono": "#444139",
+    "familia": "Tierras y chocolates",
+    "de": 6.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#1E1C1A",
+    "por_que": "Tote negra con costura crema a mano: la base de siempre con un detalle artesanal que la levanta."
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Pañuelo Akane",
+   "url": "https://www.shoplulumartins.com.ar/productos/panuelo-akane-1rxsw",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/037194b6-9af6-433a-af79-2ad2437eda3f-1eb08dcf67d0867aa117881283010663-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 35000,
+   "talle_txt": "T. único: 4 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     77.4,
+     11.1,
+     12.2
+    ],
+    "tono": "#E4BB9B",
+    "familia": "Cremas y arenas",
+    "de": 6.7
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#F79685",
+    "por_que": "Durazno con árboles rojo óxido: un pañuelo suave al cuello que ilumina la cara sin pedir protagonismo."
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Medias Capellini",
+   "url": "https://demiracolo.com.ar/productos/medias-capellini-1hk91",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/demiracolo0484-872c24675847e0583717976251072767-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 18000,
+   "talle_txt": "T. único: 60 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     79.1,
+     5.2,
+     10.9
+    ],
+    "tono": "#E4BB9B",
+    "familia": "Cremas y arenas",
+    "de": 6.8
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "rayas pastel, muy juvenil",
+    "bloque": 3,
+    "nivel": 2,
+    "tono": "#F5E8AA",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "SHORT CORTO LEOPARDO",
+   "url": "https://www.limaydenim.com/productos/short-corto-leopardo",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/short-corto-animal-print-2-4a8d62b13142dcb8e817932100007786-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 89000,
+   "talle_txt": "T. 34: 3 u.",
+   "talle_obj": "34",
+   "color": {
+    "lab": [
+     56.8,
+     12.4,
+     19.0
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 7.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "short de tiro bajo, muy juvenil",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#B39377",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Simona Shoes",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "LEATHER JACKET",
+   "url": "https://www.simonashoes.com/productos/leather-jacket-xkw55",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/231/701/products/044bd812-230c-479b-b077-73b8719c8f03-ff272580d189aeda3a17804375000734-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 540000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     25.0,
+     -3.0,
+     -1.3
+    ],
+    "tono": "#46473E",
+    "familia": "Tierras y chocolates",
+    "de": 7.0
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "campera oversize que tapa la cintura; ya hay una de cuero",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Short Colori",
+   "url": "https://demiracolo.com.ar/productos/short-colori-yrwof",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/short-colori-negro-17-2e7f046de5582f8af417942402159945-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 160000,
+   "talle_txt": "T. 0: 1 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     7.4,
+     3.5,
+     -4.5
+    ],
+    "tono": "#1E1C1A",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 7.1
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "conjunto de punto deportivo y juvenil",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Jeans Fusili",
+   "url": "https://demiracolo.com.ar/productos/jeans-fusili",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/remera-nonna-negra-4-dba9a1cacc600046c317894024434492-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 198000,
+   "talle_txt": "T. 0: 1 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     33.8,
+     1.5,
+     -15.5
+    ],
+    "tono": "#2A4B7B",
+    "familia": "Azules y petróleos",
+    "de": 7.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 0,
+    "tono": "#2A4B7B",
+    "por_que": "Jean azul recto a la cintura: la base de la semana, alarga la pierna con botas o mocasines."
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Bag Charm Roses",
+   "url": "https://www.egoaccesorios.com.ar/productos/bag-charm-roses",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0330-176d266f9c463de02a17452793582783-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 32000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     75.2,
+     2.5,
+     17.3
+    ],
+    "tono": "#D4AC8A",
+    "familia": "Cremas y arenas",
+    "de": 7.3
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "adorno de cartera con cordón rosa",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#D6AC6A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Levanzo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Corbata Denim",
+   "url": "https://www.levanzo.com.ar/productos/corbata-denim",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/179/385/products/dsc01907-f33f78ff09ecd4dc6e17473204347872-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 35000,
+   "talle_txt": "T. único: 33 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     56.3,
+     62.4,
+     44.5
+    ],
+    "tono": "#E3725D",
+    "familia": "Rojos y vinos",
+    "de": 7.4
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "corbata de jean, ajena a su estilo",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#2A4B7B",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "MYM Cueros",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Pañuelo/Pareo",
+   "url": "https://www.mymcueros.com.ar/productos/panuelo-pareo-1dbkw",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/004/766/541/products/charo_0051-908127c1eefc45789117901824672553-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 85500,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     92.9,
+     -0.5,
+     0.2
+    ],
+    "tono": "#FFFFF0",
+    "familia": "Blancos cálidos",
+    "de": 7.5
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "la foto no muestra el pañuelo",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#FFFFF0",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Levanzo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Cinturón Correa Alloro",
+   "url": "https://www.levanzo.com.ar/productos/cinturon-correa-alloro",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/179/385/products/dsc02041-79a24a0956da8af8be17441743618129-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 83000,
+   "talle_txt": "T. único: 4 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     54.1,
+     69.0,
+     44.0
+    ],
+    "tono": "#D9361E",
+    "familia": "Rojos y vinos",
+    "de": 7.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "cuero azul frío; ya hay cintos marrones",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#2A4B7B",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Simona Shoes",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CHELSEA UNISEX",
+   "url": "https://www.simonashoes.com/productos/chelsea-unisex",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/231/701/products/3e18f286-78d6-403c-92e8-dbb76fbce3d3-0126a6e12b0327c3d617090717191948-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 128000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     38.5,
+     -1.0,
+     1.4
+    ],
+    "tono": "#675F4F",
+    "familia": "Tierras y chocolates",
+    "de": 7.6
+   },
+   "grupo": "tuyo",
+   "decision": {
+    "incluir": false,
+    "motivo": "borcego rockero negro, foto masculina",
+    "bloque": 3,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "SHORT CORTO CELESTE",
+   "url": "https://www.limaydenim.com/productos/short-corto-celeste-1rieo",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/emptyname-945-61e19b5de06efae25817944911516520-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 89000,
+   "talle_txt": "T. 34: 2 u.",
+   "talle_obj": "34",
+   "color": {
+    "lab": [
+     57.4,
+     10.4,
+     12.2
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 8.0
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "short de tiro bajo celeste",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#5CADC4",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Remera Galgo",
+   "url": "https://demiracolo.com.ar/productos/remera-galgo",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/demiracolo-ss266265-341cfa0eddc87de23017568020309250-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 69592,
+   "talle_txt": "T. único: 98 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     81.9,
+     3.2,
+     8.5
+    ],
+    "tono": "#FAEBD7",
+    "familia": "Blancos cálidos",
+    "de": 8.1
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#F2E4BE",
+    "por_que": "Rayas chocolate sobre crema con galgo bordado: un básico con humor, adentro del tiro alto para marcar la cintura."
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "LLAVERO CHARM MARRON",
+   "url": "https://www.limaydenim.com/productos/charm-marron",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/emptyname-1081-52052afebdba962a7e17960680587352-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 25000,
+   "talle_txt": "T. único: 8 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     82.9,
+     0.9,
+     5.5
+    ],
+    "tono": "#FAEBD7",
+    "familia": "Blancos cálidos",
+    "de": 8.2
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "llavero, no suma al vestidor",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#B39377",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Totebag Sashiko",
+   "url": "https://www.shoplulumartins.com.ar/productos/totebag-sashiko-i4rzg",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/v271716a-4b5e7190f5122d18ae17961512756222-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 55000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     32.5,
+     2.1,
+     -14.4
+    ],
+    "tono": "#2A4B7B",
+    "familia": "Azules y petróleos",
+    "de": 8.3
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "índigo apagado; la foto no deja ver la cartera",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#2A4B7B",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Justa Petra",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "TOP STARLIGHT PLATA",
+   "url": "https://justapetra.com/productos/top-starlight1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/246/124/products/39e47391-9cec-46ee-9bea-d4fc47bb80c5-410d9f8091f6936cf217806640498071-1024-1024.jpg",
+   "categoria": "blusa",
+   "precio": 79800,
+   "talle_txt": "T. único: 11 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     60.8,
+     20.2,
+     29.8
+    ],
+    "tono": "#B97435",
+    "familia": "Mostazas, ocres y naranjas",
+    "de": 8.3
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "top crop de tiritas, de noche",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#FFFFF0",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Rakhi",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Mini Woodstock Chocolate / (Bota 3 en 1)",
+   "url": "https://www.rakhi.com.ar/productos/mini-woodstock-chocolate-bota-3-en-1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/866/350/products/rakhi-janis-choco_1-034b865f2e48848a1017448326072868-1024-1024.webp",
+   "categoria": "calzado",
+   "precio": 342000,
+   "talle_txt": "35: 1 u. · 36: 3 u. · 37: 1 u.",
+   "talle_obj": "35,36,37",
+   "color": {
+    "lab": [
+     34.1,
+     16.2,
+     12.5
+    ],
+    "tono": "#7B3E23",
+    "familia": "Neutros",
+    "de": 8.5
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 1,
+    "tono": "#7B3E23",
+    "por_que": "Bota corta de cuero óxido con argolla: calienta jeans y polleras largas con tu marrón más cálido."
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "SHORT CORTO LIBERTY",
+   "url": "https://www.limaydenim.com/productos/short-corto-liberty-yzuy8",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/copia-de-musculosa-tiritas-crudo_0635-b9722de5cbb0d812cf17932054209660-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 89000,
+   "talle_txt": "T. 34: 2 u.",
+   "talle_obj": "34",
+   "color": {
+    "lab": [
+     55.0,
+     14.0,
+     23.0
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 8.6
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "short de tiro bajo, muy juvenil",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#46473E",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Levanzo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Pañuelo \"Tarde de verano\"",
+   "url": "https://www.levanzo.com.ar/productos/panuelo-tarde-de-verano-2bb50",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/179/385/products/e76463fa-7029-4db3-ad45-3336cb1e90fa-158837e5d226493a7217963909293414-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 75000,
+   "talle_txt": "T. único: 17 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     69.3,
+     2.0,
+     11.0
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 8.8
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "blanco y azul fríos, estampa playera",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#26619D",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Cartera Hokkaido",
+   "url": "https://www.shoplulumartins.com.ar/productos/cartera-hokkaido-1head",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/a09052a8-9a8d-4592-bdb4-955d7d120c90-fece3e47c4b0c3703e17953889572880-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 60000,
+   "talle_txt": "T. único: 3 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     64.6,
+     -1.6,
+     23.1
+    ],
+    "tono": "#C29A6A",
+    "familia": "Cremas y arenas",
+    "de": 9.2
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#899A5C",
+    "por_que": "Estampa de paisaje en oliva y arena: una cartera con mirada de artista que acompaña la base sin pelear."
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "MEDIAS DESIERTO",
+   "url": "https://www.limaydenim.com/productos/medias-desierto",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/whatsapp-image-2026-10-19-at-2-30-39-pm-bca32a3452aef2f1ad17924315608973-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 12000,
+   "talle_txt": "T. único: 48 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     53.3,
+     16.2,
+     23.2
+    ],
+    "tono": "#B97435",
+    "familia": "Mostazas, ocres y naranjas",
+    "de": 9.2
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 3,
+    "nivel": 2,
+    "tono": "#26619D",
+    "por_que": "Azul francia con pie óxido: un color que te gusta, lejos de la cara, asomando entre pantalón y zapato."
+   }
+  },
+  {
+   "marca": "Lulu Martins",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Gorro Marinero",
+   "url": "https://www.shoplulumartins.com.ar/productos/gorro-marinero1",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/096/261/products/6c66e475-67f3-4538-ad18-b2ccfbe3f7c9-4944de2fc6d7afd5fa17568428910457-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 60000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     27.7,
+     0.8,
+     -4.7
+    ],
+    "tono": "#444139",
+    "familia": "Tierras y chocolates",
+    "de": 9.4
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "rayas marino pegadas a la cara",
+    "bloque": 0,
+    "nivel": 2,
+    "tono": "#232A40",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Kempel",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Remera crop Charly",
+   "url": "https://www.kempel.com.ar/productos/remera-crop-charly-ev4yy",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/312/090/products/img_9709-dffbdb0fa113d0086717898496050667-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 52000,
+   "talle_txt": "T. único: 7 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     68.8,
+     7.7,
+     7.4
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 9.4
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "remera crop con frase, muy juvenil",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#FFFFF0",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Mono Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "MEDIAS PIXEL",
+   "url": "https://www.monodenim.com.ar/productos/medias",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/929/872/products/mono6288-6cb59fb5aba929edfb17108643578247-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 16500,
+   "talle_txt": "T. único: 30 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     54.8,
+     13.9,
+     18.3
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 9.4
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "medias deportivas, foto masculina",
+    "bloque": 3,
+    "nivel": 2,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Kempel",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Chaqueta Marga Lotus",
+   "url": "https://www.kempel.com.ar/productos/chaqueta-marga-lotus-r4lbx",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/312/090/products/photo-output-84735367b717e0b40417970193530803-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 130000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     52.9,
+     29.6,
+     19.5
+    ],
+    "tono": "#E3725D",
+    "familia": "Rojos y vinos",
+    "de": 9.6
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#FB8073",
+    "por_que": "Coral en jacquard con botones: color con textura cerca de la cara, abierta sobre un liso crudo."
+   }
+  },
+  {
+   "marca": "Kempel",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "KIT REMERAS CROP x3",
+   "url": "https://www.kempel.com.ar/productos/kit-remeras-crop-x3-v0y33",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/312/090/products/kit-remeras-crop-d7981be301e63a2b1917960628061970-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 124800,
+   "talle_txt": "T. único",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     68.6,
+     12.9,
+     10.6
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 10.0
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "kit de remeras crop, muy juvenil",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#FFFFF0",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Levanzo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Maxi Buzo Insolente",
+   "url": "https://www.levanzo.com.ar/productos/buzo-insolente-ih0xf",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/001/179/385/products/foto-producto-ia-2026-12-17t223702-198-f2dd3d5c406810720517975580435655-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 129000,
+   "talle_txt": "T. único: 9 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     78.5,
+     0.9,
+     10.9
+    ],
+    "tono": "#FAEBD7",
+    "familia": "Blancos cálidos",
+    "de": 10.0
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "buzo gráfico con cuello celeste, juvenil",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#FFFDD0",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Blazer de Clara Gris",
+   "url": "https://www.santaclaratejidoss.ar/productos/blazer-de-clara-gris-6ypg0",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/img_0401-4e9d7ecce69b88029d17777463165641-1024-1024.webp",
+   "categoria": "saco",
+   "precio": 75000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     68.8,
+     0.4,
+     10.9
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 10.2
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "gris frío cerca de la cara; mejor el negro",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#46473E",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Vestido Raccogliere",
+   "url": "https://demiracolo.com.ar/productos/vestido-raccogliere-7sn3r",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/demiracolo0550-00e2725c403cfff39417970042204893-1024-1024.webp",
+   "categoria": "vestido",
+   "precio": 255000,
+   "talle_txt": "T. 0: 2 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     63.5,
+     26.7,
+     5.5
+    ],
+    "tono": "#FA8183",
+    "familia": "Óxidos y corales",
+    "de": 10.4
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "cuello alto cerrado y sin cintura",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#FB8073",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Kempel",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Camisa Olivetti",
+   "url": "https://www.kempel.com.ar/productos/camisa-olivetti-728yk",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/312/090/products/img_7288-fb2511eeef50b39c2617739553612091-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 91000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     50.3,
+     3.9,
+     12.0
+    ],
+    "tono": "#675F4F",
+    "familia": "Tierras y chocolates",
+    "de": 10.4
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 0,
+    "nivel": 0,
+    "tono": "#977D45",
+    "por_que": "Camisa caqui de cuello abierto, con cinto por encima: tierra suave cerca de la cara para la oficina."
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Camisa Dulce Mandioca",
+   "url": "https://www.santaclaratejidoss.ar/productos/camisa-dulce-mandioca-1f36r",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/7154976a-3cde-42bf-bd8e-df64bb3d7451-b89fb63e4a4f926fc617890610931687-1024-1024.webp",
+   "categoria": "blusa",
+   "precio": 85000,
+   "talle_txt": "T. único: 2 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     47.7,
+     8.7,
+     21.8
+    ],
+    "tono": "#977D45",
+    "familia": "Neutros",
+    "de": 10.4
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "cuello bebé cerrado, aire aniñado",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#FFFFF0",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Simona Shoes",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "TOTE BLACK",
+   "url": "https://www.simonashoes.com/productos/tote-black-nqive",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/231/701/products/af91cf5a-18fc-439b-8224-ec8586a1cce3-58e46b6c2fc901d6ca17938096703120-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 105000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     24.4,
+     -2.6,
+     -7.1
+    ],
+    "tono": "#232A40",
+    "familia": "Negro y marino de base (lejos de la cara)",
+    "de": 10.4
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "otra cartera negra; alcanza con las totes",
+    "bloque": 1,
+    "nivel": 0,
+    "tono": "#1E1C1A",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Campera San Cristóbal",
+   "url": "https://www.santaclaratejidoss.ar/productos/campera-san-cristobal-1doeo",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/tezza-4000-e42ffbb5954441814917781934768310-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 95000,
+   "talle_txt": "T. único: 3 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     52.2,
+     6.1,
+     14.2
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 10.5
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#2A4B7B",
+    "por_que": "Denim azul con botones dorados y corte a la cintura: el guiño militar y dramático sobre crudo o camel."
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Capa Infinity",
+   "url": "https://www.santaclaratejidoss.ar/productos/capa-infinity-1ry9g",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/51817170-b31d-4939-a2b3-157fe43d296c-7d89175df4bbfdce4717744751953527-1024-1024.webp",
+   "categoria": "abrigo",
+   "precio": 85000,
+   "talle_txt": "T. único: 3 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     53.4,
+     1.2,
+     12.5
+    ],
+    "tono": "#977D45",
+    "familia": "Neutros",
+    "de": 10.5
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "capa que tapa los hombros y suma volumen arriba",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#F2E4BE",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Remera Dalmata",
+   "url": "https://demiracolo.com.ar/productos/remera-dalmata",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/demiracolo-ss266325-e246376e4db151d1eb17566242487127-1024-1024.webp",
+   "categoria": "remera",
+   "precio": 77592,
+   "talle_txt": "T. único: 5 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     72.9,
+     3.8,
+     6.0
+    ],
+    "tono": "#D4AC8A",
+    "familia": "Cremas y arenas",
+    "de": 10.8
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "casi igual a la remera Galgo elegida",
+    "bloque": 0,
+    "nivel": 1,
+    "tono": "#F2E4BE",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "EGO Accesorios",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Bag Charm Navy",
+   "url": "https://www.egoaccesorios.com.ar/productos/bag-charm-navy",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/143/778/products/dsc_0327-d91cc607d44f587b8d17452791896247-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 32000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     60.6,
+     -0.0,
+     8.0
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 10.8
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "adorno de cartera en azul",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#2A4B7B",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Vestido Nodo",
+   "url": "https://demiracolo.com.ar/productos/vestidonodo",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/vestido-nodo-verde-101184dd1bbd655a8017894049764017-1024-1024.webp",
+   "categoria": "vestido",
+   "precio": 176000,
+   "talle_txt": "T. único: 11 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     62.1,
+     -14.1,
+     9.6
+    ],
+    "tono": "#899A5C",
+    "familia": "Verdes y olivas",
+    "de": 11.1
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "verde frío y aire playero",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#507944",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Short Colori",
+   "url": "https://demiracolo.com.ar/productos/short-colori-55ad5",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/img_0515-5bb625c9898ef9427817964249714285-1024-1024.webp",
+   "categoria": "pantalon",
+   "precio": 160000,
+   "talle_txt": "T. 0: 1 u.",
+   "talle_obj": "0",
+   "color": {
+    "lab": [
+     64.0,
+     17.6,
+     9.2
+    ],
+    "tono": "#F79685",
+    "familia": "Óxidos y corales",
+    "de": 11.6
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "short de punto a rayas, muy juvenil",
+    "bloque": 2,
+    "nivel": 1,
+    "tono": "#B12222",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Demiracolo",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Bolso Palloncino",
+   "url": "https://demiracolo.com.ar/productos/bolso-palloncino-azul-1mzuj",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/966/024/products/demiracolo0608-81b46eafff9096f97717974488730215-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 95000,
+   "talle_txt": "T. único: 5 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     62.6,
+     10.8,
+     4.2
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 12.3
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "cuadros en azul y rosa fríos",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#2A4B7B",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Santa Clara Tejidos",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Pollera Mariposa",
+   "url": "https://www.santaclaratejidoss.ar/productos/pollera-mariposa-6ff7s",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/005/410/285/products/99143454-6a45-4e0c-922f-8b86a214e629-009f94d26da3207a7c17910450805183-1024-1024.webp",
+   "categoria": "falda",
+   "precio": 75000,
+   "talle_txt": "T. único: 1 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     45.9,
+     3.3,
+     -1.6
+    ],
+    "tono": "#675F4F",
+    "familia": "Tierras y chocolates",
+    "de": 12.4
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": true,
+    "motivo": "",
+    "bloque": 2,
+    "nivel": 2,
+    "tono": "#F2E4BE",
+    "por_que": "Mariposas azules sobre crudo en una pollera larga plisada: tu lado artístico de la cintura para abajo."
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "BILLETERA CUADRILLE",
+   "url": "https://www.limaydenim.com/productos/billetera-cuadrille-y3lyr",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/emptyname-1079-8aba7efa944502a8af17945018242644-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 28000,
+   "talle_txt": "T. único: 12 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     49.1,
+     -3.5,
+     -0.4
+    ],
+    "tono": "#675F4F",
+    "familia": "Tierras y chocolates",
+    "de": 13.0
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "billetera infantil a cuadros",
+    "bloque": 1,
+    "nivel": 2,
+    "tono": "#2A4B7B",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Limay Denim",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "CARTERA MM",
+   "url": "https://www.limaydenim.com/productos/cartera-mm",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/007/164/758/products/copia-de-cartera-mm_0254-aaeed67e6e8c644cc017932207911653-1024-1024.webp",
+   "categoria": "cartera",
+   "precio": 89000,
+   "talle_txt": "T. único: 9 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     44.1,
+     -1.8,
+     -4.7
+    ],
+    "tono": "#675F4F",
+    "familia": "Tierras y chocolates",
+    "de": 13.6
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "denim celeste frío y desflecado",
+    "bloque": 1,
+    "nivel": 1,
+    "tono": "#5CADC4",
+    "por_que": ""
+   }
+  },
+  {
+   "marca": "Rakhi",
+   "origen": "perfil",
+   "eje": null,
+   "nombre": "Las medias de Rakhi",
+   "url": "https://www.rakhi.com.ar/productos/las-medias-de-rakhi-1a885",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/866/350/products/img_3342-b107cdea95c3a0434a17819118964493-1024-1024.webp",
+   "categoria": "accesorio",
+   "precio": 15000,
+   "talle_txt": "T. único: 9 u.",
+   "talle_obj": "U",
+   "color": {
+    "lab": [
+     57.6,
+     0.7,
+     0.2
+    ],
+    "tono": "#B39377",
+    "familia": "Cremas y arenas",
+    "de": 15.2
+   },
+   "grupo": "pariente",
+   "decision": {
+    "incluir": false,
+    "motivo": "medias deportivas blanco y negro",
+    "bloque": 3,
+    "nivel": 2,
+    "tono": "#FFFFF0",
+    "por_que": ""
+   }
+  }
+ ]
+}

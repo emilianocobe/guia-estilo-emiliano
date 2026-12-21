@@ -3,7 +3,7 @@
 Asesoría de imagen de **Majo Ciancaglini** — versión web de la guía: color, rostro,
 silueta, niveles de intensidad y un guardarropas con prendas reales verificadas en talle.
 
-**→ [Ver la guía](https://emilianocobe.github.io/guia-estilo-emiliano/)** · **[Tu shop a medida](https://emilianocobe.github.io/guia-estilo-emiliano/shop.html)** · se abren con clave.
+**→ [Home](https://emilianocobe.github.io/guia-estilo-emiliano/)** · [Hombre](https://emilianocobe.github.io/guia-estilo-emiliano/hombre/) · [Mujer](https://emilianocobe.github.io/guia-estilo-emiliano/mujer/) · cada guía se abre con clave.
 
 ---
 
@@ -11,7 +11,11 @@ silueta, niveles de intensidad y un guardarropas con prendas reales verificadas 
 
 | Archivo | Qué es |
 |---|---|
-| `index.html` | La guía: color, rostro, silueta, niveles, universo, el mapa de marcas y la ruta de compra. |
+| `index.html` | La home: dos puertas, Hombre y Mujer. |
+| `hombre/` | La guía, el shop y los looks de Emiliano (las rutas de abajo viven acá adentro). |
+| `mujer/` | La guía, el shop y los looks de Vicky (ver `mujer/README.md`). |
+| `comun/pulido.css` · `comun/pulido.js` | Mejoras compartidas por los dos dossiers: transiciones entre páginas, progreso de lectura, menú con indicador, cifras que ruedan, fotos con marcador, avisos con deshacer, compartir looks. |
+| `hombre/index.html` | La guía: color, rostro, silueta, niveles, universo, el mapa de marcas y la ruta de compra. |
 | `shop.html` | El shop a medida: 553 prendas en nueve percheros, con filtros de bloque y nivel. |
 | `tools/verificar-guardarropa.py` | Relee cada ficha real y actualiza precios y stock. Idempotente. |
 | `assets/` | 44 imágenes de referencia del proceso de asesoría. |

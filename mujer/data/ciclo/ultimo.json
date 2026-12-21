@@ -1,0 +1,58 @@
+{
+ "fecha": "2026-12-21T20:45:33+00:00",
+ "mes": "diciembre 2026",
+ "antes": 0,
+ "despues": 79,
+ "entran": 79,
+ "salen": 0,
+ "looks": [],
+ "marcas_nuevas": [
+  "Amor Amarillo Accesorios",
+  "Demiracolo",
+  "EGO Accesorios",
+  "Floppy Kenny",
+  "Justa Petra",
+  "Kempel",
+  "Limay Denim",
+  "Lulu Martins",
+  "MYM Cueros",
+  "Melocoton",
+  "OMM",
+  "Rakhi",
+  "Santa Clara Tejidos",
+  "Simona Shoes"
+ ],
+ "gasto_usd": 0.0,
+ "muestra": [
+  {
+   "nombre": "Bolso Obsidiana",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/bolso-obsidiana-3lvfa"
+  },
+  {
+   "nombre": "Bota Camille Negro",
+   "marca": "OMM",
+   "url": "https://ommshop.com.ar/productos/bota-camille-negro-qdg2l"
+  },
+  {
+   "nombre": "Collar de perlas Mosque",
+   "marca": "EGO Accesorios",
+   "url": "https://www.egoaccesorios.com.ar/productos/collar-de-perlas-mosque"
+  },
+  {
+   "nombre": "Remera Depa Chocolate",
+   "marca": "OMM",
+   "url": "https://ommshop.com.ar/productos/remera-depa-chocolate-145k2"
+  },
+  {
+   "nombre": "Collar Polaris Cadena Dorado",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/collar-polaris-cadena-dorado-5z8vq"
+  },
+  {
+   "nombre": "Pulsera Jaspe Turquesa Africana",
+   "marca": "EGO Accesorios",
+   "url": "https://www.egoaccesorios.com.ar/productos/pulsera-jaspe-turquesa-africana-ggz8j"
+  }
+ ]
+}

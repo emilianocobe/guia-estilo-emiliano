@@ -1,0 +1,580 @@
+{
+ "fecha": "2026-12-21T20:45:33+00:00",
+ "mes": "diciembre 2026",
+ "antes": 0,
+ "despues": 79,
+ "entran": [
+  {
+   "nombre": "Bolso Obsidiana",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/bolso-obsidiana-3lvfa",
+   "precio": 115000,
+   "por_que": "Terciopelo negro en la mano, lejos de la cara: la cartera de base con un guiño dramático para la noche."
+  },
+  {
+   "nombre": "Bota Camille Negro",
+   "marca": "OMM",
+   "url": "https://ommshop.com.ar/productos/bota-camille-negro-qdg2l",
+   "precio": 89900,
+   "por_que": "Bota negra de charol con taco bajo: base de cuero que aguanta oficina y depósito y le suma carácter a cualquier jean."
+  },
+  {
+   "nombre": "Collar de perlas Mosque",
+   "marca": "EGO Accesorios",
+   "url": "https://www.egoaccesorios.com.ar/productos/collar-de-perlas-mosque",
+   "precio": 75000,
+   "por_que": "Perlas barrocas marfil sobre el escote: el lado romántico, con forma irregular, para las ocasiones o con camisa abierta."
+  },
+  {
+   "nombre": "Remera Depa Chocolate",
+   "marca": "OMM",
+   "url": "https://ommshop.com.ar/productos/remera-depa-chocolate-145k2",
+   "precio": 38000,
+   "por_que": "Chocolate pegado a la cara con brillos en los hombros: una remera de base que ya viene vestida para salir."
+  },
+  {
+   "nombre": "Collar Polaris Cadena Dorado",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/collar-polaris-cadena-dorado-5z8vq",
+   "precio": 145000,
+   "por_que": "Cadena dorada larga con estrella: arma una V sobre el pecho y trae tu costado artístico, un poco Tim Burton."
+  },
+  {
+   "nombre": "Pulsera Jaspe Turquesa Africana",
+   "marca": "EGO Accesorios",
+   "url": "https://www.egoaccesorios.com.ar/productos/pulsera-jaspe-turquesa-africana-ggz8j",
+   "precio": 32000,
+   "por_que": "Jaspe oliva con una cuenta tostada: color de tu paleta en la muñeca, textura natural para el look de todos los días."
+  },
+  {
+   "nombre": "Pulsera Bay Naranja",
+   "marca": "EGO Accesorios",
+   "url": "https://www.egoaccesorios.com.ar/productos/pulsera-bay-naranja-dyvxg",
+   "precio": 29000,
+   "por_que": "Cristal con un pececito naranja: un detalle juguetón en tu color más especiado, que da conversación sin cambiar de ropa."
+  },
+  {
+   "nombre": "MEDIAS RIDE CHOCOLATE",
+   "marca": "Justa Petra",
+   "url": "https://justapetra.com/productos/medias-ride-chocolate-153q9",
+   "precio": 37600,
+   "por_que": "Medias chocolate con brillitos: el destello va en los pies y convierte un mocasín de diario en un look con intención."
+  },
+  {
+   "nombre": "Remera Misuri Camel",
+   "marca": "OMM",
+   "url": "https://ommshop.com.ar/productos/remera-misuri-camel-1k737",
+   "precio": 36000,
+   "por_que": "Caramelo con escote en V: el tono te ilumina la cara y el morley marca la figura adentro del pantalón."
+  },
+  {
+   "nombre": "Suecos Bella Negro",
+   "marca": "OMM",
+   "url": "https://ommshop.com.ar/productos/suecos-bella-negro",
+   "precio": 79900,
+   "por_que": "Mocasín abierto negro con hebilla: cuero cómodo para la semana, se calza en un segundo y queda prolijo con todo."
+  },
+  {
+   "nombre": "Pantalon Bliss",
+   "marca": "Melocoton",
+   "url": "https://melocoton.com.ar/productos/pantalon-bliss",
+   "precio": 198000,
+   "por_que": "Tiro alto en manteca y pierna ancha: alarga la pierna y suaviza los marrones y caramelos que lleves arriba."
+  },
+  {
+   "nombre": "Top Antioquia",
+   "marca": "Melocoton",
+   "url": "https://melocoton.com.ar/productos/top-antioquia-tostado",
+   "precio": 53000,
+   "por_que": "Camel con tiras finas: deja hombros y cuello libres y es la base perfecta para llevar abajo de un blazer."
+  },
+  {
+   "nombre": "Sweater Lambeth Camel",
+   "marca": "OMM",
+   "url": "https://ommshop.com.ar/productos/sweater-lambeth-camel-wnb1a",
+   "precio": 46000,
+   "por_que": "Jacquard mostaza y crema con estrellas: tu paleta con un guiño artístico, para sumar a un jean sin pensarlo demasiado."
+  },
+  {
+   "nombre": "Anillo Escarabajo",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/anillo-escarabajo-1t7qi",
+   "precio": 165000,
+   "por_que": "Escarabajo dorado en la mano: el toque dramático con humor, muy tu costado Tim Burton, que se nota en cada gesto."
+  },
+  {
+   "nombre": "Blusa Paer Chocolate",
+   "marca": "OMM",
+   "url": "https://ommshop.com.ar/productos/blusa-paer-chocolate-34bym",
+   "precio": 54000,
+   "por_que": "Gasa chocolate con volados en V: romántica y pegada a la cara en tu mejor neutro, para la noche o con blazer."
+  },
+  {
+   "nombre": "COLLAR WIND",
+   "marca": "Justa Petra",
+   "url": "https://justapetra.com/productos/collar-wind-8ktja",
+   "precio": 117000,
+   "por_que": "Cadena dorada con llave y corazón: dorado cálido que estira el cuello y le suma una historia a la remera más simple."
+  },
+  {
+   "nombre": "Blazer Cruzado Tencel Negro",
+   "marca": "Floppy Kenny",
+   "url": "https://www.floppykenny.com/productos/blazer-cruzado-tencel-negro",
+   "precio": 263992,
+   "por_que": "Blazer cruzado negro, abierto sobre caramelo o crema: la estructura clásica de base, con tu color cerca de la cara."
+  },
+  {
+   "nombre": "Boho Woodstock Chocolate / (Bota 3 en 1)",
+   "marca": "Rakhi",
+   "url": "https://www.rakhi.com.ar/productos/boho-woodstock-chocolate-bota-3-en-1",
+   "precio": 382500,
+   "por_que": "Texanas chocolate con flecos que se sacan: el dramatismo va en los pies y se vuelven bota lisa para la semana."
+  },
+  {
+   "nombre": "Pantalón con Solapa Negro",
+   "marca": "Floppy Kenny",
+   "url": "https://www.floppykenny.com/productos/pantalon-con-solapa-negro",
+   "precio": 179990,
+   "por_que": "Pantalón negro de tiro alto y pierna amplia: alarga la figura y sostiene cualquier color fuerte que lleves arriba."
+  },
+  {
+   "nombre": "Tapado Porcelana",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/tapado-porcelana-m69eb",
+   "precio": 330000,
+   "por_que": "Macetas y frascos estampados sobre crema: una pieza de artista que da calidez y se vuelve el centro del look."
+  },
+  {
+   "nombre": "Sweater Ortalia Ladrillo",
+   "marca": "OMM",
+   "url": "https://ommshop.com.ar/productos/sweater-ortalia-ladrillo-10n84",
+   "precio": 42000,
+   "por_que": "Calado naranja con rayas rojas: el color especiado pegado a la cara, que levanta un jean o un pantalón negro."
+  },
+  {
+   "nombre": "Sweater Norteño Fausta [19]",
+   "marca": "Santa Clara Tejidos",
+   "url": "https://www.santaclaratejidoss.ar/productos/sweater-norteno-fausta-19-18m3d",
+   "precio": 250000,
+   "por_que": "Crema con guarda en tonos tierra: un abrigo de punto natural que te ilumina y se suma a jeans y botas sin pensar."
+  },
+  {
+   "nombre": "LATIDO – dorado",
+   "marca": "Amor Amarillo Accesorios",
+   "url": "https://amoramarilloaccesorios.com.ar/producto/latido-dorado",
+   "precio": 52000,
+   "por_que": "Argollas doradas con corazón de vidrio: elegí el rojo, romántico y cálido junto a la cara, y cambia el look entero."
+  },
+  {
+   "nombre": "Medias Calzini",
+   "marca": "Demiracolo",
+   "url": "https://demiracolo.com.ar/productos/medias-calzini1",
+   "precio": 12800,
+   "por_que": "Rombos petróleo y rojo en los pies: el color vibrante va lejos de la cara y le da juego a un mocasín negro."
+  },
+  {
+   "nombre": "CAMPERA SIENA",
+   "marca": "MYM Cueros",
+   "url": "https://www.mymcueros.com.ar/productos/campera-siena",
+   "precio": 550000,
+   "por_que": "Cuero chocolate con volado en la cintura: marca tu foco natural y le suma un costado romántico a la campera de siempre."
+  },
+  {
+   "nombre": "Blusa Animal",
+   "marca": "Melocoton",
+   "url": "https://melocoton.com.ar/productos/blusa-animal-petit-animal",
+   "precio": 55500,
+   "por_que": "Animal print camel con escote en V: color de tu paleta pegado a la cara, con carácter, adentro del tiro alto."
+  },
+  {
+   "nombre": "Vestido Catia",
+   "marca": "Melocoton",
+   "url": "https://melocoton.com.ar/productos/vestido-catia-negro",
+   "precio": 143500,
+   "por_que": "Chocolate con hombros al aire y falda ajustada: el vestido de ocasión que deja el cuello libre en tu mejor neutro."
+  },
+  {
+   "nombre": "Camiseta Escote Redondo Chocolate",
+   "marca": "Floppy Kenny",
+   "url": "https://www.floppykenny.com/productos/camiseta-escote-redondo-chocolate-mrkvr",
+   "precio": 64990,
+   "por_que": "Chocolate entallada: la remera de base que va adentro del pantalón y marca la cintura sin pensar la combinación."
+  },
+  {
+   "nombre": "AROS CRISTAL – dorado",
+   "marca": "Amor Amarillo Accesorios",
+   "url": "https://amoramarilloaccesorios.com.ar/producto/cristal-dorado-copia",
+   "precio": 52000,
+   "por_que": "Argollas doradas con ojo de tigre: el tono tierra junto a la cara, discreto para la oficina y con presencia propia."
+  },
+  {
+   "nombre": "Falda Larga Cruzada Twill Negro",
+   "marca": "Floppy Kenny",
+   "url": "https://www.floppykenny.com/productos/falda-larga-cruzada-twill-negro",
+   "precio": 134990,
+   "por_que": "Falda negra cruzada con lazo: marca la cintura y deja que el color vaya arriba, de base para toda la semana."
+  },
+  {
+   "nombre": "Top Sirena",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/top-sirena",
+   "precio": 115000,
+   "por_que": "Crema con brillitos bordados y tiras finas: romántico, con hombros libres y un tono que te ilumina la cara."
+  },
+  {
+   "nombre": "aros FLOR – dorado",
+   "marca": "Amor Amarillo Accesorios",
+   "url": "https://amoramarilloaccesorios.com.ar/producto/aros-flor-dorado-2",
+   "precio": 52000,
+   "por_que": "Argollas doradas con florcita: elegí ámbar u oliva, un detalle dulce en tu paleta que cambia el look sin esfuerzo."
+  },
+  {
+   "nombre": "Anillo Mariposa",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/anillo-mariposa-1t87h",
+   "precio": 180000,
+   "por_que": "Mariposa dorada en la mano: romántica y escultural, hace juego con los aros de mariposa y suma presencia al gesto."
+  },
+  {
+   "nombre": "Pantalon Coral",
+   "marca": "Melocoton",
+   "url": "https://melocoton.com.ar/productos/pantalon-coral-rojo",
+   "precio": 121500,
+   "por_que": "Pantalón paprika de tiro alto: el color fuerte que te gusta va lejos de la cara y te alarga la pierna."
+  },
+  {
+   "nombre": "CAMPERA BIKER KELLY",
+   "marca": "MYM Cueros",
+   "url": "https://www.mymcueros.com.ar/productos/pre-venta-rockera-kelly-negra",
+   "precio": 599000,
+   "por_que": "Biker de cuero con flecos: el costado dramático de tu estilo, abierta sobre crema o caramelo para que la cara brille."
+  },
+  {
+   "nombre": "Remera Catalina",
+   "marca": "Melocoton",
+   "url": "https://melocoton.com.ar/productos/remera-catalina3",
+   "precio": 65000,
+   "por_que": "Oliva tostado de base: una remera que va adentro del pantalón y combina con todos tus marrones y caramelos."
+  },
+  {
+   "nombre": "Top Ribetes Chocolate",
+   "marca": "Floppy Kenny",
+   "url": "https://www.floppykenny.com/productos/top-ribetes-chocolate-c8wnk",
+   "precio": 54990,
+   "por_que": "Musculosa chocolate con hombros libres: la base que pega con todo, en el neutro oscuro que mejor te queda cerca de la cara."
+  },
+  {
+   "nombre": "Aros Cho",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/aros-cho-ni5so",
+   "precio": 110000,
+   "por_que": "Mariposas doradas con perla: romanticismo y metal cálido junto a la cara, para la reunión y para el cumpleaños."
+  },
+  {
+   "nombre": "Blazer Adele",
+   "marca": "MYM Cueros",
+   "url": "https://www.mymcueros.com.ar/productos/blazer-adele-16ixc",
+   "precio": 711000,
+   "por_que": "Blazer cruzado de gamuza tabaco: estructura clásica en tu color, que levanta un jean y una remera crema."
+  },
+  {
+   "nombre": "Billetera 430",
+   "marca": "MYM Cueros",
+   "url": "https://www.mymcueros.com.ar/productos/art430",
+   "precio": 50451,
+   "por_que": "Billetera de cuero suela: un neutro cálido de base, de esos que acompañan cualquier cartera durante años."
+  },
+  {
+   "nombre": "Tapado Strega",
+   "marca": "Demiracolo",
+   "url": "https://demiracolo.com.ar/productos/tapado-strega1",
+   "precio": 320000,
+   "por_que": "Tapado escocés crema, naranja y oliva: tu paleta entera en una sola prenda, que alarga y abriga con alegría."
+  },
+  {
+   "nombre": "CAMISA MIRANDA",
+   "marca": "MYM Cueros",
+   "url": "https://www.mymcueros.com.ar/productos/camisa-miranda",
+   "precio": 429000,
+   "por_que": "Camisa de cuero chocolate: abierta en V y adentro del tiro alto, una base con textura para el día y la noche."
+  },
+  {
+   "nombre": "CINTURON CUERO LISO SLIM 76",
+   "marca": "Melocoton",
+   "url": "https://melocoton.com.ar/productos/cinturon-cuero-liso-slim-76-1gi3o",
+   "precio": 55000,
+   "por_que": "Cinturón de cuero marrón finito: marca la cintura sobre una camisa adentro o un vestido, el foco que buscás."
+  },
+  {
+   "nombre": "Bag Charm tanger",
+   "marca": "EGO Accesorios",
+   "url": "https://www.egoaccesorios.com.ar/productos/bag-charm-tanger",
+   "precio": 32000,
+   "por_que": "Charm dorado con piedras ámbar y un sol: convierte cualquier cartera lisa en tu tono más cálido."
+  },
+  {
+   "nombre": "Medias Calzini",
+   "marca": "Demiracolo",
+   "url": "https://demiracolo.com.ar/productos/medias-calzini",
+   "precio": 12800,
+   "por_que": "Rombos rojo y crema en los pies: el color fuerte que te gusta, lejos de la cara, con un mocasín o una bota."
+  },
+  {
+   "nombre": "MOM NEGRO",
+   "marca": "Limay Denim",
+   "url": "https://www.limaydenim.com/productos/mom-negro",
+   "precio": 125000,
+   "por_que": "Mom negro de tiro alto: acompaña cadera y cola y es la base que aguanta oficina, depósito y plaza con Fran."
+  },
+  {
+   "nombre": "COLLAR BLOSSOM",
+   "marca": "Justa Petra",
+   "url": "https://justapetra.com/productos/collar-blossom",
+   "precio": 100800,
+   "por_que": "Cadenas doradas con estrella de mar y caracol: varios largos que arman una V sobre el escote y llenan de luz la cara."
+  },
+  {
+   "nombre": "cinto euge [ambar]",
+   "marca": "EGO Accesorios",
+   "url": "https://www.egoaccesorios.com.ar/productos/cinto-euge-ambar",
+   "precio": 79000,
+   "por_que": "Cinto con flores doradas y ámbar: una joya para la cintura, el foco del look sobre un vestido liso o un tapado."
+  },
+  {
+   "nombre": "Sweater Santa Belha",
+   "marca": "Santa Clara Tejidos",
+   "url": "https://www.santaclaratejidoss.ar/productos/sweater-santa-belha-4k7fl",
+   "precio": 85000,
+   "por_que": "Crema con mangas de broderie: romántico y luminoso pegado a la cara; con un tiro alto, la cintura queda marcada."
+  },
+  {
+   "nombre": "CARTERA BALI",
+   "marca": "Justa Petra",
+   "url": "https://justapetra.com/productos/cartera-bali",
+   "precio": 320775,
+   "por_que": "Bolso de cuero crema con nudos: un neutro cálido de base que levanta el negro y el chocolate."
+  },
+  {
+   "nombre": "Cinto gala [ambar]",
+   "marca": "EGO Accesorios",
+   "url": "https://www.egoaccesorios.com.ar/productos/cinto-gala-ambar",
+   "precio": 79000,
+   "por_que": "Cinto con piedras ámbar y doradas: marca la cintura y le da el golpe dramático a un vestido liso."
+  },
+  {
+   "nombre": "Chaleco Adoro",
+   "marca": "Santa Clara Tejidos",
+   "url": "https://www.santaclaratejidoss.ar/productos/chaleco-adoro-1utcz",
+   "precio": 120000,
+   "por_que": "Chaleco tejido crudo con bordado chico: textura artesanal sobre una camisa, sin pensar una combinación nueva."
+  },
+  {
+   "nombre": "Pañuelo Kamakura Rojo",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/panuelo-kamakura-rojo-10g3n",
+   "precio": 35000,
+   "por_que": "Rojo anaranjado con grullas, anudado al cuello: enciende la cara y cambia el look sin cambiar de ropa."
+  },
+  {
+   "nombre": "CINTURON VERDE",
+   "marca": "Limay Denim",
+   "url": "https://www.limaydenim.com/productos/cinturon-verde-xo9b1",
+   "precio": 25000,
+   "por_que": "Cinto de lona oliva: marca la cintura en el jean del fin de semana con un verde de tu paleta."
+  },
+  {
+   "nombre": "Blazer de Clara Negro",
+   "marca": "Santa Clara Tejidos",
+   "url": "https://www.santaclaratejidoss.ar/productos/blazer-de-clara-negro-1f44i",
+   "precio": 75000,
+   "por_que": "Blazer negro cruzado, abierto sobre una blusa crema: estructura clásica para la oficina y tu color cerca de la cara."
+  },
+  {
+   "nombre": "Bolso Cristal",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/bolso-cristal-1esj6",
+   "precio": 92000,
+   "por_que": "Terciopelo arena con nudo en el asa: suave y romántico, acompaña toda tu base cálida."
+  },
+  {
+   "nombre": "Chaleco Ruby",
+   "marca": "MYM Cueros",
+   "url": "https://www.mymcueros.com.ar/productos/chaleco-ruby-2-d45kt",
+   "precio": 405000,
+   "por_que": "Gamuza chocolate con hombros marcados: el toque dramático arriba, corto justo para dejar ver la cintura."
+  },
+  {
+   "nombre": "Campera Margot",
+   "marca": "MYM Cueros",
+   "url": "https://www.mymcueros.com.ar/productos/013-smoking-2h4vh",
+   "precio": 719100,
+   "por_que": "Cuero negro que termina en la cintura: base con actitud, abierta sobre tus tonos cálidos."
+  },
+  {
+   "nombre": "COLLAR HYPNOTIC",
+   "marca": "Justa Petra",
+   "url": "https://justapetra.com/productos/collar-hypnotic",
+   "precio": 55440,
+   "por_que": "Collar dorado con esmaltes verdes: tu costado artístico pegado al escote, sobre cualquier remera lisa."
+  },
+  {
+   "nombre": "CARTERA ROYAL VAINILLA",
+   "marca": "Justa Petra",
+   "url": "https://justapetra.com/productos/cartera-royal-vainilla-itja1",
+   "precio": 340200,
+   "por_que": "Cuero vainilla con costura a mano: clara y cálida, levanta los marrones y el negro de la semana."
+  },
+  {
+   "nombre": "CHELSEA",
+   "marca": "Simona Shoes",
+   "url": "https://www.simonashoes.com/productos/chelsea",
+   "precio": 128000,
+   "por_que": "Chelsea de cuero oliva oscuro: cómodo para el depósito y en un tono tierra que va con toda tu base."
+  },
+  {
+   "nombre": "COLLAR SEASTAR",
+   "marca": "Justa Petra",
+   "url": "https://justapetra.com/productos/collar-seastar",
+   "precio": 66150,
+   "por_que": "Cordón óxido con estrella dorada: el color justo pegado al cuello, lindo sobre un escote en V."
+  },
+  {
+   "nombre": "CARTERA CASIOPEA",
+   "marca": "MYM Cueros",
+   "url": "https://www.mymcueros.com.ar/productos/cartera-casiopea",
+   "precio": 245000,
+   "por_que": "Tote de cuero negro donde entra todo: la cartera de la semana, de la oficina al depósito."
+  },
+  {
+   "nombre": "Remera Copenaghen",
+   "marca": "Santa Clara Tejidos",
+   "url": "https://www.santaclaratejidoss.ar/productos/remera-11ar3",
+   "precio": 70000,
+   "por_que": "Rayas turquesa y chocolate en punto, cuello abierto: color vivo cerca de la cara, adentro de un tiro alto."
+  },
+  {
+   "nombre": "Woodstock Chocolate / Sin Bordado (Bota 3 en 1)",
+   "marca": "Rakhi",
+   "url": "https://www.rakhi.com.ar/productos/woodstock-chocolate-sin-bordado-bota-3-en-1",
+   "precio": 364500,
+   "por_que": "Bota alta de cuero chocolate hasta la rodilla: no corta la pierna y suma el aire dramático que te va."
+  },
+  {
+   "nombre": "Cinturón trenzado",
+   "marca": "Rakhi",
+   "url": "https://www.rakhi.com.ar/productos/cinturon-trenzado-1px1j",
+   "precio": 75000,
+   "por_que": "Cinto trenzado de cuero marrón: marca la cintura sobre jeans o vestidos, con textura y sin ruido."
+  },
+  {
+   "nombre": "Cinturón reversible (2 en 1)",
+   "marca": "Rakhi",
+   "url": "https://www.rakhi.com.ar/productos/cinturon-reversible-2-en-1-127yo",
+   "precio": 70000,
+   "por_que": "Cinto fino reversible, negro de un lado y chocolate del otro: dos bases para marcar la cintura con uno solo."
+  },
+  {
+   "nombre": "Vestido Ophelia",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/vestido-ophelia-a6ih7",
+   "precio": 320000,
+   "por_que": "Flores en ocre, oliva y chocolate con cintura marcada y tiritas: el vestido romántico que es tu paleta entera."
+  },
+  {
+   "nombre": "CARTERA TOLEDO NEGRO",
+   "marca": "Justa Petra",
+   "url": "https://justapetra.com/productos/cartera-toledo1",
+   "precio": 350000,
+   "por_que": "Tote negra con costura crema a mano: la base de siempre con un detalle artesanal que la levanta."
+  },
+  {
+   "nombre": "Pañuelo Akane",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/panuelo-akane-1rxsw",
+   "precio": 35000,
+   "por_que": "Durazno con árboles rojo óxido: un pañuelo suave al cuello que ilumina la cara sin pedir protagonismo."
+  },
+  {
+   "nombre": "Jeans Fusili",
+   "marca": "Demiracolo",
+   "url": "https://demiracolo.com.ar/productos/jeans-fusili",
+   "precio": 198000,
+   "por_que": "Jean azul recto a la cintura: la base de la semana, alarga la pierna con botas o mocasines."
+  },
+  {
+   "nombre": "Remera Galgo",
+   "marca": "Demiracolo",
+   "url": "https://demiracolo.com.ar/productos/remera-galgo",
+   "precio": 69592,
+   "por_que": "Rayas chocolate sobre crema con galgo bordado: un básico con humor, adentro del tiro alto para marcar la cintura."
+  },
+  {
+   "nombre": "Mini Woodstock Chocolate / (Bota 3 en 1)",
+   "marca": "Rakhi",
+   "url": "https://www.rakhi.com.ar/productos/mini-woodstock-chocolate-bota-3-en-1",
+   "precio": 342000,
+   "por_que": "Bota corta de cuero óxido con argolla: calienta jeans y polleras largas con tu marrón más cálido."
+  },
+  {
+   "nombre": "Cartera Hokkaido",
+   "marca": "Lulu Martins",
+   "url": "https://www.shoplulumartins.com.ar/productos/cartera-hokkaido-1head",
+   "precio": 60000,
+   "por_que": "Estampa de paisaje en oliva y arena: una cartera con mirada de artista que acompaña la base sin pelear."
+  },
+  {
+   "nombre": "MEDIAS DESIERTO",
+   "marca": "Limay Denim",
+   "url": "https://www.limaydenim.com/productos/medias-desierto",
+   "precio": 12000,
+   "por_que": "Azul francia con pie óxido: un color que te gusta, lejos de la cara, asomando entre pantalón y zapato."
+  },
+  {
+   "nombre": "Chaqueta Marga Lotus",
+   "marca": "Kempel",
+   "url": "https://www.kempel.com.ar/productos/chaqueta-marga-lotus-r4lbx",
+   "precio": 130000,
+   "por_que": "Coral en jacquard con botones: color con textura cerca de la cara, abierta sobre un liso crudo."
+  },
+  {
+   "nombre": "Camisa Olivetti",
+   "marca": "Kempel",
+   "url": "https://www.kempel.com.ar/productos/camisa-olivetti-728yk",
+   "precio": 91000,
+   "por_que": "Camisa caqui de cuello abierto, con cinto por encima: tierra suave cerca de la cara para la oficina."
+  },
+  {
+   "nombre": "Campera San Cristóbal",
+   "marca": "Santa Clara Tejidos",
+   "url": "https://www.santaclaratejidoss.ar/productos/campera-san-cristobal-1doeo",
+   "precio": 95000,
+   "por_que": "Denim azul con botones dorados y corte a la cintura: el guiño militar y dramático sobre crudo o camel."
+  },
+  {
+   "nombre": "Pollera Mariposa",
+   "marca": "Santa Clara Tejidos",
+   "url": "https://www.santaclaratejidoss.ar/productos/pollera-mariposa-6ff7s",
+   "precio": 75000,
+   "por_que": "Mariposas azules sobre crudo en una pollera larga plisada: tu lado artístico de la cintura para abajo."
+  }
+ ],
+ "salen": [],
+ "looks": [],
+ "marcas_nuevas": [
+  "Amor Amarillo Accesorios",
+  "Demiracolo",
+  "EGO Accesorios",
+  "Floppy Kenny",
+  "Justa Petra",
+  "Kempel",
+  "Limay Denim",
+  "Lulu Martins",
+  "MYM Cueros",
+  "Melocoton",
+  "OMM",
+  "Rakhi",
+  "Santa Clara Tejidos",
+  "Simona Shoes"
+ ],
+ "gasto_usd": 0.0
+}

@@ -1,0 +1,1592 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de Estilo · Vicky</title>
+<meta name="description" content="Guía de estilo de Vicky — tu color, tu rostro, tu cuerpo, tu estilo y tu sistema para vestirte. Majo Ciancaglini, Imagen Personal.">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="96.8 166.9 305.2 474.9"><path fill="%2329C4A6" d="M357.5 242.6C338.8 248.9 301.7 232 261.3 231.2 220.8 230.4 177 245.8 161.2 237.9 145.5 230 157.6 198.9 198.3 184.9 238.9 170.9 308.1 174.1 342.4 190.4 376.7 206.8 376.3 236.3 357.5 242.6"/><path fill="%231A02AF" d="M130.9 406.3C128.6 426.4 131.5 460.8 145.8 487.3 160 513.8 185.5 532.4 202.7 547.4 220 562.4 229.1 573.9 236 560.7 242.9 547.5 247.6 509.6 249.2 477.3 250.7 445 249.2 418.3 231.9 402.2 214.6 386.1 181.6 380.6 161.3 380.7 141 380.7 133.3 386.3 130.9 406.3"/><path fill="none" stroke="%23231F20" stroke-width="8" d="M375.8 265.9C373.4 252.1 371.1 238.4 352.2 228.8 333.4 219.2 298.1 213.9 264.6 215 231.1 216.2 199.4 224 180.3 236.3 161.2 248.5 154.6 265.3 162.7 278.1 170.7 291 193.4 300 221.3 301.8 249.1 303.6 281.9 298.2 292.7 287.1 303.5 276 292.1 259.3 276.3 254.8 260.4 250.3 240.1 258.1 235.9 268.6 231.7 279 243.7 292.2 266.4 297.3 289.1 302.4 322.6 299.4 349.8 293.1 377 286.8 398 277.2 375.8 265.9 353.7 254.5 288.5 241.4 230.2 240.5 171.9 239.6 120.5 250.9 110.6 295.8 100.8 340.6 132.5 419 166.8 481.2 201.2 543.3 238.3 589.4 265.2 613 292.1 636.6 308.9 637.8 319 627.4 329.2 616.9 332.8 594.8 333.1 581.6 333.4 568.5 330.4 564.3 318.4 564.3 306.5 564.3 285.5 568.5 288.5 572 291.5 575.6 318.4 578.6 341.2 575.3 363.9 572 382.4 562.5 386.6 555 390.8 547.5 380.6 542.1 365.4 543.3 350.1 544.5 329.8 552.3 311.6 555.6 293.3 558.9 277.2 557.7 275.4 552.6 273.6 547.5 286.1 538.6 296 530.2 305.9 521.8 313 514 319 514.3 325 514.6 329.8 523 335.8 520.9 341.7 518.8 348.9 506.3 360.6 510.5 372.2 514.6 388.4 535.6 385.7 539.2 383 542.7 361.5 529 351 511.9 340.6 494.9 341.2 474.6 348 462.9 354.9 451.3 368.1 448.3 374 453 380 457.8 378.8 470.3 371.6 474.2 364.5 478 351.3 473.3 335.8 469.2 320.2 465 302.3 461.4 293.9 463.8 285.5 466.1 286.7 474.5 293 478.6 299.3 482.8 310.7 482.8 314.5 459.2 318.4 435.6 314.8 388.4 312.1 363.3 309.5 338.2 307.7 335.2 305.9 332.3"/></svg>'>
+<style>
+/* ════════════════════════════════════════════════════════════
+   GUÍA DE ESTILO DE VICKY · 2.0
+   Sistema de marca: SISTEMA-MARCA-MAJO-CIANCAGLINI.md
+   El documento se abre como un guardarropas: portón, percheros,
+   color que se revela al tacto. La línea recorre; la mancha apoya.
+   ════════════════════════════════════════════════════════════ */
+:root{
+  --papel:#FFFFFF;
+  --tinta:#202020;
+  --lapiz:#231F20;
+  --menta:#29C4A6;
+  --ultramar:#1A02AF;
+  --g75:#4A4A4A; --g50:#8C8C8C; --g25:#C6C6C6; --g06:#F0F0EF;
+  --display:'Poppins',ui-sans-serif,system-ui,sans-serif;
+  --marca:'Antonio','Arial Narrow',ui-sans-serif,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--papel);color:var(--tinta);
+  font-family:var(--display);font-size:17px;line-height:1.55;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(20px,6.5vw,88px)}
+
+/* ---- grano fílmico perenne (textura de tela/papel) ---- */
+body::after{
+  content:"";position:fixed;inset:-50%;width:200%;height:200%;z-index:2000;pointer-events:none;
+  opacity:.04;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grano 1s steps(6) infinite;
+}
+@keyframes grano{0%{transform:translate(0,0)}20%{transform:translate(-3%,-4%)}40%{transform:translate(-6%,2%)}60%{transform:translate(3%,-5%)}80%{transform:translate(-2%,4%)}100%{transform:translate(2%,-2%)}}
+
+/* ---- portón: las puertas del guardarropas ---- */
+body.trabado{overflow:hidden;height:100svh}
+#porton{position:fixed;inset:0;z-index:3000;display:grid;place-items:center;background:var(--papel)}
+#porton .hoja{position:absolute;top:0;bottom:0;width:50.5%;background:var(--g06);border-right:1px solid var(--g25)}
+#porton .hoja.izq{left:0}
+#porton .hoja.der{right:0;border-right:none;border-left:1px solid var(--g25)}
+#porton .centro{position:relative;z-index:2;display:grid;justify-items:center;gap:22px;width:min(340px,82vw);text-align:center}
+#porton svg{width:min(132px,26vw);height:auto}
+#porton .trazo-p{stroke-dasharray:2300;stroke-dashoffset:2300;animation:dibujar 1.9s ease-out .25s forwards}
+#porton .mancha-p{opacity:0;animation:apoyar-p .45s ease-out forwards}
+#porton .mancha-p.a{animation-delay:1.7s}
+#porton .mancha-p.b{animation-delay:1.95s}
+#porton .clave{display:grid;gap:12px;justify-items:center;width:100%;opacity:0;animation:apoyar-p .5s ease 2.1s forwards}
+#porton .titulo{font-family:var(--marca);text-transform:uppercase;letter-spacing:.06em;font-size:clamp(15px,4vw,19px);color:var(--tinta)}
+#porton input{font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.26em;text-transform:uppercase;text-align:center;
+  background:transparent;border:none;border-bottom:1px solid var(--g25);padding:12px 6px;color:var(--tinta);width:min(250px,68vw);min-height:44px;border-radius:0}
+#porton input:focus{outline:none;border-bottom-color:var(--ultramar)}
+#porton .entrar{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.24em;text-transform:uppercase;
+  background:transparent;border:none;color:var(--tinta);cursor:pointer;padding:12px 10px;min-height:44px;position:relative}
+#porton .entrar::after{content:"";position:absolute;left:10px;right:10px;bottom:8px;height:2px;background:var(--ultramar);
+  transform:scaleX(.3);transform-origin:left;transition:transform .35s ease}
+#porton .entrar:hover::after,#porton .entrar:focus-visible::after{transform:scaleX(1)}
+#porton .err{min-height:15px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--ultramar)}
+#porton.mal .centro{animation:sacudir .38s}
+@keyframes sacudir{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+#porton.abre{pointer-events:none}
+#porton.abre .centro{animation:porton-svg .4s ease forwards}
+#porton.abre .hoja.izq{animation:hoja-izq .9s cubic-bezier(.7,0,.2,1) .15s forwards}
+#porton.abre .hoja.der{animation:hoja-der .9s cubic-bezier(.7,0,.2,1) .15s forwards}
+@keyframes hoja-izq{to{transform:translateX(-101%)}}
+@keyframes hoja-der{to{transform:translateX(101%)}}
+@keyframes porton-svg{to{opacity:0}}
+@keyframes porton-fin{to{visibility:hidden}}
+@keyframes apoyar-p{to{opacity:1}}
+@keyframes dibujar{to{stroke-dashoffset:0}}
+
+/* ---- voces ---- */
+.v-marca{font-family:var(--marca);text-transform:uppercase;letter-spacing:.02em}
+.v-datos{font-family:var(--display);font-weight:600;text-transform:uppercase;
+  letter-spacing:.32em;font-size:11px;color:var(--g75)}
+.v-datos.chica{font-size:10px}
+.display{font-weight:400;line-height:.92;letter-spacing:-.01em}
+.display.xl{font-size:clamp(52px,9.5vw,128px);line-height:.88}
+h2.display{font-size:clamp(38px,6vw,84px)}
+h3{font-weight:600;font-size:clamp(19px,2.2vw,24px);line-height:1.25}
+p{max-width:62ch}
+strong{font-weight:700}
+.lead{font-size:clamp(18px,2vw,22px);line-height:1.5}
+.mut{color:var(--g75)}
+.ac{color:var(--ultramar)}
+section{padding-block:clamp(72px,11vh,140px);position:relative}
+
+/* ---- número de acto vertical (cartelería) ---- */
+.acto-v{position:absolute;top:clamp(76px,11vh,144px);right:clamp(8px,2.2vw,26px);
+  writing-mode:vertical-rl;font-family:var(--display);font-weight:600;font-size:11px;
+  letter-spacing:.32em;text-transform:uppercase;color:var(--g50)}
+@media(max-width:700px){.acto-v{display:none}}
+
+/* ---- esquinas habladas ---- */
+.hero{min-height:100svh;display:grid;align-content:center;position:relative;padding-block:140px}
+.corner{position:absolute;z-index:3}
+.corner.tl{top:34px;left:clamp(20px,6.5vw,88px)}
+.corner.tr{top:38px;right:clamp(20px,6.5vw,88px)}
+.corner.bl{bottom:34px;left:clamp(20px,6.5vw,88px)}
+.corner.br{bottom:34px;right:clamp(20px,6.5vw,88px)}
+.corner .v-marca{font-size:clamp(18px,2vw,26px);letter-spacing:.04em;color:var(--tinta)}
+.hero-grid{display:grid;grid-template-columns:minmax(180px,300px) 1fr;gap:clamp(24px,5vw,80px);align-items:center}
+.hero-face svg{width:100%;height:auto}
+@media(max-width:700px){.hero-grid{grid-template-columns:1fr}.hero-face{max-width:210px}}
+
+/* la línea del hero se dibuja (2299,9 pt medidos del vector) */
+.trazo{stroke-dasharray:2300;stroke-dashoffset:2300}
+.dibujada .trazo{animation:dibujar 2.2s ease-out forwards}
+.mancha{opacity:0;transform:scale(.92);transform-origin:center}
+.dibujada .mancha{animation:apoyar .7s ease-out forwards}
+.dibujada .mancha.m1{animation-delay:2.3s}
+.dibujada .mancha.m2{animation-delay:2.7s}
+@keyframes apoyar{to{opacity:1;transform:scale(1)}}
+
+/* ---- marquesinas ---- */
+.mq{overflow:hidden;white-space:nowrap;border-top:1px solid var(--g06);border-bottom:1px solid var(--g06);padding:13px 0}
+.mq span{display:inline-block;font-family:var(--display);font-weight:600;font-size:11px;
+  letter-spacing:.32em;text-transform:uppercase;color:var(--g75);animation:mqa 38s linear infinite}
+.mq:hover span{animation-play-state:paused}
+.nocturna .mq{border-color:var(--g75)}
+.nocturna .mq span{color:var(--g25)}
+@keyframes mqa{to{transform:translateX(-50%)}}
+
+/* ---- rotulado de acto ---- */
+.acto{display:flex;align-items:baseline;gap:18px;margin-bottom:clamp(28px,5vh,56px)}
+.acto .num{font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.28em;color:var(--ultramar)}
+.subrayado{position:relative;display:inline-block}
+.subrayado::after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:100%;
+  background:var(--ultramar);transform:scaleX(0);transform-origin:left;transition:transform .9s ease .2s}
+.vis .subrayado::after{transform:scaleX(1)}
+
+/* ---- revelado suave ---- */
+.rev{opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease}
+.vis .rev,.rev.vis{opacity:1;transform:none}
+.rev.d1{transition-delay:.06s}.rev.d2{transition-delay:.12s}.rev.d3{transition-delay:.18s}
+.rev.d4{transition-delay:.24s}.rev.d5{transition-delay:.3s}
+
+/* ---- tarjetas / grillas ---- */
+.card{background:var(--g06);border-radius:2px;padding:clamp(18px,2.6vw,30px)}
+.card.borde{background:var(--papel);border:1px solid var(--g25)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+
+/* ---- figuras del vestidor ---- */
+figure.marco{margin:0;display:flex;flex-direction:column;gap:9px}
+figure.marco img{width:100%;object-fit:cover;border-radius:2px;background:var(--g06)}
+figure.marco figcaption{font-family:var(--display);font-weight:600;font-size:10px;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--g75)}
+.r34 img{aspect-ratio:3/4}
+.r169 img{aspect-ratio:16/9}
+/* el color como recompensa: gris hasta el tacto (solo puntero fino) */
+@media (hover:hover) and (pointer:fine){
+  .revela img{filter:grayscale(1) contrast(1.05);transition:filter .5s ease}
+  .revela:hover img,.revela:focus-within img{filter:grayscale(0) contrast(1)}
+}
+
+/* ---- métricas ---- */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:14px}
+.tile{background:var(--g06);border-radius:2px;padding:22px 18px;display:flex;flex-direction:column;gap:8px}
+.tile .cifra{font-size:clamp(34px,4.2vw,54px);font-weight:400;line-height:1;font-variant-numeric:tabular-nums}
+.tile .unidad{font-size:15px;color:var(--g75)}
+.tile.oscuro{background:var(--tinta);color:var(--papel)}
+.tile.oscuro .unidad{color:var(--g25)}
+.tile.oscuro .v-datos{color:var(--menta)}
+
+/* ---- barras ---- */
+.barra{display:grid;grid-template-columns:minmax(120px,220px) 1fr 64px;gap:14px;align-items:center;padding-block:9px;border-bottom:1px solid var(--g06)}
+.barra .pista{height:3px;background:var(--g06);position:relative;border-radius:2px}
+.barra .lleno{position:absolute;inset:0 auto 0 0;width:var(--w,0%);background:var(--tinta);border-radius:2px;
+  transform:scaleX(0);transform-origin:left;transition:transform 1s ease .15s}
+.barra .lleno.ac{background:var(--ultramar)}
+.vis .barra .lleno{transform:scaleX(1)}
+.barra .val{font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.08em;text-align:right;color:var(--g75);font-variant-numeric:tabular-nums}
+.barra .rotulo{font-size:14px;line-height:1.25}
+
+/* ---- paleta ---- */
+.fam{margin-bottom:26px}
+.sw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:10px;margin-top:12px}
+.sw{border-radius:2px;overflow:hidden;border:1px solid var(--g06)}
+.sw .chip{height:58px}
+.sw figcaption{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.1em;padding:6px 8px;color:var(--g75);text-transform:uppercase}
+
+/* ---- niveles: percheros apilados ---- */
+.percha{position:sticky;top:0;min-height:100svh;display:grid;align-content:center;
+  background:var(--papel);border-top:1px solid var(--g25);padding-block:clamp(48px,7vh,90px)}
+.percha .inner{display:grid;grid-template-columns:minmax(260px,1fr) minmax(280px,1.2fr);gap:clamp(22px,4vw,60px);align-items:center}
+@media(max-width:840px){.percha{position:static;min-height:0}.percha .inner{grid-template-columns:1fr}}
+.percha .kanji{font-size:clamp(40px,6vw,64px);line-height:1;color:var(--g25)}
+.percha .fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.intensidad{display:flex;gap:5px;margin-top:14px}
+.intensidad i{width:26px;height:4px;background:var(--g25);border-radius:2px}
+.intensidad i.on{background:var(--ultramar)}
+
+/* ---- matriz ---- */
+.matriz{overflow-x:auto}
+.matriz table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+.matriz th{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--g75);text-align:left;padding:10px 12px;border-bottom:2px solid var(--tinta)}
+.matriz td{padding:11px 12px;border-bottom:1px solid var(--g06);vertical-align:top}
+.punto{display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid var(--tinta);vertical-align:middle}
+.punto.lleno{background:var(--ultramar);border-color:var(--ultramar)}
+.punto.medio{background:linear-gradient(90deg,var(--ultramar) 50%,transparent 50%)}
+
+/* ---- productos ---- */
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.prod{border:1px solid var(--g25);border-radius:2px;overflow:hidden;display:flex;flex-direction:column;background:var(--papel)}
+.prod .ph{aspect-ratio:3/4;background:var(--g06);overflow:hidden}
+.prod .ph img{width:100%;height:100%;object-fit:cover}
+@media (hover:hover) and (pointer:fine){
+  .prod .ph img{filter:grayscale(1) contrast(1.06);transition:filter .5s ease}
+  .prod:hover .ph img,.prod:focus-within .ph img{filter:grayscale(0) contrast(1)}
+}
+.prod .cuerpo{padding:14px 16px 16px;display:flex;flex-direction:column;gap:7px;flex:1}
+.prod .marca-p{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--g75)}
+.prod .nombre{font-weight:600;font-size:15px;line-height:1.3}
+.prod .precio{font-size:15px;font-variant-numeric:tabular-nums}
+.prod .meta{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--g75)}
+.prod .meta .ok{color:var(--ultramar)}
+.prod .nombre,.prod .meta,.prod .marca-p{overflow-wrap:anywhere}
+.prod.agotado,.prod.caido{border-style:dashed}
+.prod.agotado .ph,.prod.caido .ph{opacity:.42}
+.prod.agotado .meta .ok,.prod.caido .meta .ok{color:var(--g75)}
+.prod.agotado .precio,.prod.caido .precio{color:var(--g75)}
+.prod a.link{margin-top:auto;font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--tinta);padding-top:10px;position:relative;width:max-content}
+.prod a.link::after{content:"";position:absolute;left:0;bottom:-3px;width:100%;height:2px;background:var(--ultramar);transform:scaleX(.35);transform-origin:left;transition:transform .35s ease}
+.prod a.link:hover::after,.prod a.link:focus-visible::after{transform:scaleX(1)}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-block:18px 26px}
+.filtros button{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  background:var(--papel);border:1px solid var(--g25);border-radius:2px;padding:12px 16px;cursor:pointer;color:var(--tinta);min-height:44px}
+.filtros button[aria-pressed="true"]{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.filtros button:focus-visible{outline:2px solid var(--ultramar);outline-offset:2px}
+
+/* ---- pregunta de transición ---- */
+.pregunta{padding-block:clamp(80px,14vh,150px)}
+.pregunta .display{max-width:16ch}
+
+/* ---- nocturna: el interior del guardarropas ---- */
+.nocturna{background:var(--tinta);color:var(--papel)}
+.nocturna .mut{color:var(--g25)}
+.nocturna .v-datos{color:var(--g25)}
+.nocturna .ac{color:var(--menta)}
+.nocturna .subrayado::after{background:var(--menta)}
+.nocturna .card{background:var(--lapiz);border:1px solid var(--g75)}
+.nocturna a{color:var(--papel)}
+.nocturna .acto .num{color:var(--menta)}
+.nocturna figure.marco figcaption{color:var(--g25)}
+.nocturna figure.marco img{background:var(--lapiz)}
+
+/* ---- glosario ---- */
+.glos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1px;background:var(--g25);border:1px solid var(--g25);border-radius:2px;overflow:hidden}
+.glos div{background:var(--papel);padding:18px 20px}
+.glos dt{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.24em;text-transform:uppercase;margin-bottom:7px;border-bottom:3px solid var(--ultramar);width:max-content;padding-bottom:3px}
+.glos dd{font-size:14px;color:var(--g75)}
+
+/* ---- cita ---- */
+.cita{border-left:3px solid var(--ultramar);padding-left:clamp(18px,3vw,34px);font-size:clamp(20px,2.6vw,28px);line-height:1.35;max-width:30ch}
+
+/* ---- cursor de doble masa ---- */
+#cur,#cur-ring{position:fixed;top:0;left:0;z-index:4000;pointer-events:none;mix-blend-mode:difference;display:none}
+@media (hover:hover) and (pointer:fine){#cur,#cur-ring{display:block}}
+#cur{width:6px;height:6px;background:#fff;border-radius:50%;margin:-3px 0 0 -3px}
+#cur-ring{width:34px;height:34px;border:1px solid #fff;border-radius:50%;margin:-17px 0 0 -17px;transition:width .3s,height .3s,margin .3s}
+#cur-ring.activo{width:70px;height:70px;margin:-35px 0 0 -35px}
+
+a:focus-visible,button:focus-visible{outline:2px solid var(--ultramar);outline-offset:3px}
+::selection{background:var(--menta);color:var(--tinta)}
+
+
+/* ═══ INSTRUMENTOS: los gráficos se operan, no se miran ═══ */
+.inst{border:1px solid var(--g25);border-radius:2px;padding:clamp(16px,2.8vw,32px);background:var(--papel)}
+.inst-cab{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;
+  margin-bottom:clamp(14px,2.4vw,24px);border-bottom:1px solid var(--g06);padding-bottom:12px}
+.inst-lec{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--g75);font-variant-numeric:tabular-nums;white-space:nowrap}
+.inst :focus-visible{outline:2px solid var(--ultramar);outline-offset:3px}
+
+/* — la rueda — */
+.rueda-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:clamp(18px,3vw,40px);align-items:start}
+.rueda-caja{display:grid;gap:14px;justify-items:center}
+.mapa,.disco-inv{width:100%;height:auto;max-width:430px;overflow:visible}
+.eje{stroke:var(--g25);stroke-width:1.5}
+.orbita{fill:none;stroke:var(--g06);stroke-width:1}
+.polo{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.18em;fill:var(--g75)}
+.cuad{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.12em;fill:var(--g75)}
+.est{cursor:pointer}
+.est .hit{fill:none;pointer-events:all}
+.est .halo{fill:none;stroke:var(--ultramar);stroke-width:1.5;opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.7);transition:opacity .3s,transform .3s}
+.est .disco{transform-box:fill-box;transform-origin:center;transition:transform .3s ease}
+.est:hover .disco,.est:focus-visible .disco{transform:scale(1.12)}
+.est[aria-checked="true"] .halo{opacity:1;transform:scale(1)}
+.est.tuya .disco{stroke:var(--tinta);stroke-width:2}
+.vis .est .disco{animation:apoyar-e .5s ease-out backwards;animation-delay:calc(.9s + var(--dl))}
+@keyframes apoyar-e{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+.vis .mapa .eje{stroke-dasharray:520;stroke-dashoffset:520;animation:dibujar .9s ease-out forwards}
+.lectura{font-size:14px;line-height:1.4;text-align:center;min-height:44px;max-width:34ch}
+.lectura b{display:block;font-family:var(--marca);text-transform:uppercase;font-weight:400;
+  font-size:clamp(17px,2.4vw,22px);letter-spacing:.03em;margin-bottom:3px}
+.lectura span{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--g75)}
+.lectura .tuya-tag{color:var(--ultramar)}
+.gajo{cursor:pointer;transition:transform .3s ease;transform-origin:250px 250px}
+.gajo:hover,.gajo:focus-visible,.gajo[aria-checked="true"]{transform:translate(var(--tx),var(--ty))}
+.vis .gajo{animation:girar .5s ease-out backwards;animation-delay:calc(.9s + var(--dl))}
+@keyframes girar{from{opacity:0;transform:rotate(-14deg) scale(.9)}to{opacity:1;transform:none}}
+.hexlec{font-family:var(--display);font-weight:400;font-size:29px;fill:var(--tinta);font-variant-numeric:tabular-nums}
+.hexnom{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.2em;fill:var(--g75);text-transform:uppercase}
+.neutros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.neu{border:1px solid var(--g25);border-radius:2px;background:var(--papel);cursor:pointer;padding:5px;
+  width:46px;height:46px;display:grid;place-items:center}
+.neu[aria-pressed="true"]{border-color:var(--ultramar);border-width:2px}
+.chip-n{display:block;width:100%;height:100%;border-radius:1px}
+.vis .neu{animation:apoyar-e .5s ease-out backwards;animation-delay:calc(.9s + var(--dl))}
+
+/* — el probador — */
+.probador{display:grid;grid-template-columns:minmax(200px,1fr) minmax(240px,1.15fr);gap:clamp(18px,3vw,44px);align-items:center}
+@media(max-width:700px){.probador{grid-template-columns:1fr}}
+.cara-caja{justify-self:center;width:100%;max-width:280px}
+.cara-svg{width:100%;height:auto}
+.rostro{fill:none;stroke:var(--lapiz);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.vis .rostro{stroke-dasharray:900;stroke-dashoffset:900;animation:dibujar 1.6s ease-out forwards}
+.marco-g{opacity:0;pointer-events:none}
+.marco-g.puesto{opacity:1}
+.fr{fill:none;stroke:var(--ultramar);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.marco-g[data-ok="0"] .fr{stroke:var(--g50)}
+.tacha{fill:none;stroke:var(--lapiz);stroke-width:1.6;stroke-linecap:round;opacity:.62}
+.marco-g.puesto .fr{stroke-dasharray:620;stroke-dashoffset:620;animation:dibujar .6s ease-out forwards}
+.marco-g.puesto .tacha{stroke-dasharray:280;stroke-dashoffset:280;animation:dibujar .5s ease-out .45s forwards}
+.marcos-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.btn-marco{display:grid;gap:5px;justify-items:center;background:var(--papel);border:1px solid var(--g25);
+  border-radius:2px;padding:9px 6px;cursor:pointer;min-height:64px;color:var(--tinta)}
+.btn-marco svg{width:100%;max-width:74px;height:26px}
+.fr-ico{fill:none;stroke:var(--g75);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.btn-marco span{font-family:var(--display);font-weight:600;font-size:9px;letter-spacing:.11em;text-transform:uppercase;color:var(--g75);text-align:center}
+.btn-marco[aria-pressed="true"]{border-color:var(--tinta);background:var(--g06)}
+.btn-marco[aria-pressed="true"] .fr-ico{stroke:var(--tinta)}
+.btn-marco[aria-pressed="true"] span{color:var(--tinta)}
+.veredicto{margin-top:16px;font-size:14.5px;line-height:1.45;min-height:66px;max-width:42ch}
+.veredicto b{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.24em;
+  text-transform:uppercase;display:block;margin-bottom:5px}
+.veredicto.si b{color:var(--ultramar)}
+.veredicto.no b{color:var(--g75)}
+
+/* — un solo foco — */
+.bloques-grid{display:grid;grid-template-columns:minmax(160px,.8fr) minmax(230px,1.2fr);gap:clamp(18px,3vw,40px);align-items:center}
+@media(max-width:640px){.bloques-grid{grid-template-columns:1fr}}
+.cuerpo{width:100%;height:auto;max-width:250px;justify-self:center}
+.fig{fill:none;stroke:var(--lapiz);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.vis .fig{stroke-dasharray:1200;stroke-dashoffset:1200;animation:dibujar 1.8s ease-out forwards}
+.corte{stroke:var(--g25);stroke-width:1;stroke-dasharray:4 5}
+.banda{fill:var(--ultramar);opacity:0;transition:opacity .45s ease}
+.banda.foco{opacity:.13}
+.obs:not(.vis) .banda.foco{opacity:0}
+.vis .banda{animation:apoyar-b .5s ease-out 1.8s backwards}
+@keyframes apoyar-b{from{opacity:0}}
+.rot-b{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.16em;fill:var(--g75);transition:fill .3s}
+.rot-b.foco{fill:var(--ultramar)}
+.zona{cursor:pointer}
+.bl-tit{font-weight:600;font-size:clamp(19px,2.4vw,25px);line-height:1.2;margin:6px 0 4px}
+.bl-zona{color:var(--g75)}
+.bl-txt{font-size:15px;line-height:1.5;margin-top:12px;min-height:96px;max-width:44ch}
+
+
+/* — el regulador — */
+.ctx-sel{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:clamp(22px,4vw,38px)}
+.ctx{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;
+  background:var(--papel);border:1px solid var(--g25);border-radius:2px;padding:12px 13px;cursor:pointer;
+  color:var(--g75);min-height:44px}
+.ctx[aria-checked="true"]{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.pista{position:relative;padding-top:26px}
+.riel{position:absolute;top:12px;left:16.6%;right:16.6%;height:1.5px;background:var(--g25)}
+.vis .riel{transform-origin:left;animation:crecer-riel .8s ease-out forwards}
+@keyframes crecer-riel{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.aguja{position:absolute;top:5px;left:16.6%;width:15px;height:15px;margin-left:-7.5px;border-radius:50%;
+  background:var(--ultramar);transition:left .55s cubic-bezier(.6,0,.2,1)}
+.vis .aguja{animation:apoyar-aguja .45s ease-out .82s backwards}
+@keyframes apoyar-aguja{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+.paradas{display:grid;grid-template-columns:repeat(3,1fr)}
+.parada{display:grid;justify-items:center;gap:5px;background:transparent;border:none;cursor:pointer;
+  padding:12px 4px;min-height:44px;color:var(--tinta)}
+.parada .k{font-size:19px;color:var(--g25);line-height:1;transition:color .3s}
+.parada .nb{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.parada .edo{font-family:var(--display);font-weight:600;font-size:9.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--g75)}
+.parada[aria-checked="true"] .k{color:var(--ultramar)}
+.parada .punto{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--tinta);display:block}
+.parada .punto.lleno{background:var(--ultramar);border-color:var(--ultramar)}
+.parada .punto.medio{background:linear-gradient(90deg,var(--ultramar) 50%,transparent 50%)}
+.reg-lec{margin-top:clamp(16px,2.6vw,26px);font-size:15px;line-height:1.5;min-height:70px;max-width:56ch}
+.reg-lec b{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.24em;
+  text-transform:uppercase;display:block;margin-bottom:6px;color:var(--ultramar)}
+.reg-lec.evitar b{color:var(--g75)}
+
+/* — la proporción — */
+.cinta{display:flex;height:56px;border-radius:2px;overflow:hidden;gap:1px;background:var(--g06)}
+.cel{flex:1 1 0;min-width:0;opacity:var(--op,1);transition:opacity .4s ease,transform .4s ease;transform-origin:bottom}
+.cel.apagada{--op:.16}
+.cel.viva{transform:scaleY(1)}
+.vis .cel{animation:subir-cel .45s ease-out backwards;animation-delay:calc(.2s + var(--dl))}
+@keyframes subir-cel{from{transform:scaleY(.12);opacity:0}to{transform:scaleY(1);opacity:var(--op,1)}}
+.chips-f{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chip-f{display:flex;align-items:center;gap:8px;background:var(--papel);border:1px solid var(--g25);
+  border-radius:2px;padding:10px 12px;cursor:pointer;min-height:44px;color:var(--g75)}
+.chip-f[aria-checked="true"]{border-color:var(--tinta);color:var(--tinta);background:var(--g06)}
+.pt-f{width:13px;height:13px;border-radius:50%;border:1px solid var(--g25);flex:none}
+.nm-f{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
+.ct-f{font-family:var(--display);font-weight:600;font-size:11px;font-variant-numeric:tabular-nums;color:var(--ultramar)}
+.prop-lec{margin-top:16px;font-size:15px;line-height:1.5;min-height:62px;max-width:58ch}
+.prop-lec b{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.24em;
+  text-transform:uppercase;display:block;margin-bottom:6px;color:var(--ultramar)}
+.prop-lec i{font-style:normal;color:var(--g75);display:block;margin-top:5px;font-size:14px}
+
+
+/* — los rieles: núcleo, afines y periferia — */
+.leyenda-n{display:flex;flex-wrap:wrap;gap:20px;margin:6px 0 4px;font-size:13px;color:var(--g75)}
+.leyenda-n i{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:7px}
+.i-nuc{background:var(--tinta)}.i-afi{background:var(--ultramar)}
+.i-per{background:var(--papel);border:1.6px solid var(--ultramar)}
+.riel-m{border-top:1px solid var(--g25);padding:clamp(18px,2.8vw,30px) 0;display:grid;
+  grid-template-columns:minmax(150px,.62fr) minmax(230px,1.55fr) minmax(170px,.85fr);gap:clamp(14px,2.4vw,32px)}
+.riel-m:last-of-type{border-bottom:1px solid var(--g25)}
+@media(max-width:900px){.riel-m{grid-template-columns:1fr;gap:14px}}
+.riel-m h3{font-weight:600;font-size:clamp(19px,2.2vw,23px);line-height:1.15;margin-bottom:7px}
+.riel-m .txt{font-size:13.5px;line-height:1.45;color:var(--g75)}
+.cab-col{display:flex;align-items:baseline;gap:8px;margin-bottom:11px}
+.cab-col .n{font-family:var(--display);font-weight:600;font-size:11px;color:var(--ultramar);font-variant-numeric:tabular-nums}
+.anclas{display:flex;flex-wrap:wrap;gap:5px;margin-top:11px}
+.anclas span{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.1em;text-transform:uppercase;
+  background:var(--tinta);color:var(--papel);border-radius:2px;padding:9px 10px;display:inline-flex;align-items:center;min-height:36px}
+.chips-m{display:flex;flex-wrap:wrap;gap:6px}
+.chips-m a{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;
+  text-decoration:none;border:1px solid var(--g25);border-radius:2px;padding:10px 11px;min-height:44px;
+  display:inline-flex;align-items:center;color:var(--tinta)}
+.chips-m a:hover,.chips-m a:focus-visible{border-color:var(--ultramar);color:var(--ultramar)}
+.chips-m.per a{border-style:dashed;color:var(--g75)}
+.chips-m.per a:hover,.chips-m.per a:focus-visible{border-color:var(--ultramar);color:var(--ultramar)}
+.falta{font-size:11.5px;color:var(--g75);margin-top:9px;line-height:1.4}
+.prop{display:flex;height:7px;border-radius:2px;overflow:hidden;margin-top:16px;background:var(--g06)}
+.prop i{display:block}
+.prop .p-nuc{background:var(--tinta)}.prop .p-afi{background:var(--ultramar)}
+.prop .p-per{background:var(--papel);box-shadow:inset 0 0 0 1px var(--ultramar)}
+.total-m{display:flex;gap:24px;flex-wrap:wrap;font-size:13px;color:var(--g75);margin-top:24px}
+
+/* — el header: siempre presente, arriba de todo — */
+.menu{position:sticky;top:0;z-index:2500;display:flex;align-items:center;gap:clamp(7px,1.5vw,20px);
+  padding:11px clamp(16px,5vw,44px);background:rgba(255,255,255,.94);border-bottom:1px solid var(--g06)}
+@supports (backdrop-filter:blur(6px)){.menu{backdrop-filter:blur(8px)}}
+.menu .mono{width:22px;height:22px;flex:none;color:var(--tinta)}
+.menu .firma{font-family:var(--marca);text-transform:uppercase;letter-spacing:.04em;font-size:15px;
+  color:var(--tinta);margin-right:4px;white-space:nowrap}
+.menu a{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+  text-decoration:none;color:var(--g75);padding:12px 4px;min-height:44px;display:inline-flex;align-items:center;
+  position:relative;white-space:nowrap}
+.menu a::after{content:"";position:absolute;left:4px;right:4px;bottom:9px;height:2px;background:var(--ultramar);
+  transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.menu a:hover::after,.menu a:focus-visible::after{transform:scaleX(1)}
+.menu a[aria-current="page"]{color:var(--tinta)}
+.menu a[aria-current="page"]::after{transform:scaleX(1)}
+.menu .hueco{margin-left:auto}
+@media(max-width:660px){.menu .firma{display:none}}
+@media(max-width:470px){.menu .ig{display:none}}
+.hero{min-height:calc(100svh - 64px)}
+/* — tu color en tus referencias: la mancha es el color, el trazo lo lleva a tu paleta — */
+.cr-filtro{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px}
+.cr-filtro button{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  background:var(--papel);border:1px solid var(--g25);border-radius:2px;padding:9px 12px;min-height:44px;cursor:pointer;color:var(--g75)}
+.cr-filtro button:hover{border-color:var(--ultramar);color:var(--ultramar)}
+.cr-filtro button[aria-pressed="true"]{border-color:var(--tinta);color:var(--tinta);background:var(--g06)}
+.cr-clave{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--g75);margin-top:14px}
+.cr-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(22px,3vw,40px);margin-top:26px}
+.cr-col .v-datos b{color:var(--ultramar);font-size:13px;letter-spacing:0}
+.cr-lee{font-size:13.5px;margin:8px 0 14px;line-height:1.5}
+.cr-lista{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.cr{display:grid;grid-template-columns:30px 22px 18px 1fr;align-items:center;gap:0 8px}
+.cr[hidden]{display:none}
+.cr-m{width:30px;height:30px;border-radius:50%;display:inline-block;flex:none;
+  background:radial-gradient(circle at 50% 50%,var(--c) 58%,transparent 72%)}
+.cr-clave .cr-m{width:20px;height:20px}
+.cr-t{display:inline-block;width:22px;height:1px;background:var(--tinta)}
+.cr-p{width:18px;height:18px;border-radius:2px;display:inline-block;box-shadow:inset 0 0 0 1px rgba(32,32,32,.18)}
+.cr-clave .cr-p{width:14px;height:14px}
+.cr-x{display:flex;flex-direction:column;min-width:0}
+.cr-x b{font-weight:600;font-size:13px;line-height:1.25}
+.cr-x span{font-size:11.5px;color:var(--g75);line-height:1.35}
+.cr-x code{font-family:var(--display);font-size:10.5px;letter-spacing:.06em;color:var(--tinta)}
+/* en el acto nocturno: el acento es menta, el trazo es gris claro, y los tonos oscuros llevan un aro para no hundirse */
+.nocturna .cr-col .v-datos b{color:var(--menta)}
+.nocturna .cr-t{background:var(--g25)}
+.nocturna .cr-m{box-shadow:0 0 0 1px rgba(255,255,255,.16)}
+.nocturna .cr-p{box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+.nocturna .cr-x span,.nocturna .cr-clave{color:var(--g25)}
+.nocturna .cr-x code{color:var(--papel)}
+.nocturna .cr-filtro button{background:transparent;color:var(--g25);border-color:var(--g75)}
+.nocturna .cr-filtro button:hover{border-color:var(--menta);color:var(--menta)}
+.nocturna .cr-filtro button[aria-pressed="true"]{background:var(--papel);border-color:var(--papel);color:var(--tinta)}
+/* — tu recorrido: una línea, cuatro paradas — */
+.recorrido{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0 22px;border-top:1px solid var(--tinta)}
+.recorrido li{position:relative;padding-top:22px;display:flex;flex-direction:column;gap:6px}
+.recorrido li::before{content:'';position:absolute;top:-6px;left:0;width:11px;height:11px;border-radius:50%;background:var(--papel);border:1px solid var(--tinta)}
+.recorrido li.ahora::before{background:var(--ultramar);border-color:var(--ultramar)}
+.recorrido .rn{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.2em;color:var(--g75)}
+.recorrido b{font-weight:600;font-size:16px}
+.recorrido li>span:last-child{font-size:14px;line-height:1.5;color:var(--g75)}
+.recorrido a{color:var(--ultramar)}
+@media (max-width:640px){.recorrido{gap:18px}}
+@media (prefers-reduced-motion:reduce){
+  .vis .riel,.vis .cel,.vis .aguja{animation:none!important;transform:none}
+  .aguja{transition:none}
+  .cel{transition:none}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .vis .est .disco,.vis .gajo,.vis .neu,.vis .mapa .eje,.vis .rostro,.vis .fig,
+  .marco-g.puesto .fr,.marco-g.puesto .tacha{animation:none!important;stroke-dashoffset:0;opacity:1;transform:none}
+  .vis .banda{animation:none!important}
+  .est .halo,.est .disco,.gajo,.banda,.rot-b{transition:none}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  body::after{animation:none}
+  #porton .clave{opacity:1;animation:none}
+  #porton.abre .centro,#porton.abre .hoja.izq,#porton.abre .hoja.der,#porton.mal .centro{animation:none}
+  #cur,#cur-ring{display:none!important}
+  .mq span{animation:none;transform:none}
+  .trazo,#porton .trazo-p{stroke-dashoffset:0;animation:none!important}
+  .mancha,#porton .mancha-p{opacity:1;transform:none;animation:none!important}
+  .rev{opacity:1;transform:none;transition:none}
+  .subrayado::after{transform:scaleX(1);transition:none}
+  .barra .lleno{transform:scaleX(1);transition:none}
+  .prod a.link::after{transition:none}
+  .revela img,.prod .ph img{filter:none!important;transition:none}
+  .percha{position:static;min-height:0}
+}
+
+/* ═══ Guía de Vicky: piezas propias ═══ */
+figure.marco.contiene img{object-fit:contain;background:var(--papel)}
+.base-caja{align-content:start}
+.base-muestra{width:min(260px,100%);aspect-ratio:1;border-radius:50%;display:grid;place-content:center;text-align:center;gap:4px;
+  background:var(--c,#D6AC6A);color:var(--t,#202020);transition:background .45s ease,color .45s ease;border:1px solid var(--g06)}
+.base-hex{font-family:var(--display);font-size:29px;font-variant-numeric:tabular-nums}
+.base-nom{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase}
+.neu{width:44px;height:44px}
+#base-uso span{text-transform:none;letter-spacing:0;font-weight:400;font-size:14px;color:var(--g75)}
+.metales-tira{display:flex;gap:6px;margin-top:20px}
+.metales-tira span{flex:1;height:44px;border-radius:2px}
+.metales-tira .fuera{opacity:.35}
+.pelo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.pasos{list-style:none;display:grid;gap:12px;padding:0;font-size:15px;counter-reset:p}
+.pasos li{position:relative;padding-left:34px}
+.pasos li::before{counter-increment:p;content:counter(p,decimal-leading-zero);position:absolute;left:0;top:2px;
+  font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.14em;color:var(--ultramar)}
+.labios{display:flex;gap:8px;margin-top:22px}
+.labios span{width:46px;height:46px;border-radius:50%}
+.capas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(18px,3vw,34px)}
+.capa{display:flex;flex-direction:column}
+.capa h3{margin-top:4px}
+.capa-fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:auto;padding-top:16px}
+.niveles-c{list-style:none;padding:0;margin-top:40px;border-top:1px solid var(--tinta)}
+.niveles-c>li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding-block:24px;border-bottom:1px solid var(--g25)}
+.niveles-c .nc{font-family:var(--display);font-weight:600;font-size:clamp(26px,3.4vw,40px);line-height:1;color:var(--ultramar)}
+.niveles-c b{font-size:clamp(19px,2.2vw,24px);font-weight:600;display:block}
+.niveles-c i{font-style:normal;display:block;color:var(--g75);font-size:14px;margin-top:2px}
+.niveles-c p{font-size:15px;margin-top:10px;max-width:66ch}
+.ejes{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:16px}
+.ejes>div{background:var(--g06);padding:14px;border-radius:2px;display:grid;gap:4px}
+.ejes strong{font-size:18px;font-weight:600}
+.ejes em{font-style:normal;font-size:13px;color:var(--g75);line-height:1.4}
+.arm-sel{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.arm-b{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--g25);background:var(--papel);color:var(--g75);padding:8px 14px;border-radius:999px;cursor:pointer;transition:all .25s}
+.arm-b[aria-checked="true"]{border-color:var(--tinta);background:var(--tinta);color:var(--papel)}
+.arm-cuerpo{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(18px,3vw,36px);margin-top:22px;align-items:start}
+.arm-barra{display:flex;height:120px;border-radius:2px;overflow:hidden}
+.arm-barra span{display:flex;align-items:flex-end;padding:10px;font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  transition:flex-grow .5s ease;min-width:0;white-space:nowrap;overflow:hidden}
+.arm-lec{margin-top:16px;font-size:15px;line-height:1.5;min-height:96px}
+.arm-lec b{display:block;font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--ultramar);margin-bottom:6px}
+.arm-lec .ef{display:block;font-size:clamp(20px,2.4vw,26px);font-weight:600;line-height:1.2;margin-bottom:8px}
+.arm-fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.arm-fotos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px;background:var(--g06);animation:aparece .45s ease both}
+@keyframes aparece{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.emociones{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 22px;margin-top:22px;border-top:1px solid var(--g25)}
+.emociones>div{display:grid;grid-template-columns:34px 1fr;gap:2px 12px;padding:12px 0;border-bottom:1px solid var(--g06);align-items:center}
+.emociones i{width:34px;height:34px;border-radius:50%;grid-row:span 2}
+.emociones b{font-weight:600;font-size:15px}
+.emociones span{font-size:13px;color:var(--g75);line-height:1.35}
+.parada .k{font-family:var(--display);font-weight:600}
+.focos{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin-top:22px}
+.focos .foco img{transition:filter .35s ease}
+@media (hover:hover){.focos:hover .foco img{filter:grayscale(.85) opacity(.55)}.focos .foco:hover img{filter:none}}
+.regla603010{display:flex;height:84px;border-radius:2px;overflow:hidden;font-size:12px}
+.regla603010 span{display:flex;flex-direction:column;justify-content:flex-end;padding:10px;color:var(--papel);text-shadow:0 1px 3px rgba(0,0,0,.75)}
+.regla603010 b{font-size:20px;font-weight:600;line-height:1}
+.regla603010 .r60{flex:6;background:repeating-linear-gradient(45deg,#7B3E23 0 8px,#B97435 8px 16px)}
+.regla603010 .r30{flex:3;background:radial-gradient(circle,rgba(242,228,190,.55) 1.5px,transparent 2px) 0 0/10px 10px,#674523}
+.regla603010 .r10{flex:1;background:#DBA621;color:var(--tinta);text-shadow:none}
+.rubros{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px 34px;margin-top:22px}
+.rubro h4{font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;border-bottom:1px solid var(--tinta);padding-bottom:8px}
+.rubro h4 span{color:var(--g50);margin-left:6px}
+.rubro ul{list-style:none;padding:0}
+.rubro li{padding:10px 0;border-bottom:1px solid var(--g06);display:grid;gap:2px}
+.rubro li b{font-weight:600;font-size:15px}
+.rubro li a{text-decoration:none;color:var(--tinta)}
+.rubro li a:hover{color:var(--ultramar)}
+.rubro li span{font-size:13px;color:var(--g75);line-height:1.4}
+@media (prefers-reduced-motion:reduce){.arm-fotos img{animation:none}.arm-barra span{transition:none}}
+</style>
+<link rel="stylesheet" href="../comun/pulido.css">
+<script src="../comun/pulido.js" defer></script>
+</head>
+<body class="trabado">
+
+<div id="porton" role="dialog" aria-modal="true" aria-labelledby="porton-t">
+  <div class="hoja izq"></div>
+  <div class="hoja der"></div>
+  <div class="centro">
+    <svg viewBox="96.8 166.9 305.2 474.9" aria-hidden="true">
+      <path class="mancha-p a" fill="#29C4A6" fill-rule="evenodd" d="M 357.51 242.63 C 338.75 248.93, 301.68 231.99, 261.25 231.20 C 220.82 230.42, 177.03 245.79, 161.24 237.91 C 145.45 230.04, 157.64 198.91, 198.29 184.92 C 238.94 170.93, 308.05 174.07, 342.38 190.42 C 376.71 206.77, 376.27 236.32, 357.51 242.63"/>
+      <path class="mancha-p b" fill="#1A02AF" fill-rule="evenodd" d="M 130.92 406.32 C 128.56 426.35, 131.54 460.79, 145.76 487.30 C 159.99 513.80, 185.46 532.37, 202.74 547.39 C 220.01 562.41, 229.09 573.89, 235.98 560.69 C 242.88 547.48, 247.59 509.58, 249.16 477.28 C 250.73 444.98, 249.16 418.29, 231.88 402.19 C 214.61 386.09, 181.63 380.59, 161.29 380.65 C 140.96 380.70, 133.27 386.30, 130.92 406.32"/>
+      <path class="trazo-p" fill="none" stroke="#231F20" stroke-width="1.84" stroke-linecap="round" stroke-linejoin="round" d="M 375.83 265.88 C 373.44 252.12, 371.05 238.37, 352.21 228.80 C 333.37 219.23, 298.09 213.85, 264.60 215.04 C 231.12 216.24, 199.42 224.01, 180.29 236.27 C 161.15 248.53, 154.57 265.28, 162.65 278.13 C 170.72 290.99, 193.44 299.96, 221.25 301.75 C 249.06 303.55, 281.94 298.16, 292.71 287.10 C 303.47 276.04, 292.11 259.30, 276.26 254.81 C 260.42 250.33, 240.09 258.10, 235.90 268.56 C 231.71 279.03, 243.67 292.18, 266.40 297.27 C 289.12 302.35, 322.61 299.36, 349.82 293.08 C 377.02 286.80, 397.95 277.24, 375.83 265.88 C 353.70 254.51, 288.52 241.36, 230.22 240.46 C 171.92 239.56, 120.49 250.92, 110.62 295.77 C 100.76 340.62, 132.45 418.96, 166.83 481.15 C 201.22 543.34, 238.29 589.38, 265.20 613.00 C 292.11 636.62, 308.85 637.82, 319.02 627.35 C 329.19 616.89, 332.77 594.76, 333.07 581.61 C 333.37 568.45, 330.38 564.27, 318.42 564.27 C 306.46 564.27, 285.53 568.45, 288.52 572.04 C 291.51 575.63, 318.42 578.62, 341.15 575.33 C 363.87 572.04, 382.41 562.47, 386.59 555.00 C 390.78 547.52, 380.61 542.14, 365.36 543.34 C 350.11 544.53, 329.78 552.31, 311.55 555.60 C 293.31 558.88, 277.16 557.69, 275.37 552.61 C 273.57 547.52, 286.13 538.55, 296.00 530.18 C 305.86 521.81, 313.04 514.04, 319.02 514.34 C 325.00 514.63, 329.78 523.01, 335.76 520.91 C 341.74 518.82, 348.92 506.26, 360.58 510.45 C 372.24 514.63, 388.39 535.56, 385.69 539.15 C 383.00 542.74, 361.48 528.99, 351.01 511.94 C 340.55 494.90, 341.15 474.57, 348.02 462.91 C 354.90 451.25, 368.05 448.26, 374.03 453.01 C 380.01 457.77, 378.82 470.27, 371.64 474.16 C 364.47 478.04, 351.31 473.32, 335.76 469.16 C 320.22 465.00, 302.28 461.41, 293.90 463.78 C 285.53 466.14, 286.73 474.45, 293.01 478.61 C 299.29 482.77, 310.65 482.77, 314.54 459.18 C 318.42 435.58, 314.83 388.40, 312.14 363.32 C 309.45 338.23, 307.66 335.24, 305.86 332.25"/>
+    </svg>
+    <form class="clave" id="fclave" autocomplete="off" novalidate>
+      <p class="titulo" id="porton-t">Guía de estilo de Vicky</p>
+      <label class="v-datos chica" for="pw">Clave</label>
+      <input id="pw" name="pw" type="password" spellcheck="false" autocapitalize="off" autocomplete="off">
+      <button type="submit" class="entrar">Entrar</button>
+      <p class="err" id="pw-e" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
+<div id="cur" aria-hidden="true"></div>
+<div id="cur-ring" aria-hidden="true"></div>
+
+<header class="menu"><a href="../" aria-label="Majo Ciancaglini, inicio" style="padding-left:0;padding-right:0"><svg class="mono" viewBox="96.8 166.9 305.2 474.9" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" d="M375.8 265.9C373.4 252.1 371.1 238.4 352.2 228.8 333.4 219.2 298.1 213.9 264.6 215 231.1 216.2 199.4 224 180.3 236.3 161.2 248.5 154.6 265.3 162.7 278.1 170.7 291 193.4 300 221.3 301.8 249.1 303.6 281.9 298.2 292.7 287.1 303.5 276 292.1 259.3 276.3 254.8 260.4 250.3 240.1 258.1 235.9 268.6 231.7 279 243.7 292.2 266.4 297.3 289.1 302.4 322.6 299.4 349.8 293.1 377 286.8 398 277.2 375.8 265.9 353.7 254.5 288.5 241.4 230.2 240.5 171.9 239.6 120.5 250.9 110.6 295.8 100.8 340.6 132.5 419 166.8 481.2 201.2 543.3 238.3 589.4 265.2 613 292.1 636.6 308.9 637.8 319 627.4 329.2 616.9 332.8 594.8 333.1 581.6"/></svg></a><span class="firma">Majo Ciancaglini</span><a href="index.html" aria-current="page">Tu guía</a><a href="shop.html">Tu shop</a><a href="looks.html">Tus looks</a><span class="hueco"></span><a class="ig" href="https://instagram.com/majocian" target="_blank" rel="noopener">@majocian</a></header>
+
+<header class="hero wrap" id="portada">
+  <p class="corner bl v-datos">Septiembre 2026</p>
+  <p class="corner br v-datos">majo.cianca@gmail.com</p>
+  <div class="hero-grid">
+    <div class="hero-face" id="cara"><svg viewBox="96.8 166.9 305.2 474.9" role="img" aria-label="Isologo de Majo Ciancaglini: rostro dibujado con una sola línea continua, con una mancha menta en la corona y una ultramar en la mejilla">
+        <path class="mancha m1" fill="#29C4A6" fill-rule="evenodd" d="M 357.51 242.63 C 338.75 248.93, 301.68 231.99, 261.25 231.20 C 220.82 230.42, 177.03 245.79, 161.24 237.91 C 145.45 230.04, 157.64 198.91, 198.29 184.92 C 238.94 170.93, 308.05 174.07, 342.38 190.42 C 376.71 206.77, 376.27 236.32, 357.51 242.63"/>
+        <path class="mancha m2" fill="#1A02AF" fill-rule="evenodd" d="M 130.92 406.32 C 128.56 426.35, 131.54 460.79, 145.76 487.30 C 159.99 513.80, 185.46 532.37, 202.74 547.39 C 220.01 562.41, 229.09 573.89, 235.98 560.69 C 242.88 547.48, 247.59 509.58, 249.16 477.28 C 250.73 444.98, 249.16 418.29, 231.88 402.19 C 214.61 386.09, 181.63 380.59, 161.29 380.65 C 140.96 380.70, 133.27 386.30, 130.92 406.32"/>
+        <path class="trazo" fill="none" stroke="#231F20" stroke-width="1.84" stroke-linecap="round" stroke-linejoin="round" d="M 375.83 265.88 C 373.44 252.12, 371.05 238.37, 352.21 228.80 C 333.37 219.23, 298.09 213.85, 264.60 215.04 C 231.12 216.24, 199.42 224.01, 180.29 236.27 C 161.15 248.53, 154.57 265.28, 162.65 278.13 C 170.72 290.99, 193.44 299.96, 221.25 301.75 C 249.06 303.55, 281.94 298.16, 292.71 287.10 C 303.47 276.04, 292.11 259.30, 276.26 254.81 C 260.42 250.33, 240.09 258.10, 235.90 268.56 C 231.71 279.03, 243.67 292.18, 266.40 297.27 C 289.12 302.35, 322.61 299.36, 349.82 293.08 C 377.02 286.80, 397.95 277.24, 375.83 265.88 C 353.70 254.51, 288.52 241.36, 230.22 240.46 C 171.92 239.56, 120.49 250.92, 110.62 295.77 C 100.76 340.62, 132.45 418.96, 166.83 481.15 C 201.22 543.34, 238.29 589.38, 265.20 613.00 C 292.11 636.62, 308.85 637.82, 319.02 627.35 C 329.19 616.89, 332.77 594.76, 333.07 581.61 C 333.37 568.45, 330.38 564.27, 318.42 564.27 C 306.46 564.27, 285.53 568.45, 288.52 572.04 C 291.51 575.63, 318.42 578.62, 341.15 575.33 C 363.87 572.04, 382.41 562.47, 386.59 555.00 C 390.78 547.52, 380.61 542.14, 365.36 543.34 C 350.11 544.53, 329.78 552.31, 311.55 555.60 C 293.31 558.88, 277.16 557.69, 275.37 552.61 C 273.57 547.52, 286.13 538.55, 296.00 530.18 C 305.86 521.81, 313.04 514.04, 319.02 514.34 C 325.00 514.63, 329.78 523.01, 335.76 520.91 C 341.74 518.82, 348.92 506.26, 360.58 510.45 C 372.24 514.63, 388.39 535.56, 385.69 539.15 C 383.00 542.74, 361.48 528.99, 351.01 511.94 C 340.55 494.90, 341.15 474.57, 348.02 462.91 C 354.90 451.25, 368.05 448.26, 374.03 453.01 C 380.01 457.77, 378.82 470.27, 371.64 474.16 C 364.47 478.04, 351.31 473.32, 335.76 469.16 C 320.22 465.00, 302.28 461.41, 293.90 463.78 C 285.53 466.14, 286.73 474.45, 293.01 478.61 C 299.29 482.77, 310.65 482.77, 314.54 459.18 C 318.42 435.58, 314.83 388.40, 312.14 363.32 C 309.45 338.23, 307.66 335.24, 305.86 332.25"/>
+      </svg></div>
+    <div>
+      <h1 class="display xl">Guía de<br>estilo de<br>Vicky <span class="ac">2.0</span></h1>
+      <p class="lead" style="margin-top:26px;max-width:46ch">Tu color, tu rostro, tu cuerpo y tu estilo, organizados en <strong>un sistema para vestirte cómoda todos los días</strong> — sin perder tu costado alegre.</p>
+      <p class="v-datos" style="margin-top:22px" data-scramble>56 tonos · 4 niveles · 3 capas · 35 marcas</p>
+    </div>
+  </div>
+</header>
+
+<div class="mq" aria-hidden="true"><span>
+  OTOÑO CÁLIDO · MOSTAZA · TERRACOTA · OLIVA · CANELA · CHOCOLATE · ÓXIDO · CAMEL · ORO VIEJO &nbsp;·&nbsp;
+  OTOÑO CÁLIDO · MOSTAZA · TERRACOTA · OLIVA · CANELA · CHOCOLATE · ÓXIDO · CAMEL · ORO VIEJO &nbsp;·&nbsp;
+</span></div>
+
+<!-- ══════════════════ 01 VOS ══════════════════ -->
+<section class="wrap obs" id="vos">
+  <p class="acto-v" aria-hidden="true">01 · Vos</p>
+  <div class="acto"><span class="num">01 / 10</span><span class="v-datos" data-scramble>Vos</span></div>
+  <h2 class="display rev">Práctica de lunes,<br>alegre por <span class="subrayado">elección</span></h2>
+  <div class="grid2" style="margin-top:36px;align-items:start">
+    <p class="lead rev d1">Sos <strong>mamá de Fran</strong> y trabajás en el rubro farmacéutico, con salidas frecuentes al depósito — una rutina que le pide a tu ropa que resuelva rápido, sin robarte tiempo ni cabeza.</p>
+    <p class="rev d2">En este proceso empezaste a mirar la ropa distinto: un ojo más crítico y selectivo, que ya te llevó a sumar <strong>camisas de colores fuertes</strong> que antes ni hubieras elegido. Ese cambio convive con tu costado de siempre —natural, clásico, con un lugar reservado para lo colorido en las ocasiones que lo piden—. Esta guía no es un manual de reglas: es tu búsqueda <strong>traducida a un lenguaje que operás con criterio propio</strong>, sin improvisar cada mañana.</p>
+  </div>
+  <p class="v-datos rev" style="margin-top:clamp(40px,6vw,64px)">Tu recorrido</p>
+  <ol class="recorrido rev d1">
+    <li><span class="rn">01</span><b>Diagnóstico</b><span>Tu color, tu rostro y tu cuerpo, junto con tu estilo, tus gustos y tu rutina.</span></li>
+    <li><span class="rn">02</span><b>Prueba y experimentación</b><span>Probaste colores, estampas, accesorios y siluetas distintas a las que solés elegir: ver, más que teorizar.</span></li>
+    <li><span class="rn">03</span><b>Plan de acción</b><span>Tu placard cápsula: las piezas que sostienen la base, el puente y la expresión.</span></li>
+    <li class="ahora"><span class="rn">04</span><b>Tu sistema</b><span>Todo lo trabajado, ordenado para que decidas sola. Y un ejercicio que sigue: <a href="#ruta">tu registro de outfits</a>.</span></li>
+  </ol>
+</section>
+
+<!-- ══════════════════ 02 TU COLOR ══════════════════ -->
+<section class="wrap obs" id="color">
+  <p class="acto-v" aria-hidden="true">02 · Tu color</p>
+  <div class="acto"><span class="num">02 / 10</span><span class="v-datos" data-scramble>Tu color · otoño cálido</span></div>
+  <h2 class="display rev">Tierra, especia<br>y <span class="subrayado">oro viejo</span></h2>
+  <p class="lead rev d1" style="margin-top:28px;max-width:58ch">Tu estación es el <strong>otoño cálido</strong>: tonos tierra y especiados —mostaza, terracota, oliva, canela, chocolate, óxido— con contraste medio. Tu referencia de colorimetría: Jennifer Lopez.</p>
+
+  <figure class="marco r34 revela rev d1" style="margin-top:40px;max-width:286px"><img src="assets/color-jlo.jpg" alt="Jennifer Lopez, referencia de colorimetría otoño cálido" loading="lazy"><figcaption>Tu referencia · Jennifer Lopez</figcaption></figure>
+
+  <div class="inst rev d2" id="inst-color">
+    <div class="inst-cab">
+      <p class="v-datos">Las 12 estaciones · la tuya, otoño cálido</p>
+      <p class="inst-lec"><span id="cont-color">00</span> / 12 tonos de base</p>
+    </div>
+    <div class="rueda-grid"><div class="rueda-caja">
+      <svg class="mapa" viewBox="0 0 560 560" role="radiogroup" aria-label="Las doce estaciones de color">
+    <line class="eje" x1="52" y1="280" x2="508" y2="280"/><line class="eje" x1="280" y1="52" x2="280" y2="508"/><text class="polo" x="280" y="30" text-anchor="middle">BRILLANTE · VÍVIDO</text><text class="polo" x="280" y="548" text-anchor="middle">SUAVE</text><text class="polo" x="46" y="268" text-anchor="start">OSCURO</text><text class="polo" x="514" y="268" text-anchor="end">LUMINOSO</text><text class="cuad" x="264" y="264" text-anchor="end">INVIERNO</text><text class="cuad" x="296" y="264" text-anchor="start">PRIMAVERA</text><text class="cuad" x="264" y="310" text-anchor="end">OTOÑO</text><text class="cuad" x="296" y="310" text-anchor="start">VERANO</text>
+    <circle class="orbita" cx="280" cy="280" r="182"/>
+    <g class="est" role="radio" tabindex="-1" aria-checked="false" aria-label="Primavera brillante, Bright Spring, temperatura cálida" data-i="0" style="--dl:0.000s"><circle class="hit" cx="327.1" cy="104.2" r="43"/><circle class="halo" cx="327.1" cy="104.2" r="31"/><circle class="disco" cx="327.1" cy="104.2" r="20" fill="#DE3B4E"/></g><g class="est" role="radio" tabindex="-1" aria-checked="false" aria-label="Primavera cálida, True Spring, temperatura cálida" data-i="1" style="--dl:0.055s"><circle class="hit" cx="408.7" cy="151.3" r="43"/><circle class="halo" cx="408.7" cy="151.3" r="31"/><circle class="disco" cx="408.7" cy="151.3" r="20" fill="#FFB61B"/></g><g class="est" role="radio" tabindex="-1" aria-checked="false" aria-label="Primavera luminosa, Light Spring, temperatura cálida" data-i="2" style="--dl:0.110s"><circle class="hit" cx="455.8" cy="232.9" r="43"/><circle class="halo" cx="455.8" cy="232.9" r="31"/><circle class="disco" cx="455.8" cy="232.9" r="20" fill="#F4DC7A"/></g><g class="est" role="radio" tabindex="-1" aria-checked="false" aria-label="Verano luminoso, Light Summer, temperatura fría" data-i="3" style="--dl:0.165s"><circle class="hit" cx="455.8" cy="327.1" r="43"/><circle class="halo" cx="455.8" cy="327.1" r="31"/><circle class="disco" cx="455.8" cy="327.1" r="20" fill="#8AC7DA"/></g><g class="est" role="radio" tabindex="-1" aria-checked="false" aria-label="Verano frío, True Summer, temperatura fría" data-i="4" style="--dl:0.220s"><circle class="hit" cx="408.7" cy="408.7" r="43"/><circle class="halo" cx="408.7" cy="408.7" r="31"/><circle class="disco" cx="408.7" cy="408.7" r="20" fill="#2C85A5"/></g><g class="est" role="radio" tabindex="-1" aria-checked="false" aria-label="Verano suave, Soft Summer, temperatura fría" data-i="5" style="--dl:0.275s"><circle class="hit" cx="327.1" cy="455.8" r="43"/><circle class="halo" cx="327.1" cy="455.8" r="31"/><circle class="disco" cx="327.1" cy="455.8" r="20" fill="#E1ABC3"/></g><g class="est" role="radio" tabindex="-1" aria-checked="false" aria-label="Otoño suave, Soft Autumn, temperatura cálida" data-i="6" style="--dl:0.330s"><circle class="hit" cx="232.9" cy="455.8" r="43"/><circle class="halo" cx="232.9" cy="455.8" r="31"/><circle class="disco" cx="232.9" cy="455.8" r="20" fill="#D9AE12"/></g><g class="est tuya" role="radio" tabindex="0" aria-checked="true" aria-label="Otoño cálido, True Autumn, temperatura cálida, la tuya" data-i="7" style="--dl:0.385s"><circle class="hit" cx="151.3" cy="408.7" r="43"/><circle class="halo" cx="151.3" cy="408.7" r="36"/><circle class="disco" cx="151.3" cy="408.7" r="25" fill="#9B3C0C"/></g><g class="est" role="radio" tabindex="-1" aria-checked="false" aria-label="Otoño profundo, Dark Autumn, temperatura cálida" data-i="8" style="--dl:0.440s"><circle class="hit" cx="104.2" cy="327.1" r="43"/><circle class="halo" cx="104.2" cy="327.1" r="31"/><circle class="disco" cx="104.2" cy="327.1" r="20" fill="#3E4911"/></g><g class="est" role="radio" tabindex="-1" aria-checked="false" aria-label="Invierno profundo, Dark Winter, temperatura fría" data-i="9" style="--dl:0.495s"><circle class="hit" cx="104.2" cy="232.9" r="43"/><circle class="halo" cx="104.2" cy="232.9" r="31"/><circle class="disco" cx="104.2" cy="232.9" r="20" fill="#3B2D7C"/></g><g class="est" role="radio" tabindex="-1" aria-checked="false" aria-label="Invierno frío, True Winter, temperatura fría" data-i="10" style="--dl:0.550s"><circle class="hit" cx="151.3" cy="151.3" r="43"/><circle class="halo" cx="151.3" cy="151.3" r="31"/><circle class="disco" cx="151.3" cy="151.3" r="20" fill="#0A6276"/></g><g class="est" role="radio" tabindex="-1" aria-checked="false" aria-label="Invierno brillante, Bright Winter, temperatura fría" data-i="11" style="--dl:0.605s"><circle class="hit" cx="232.9" cy="104.2" r="43"/><circle class="halo" cx="232.9" cy="104.2" r="31"/><circle class="disco" cx="232.9" cy="104.2" r="20" fill="#CB107B"/></g>
+  </svg>
+      <p class="lectura" id="lec-est" role="status" aria-live="polite"></p>
+    </div><div class="rueda-caja base-caja">
+      <div class="base-muestra" id="base-muestra" aria-hidden="true"><span class="base-hex" id="base-hex">#D6AC6A</span><span class="base-nom" id="base-nom">Camel</span></div>
+      <p class="v-datos chica">Neutros · la base del placard</p>
+      <div class="neutros" role="group" aria-label="Tus seis neutros"><button type="button" class="neu" data-h="#F2E4BE" data-n="Crudo" data-u="El claro de tu base: pantalón, blazer o tejido que ilumina sin el frío del blanco." aria-pressed="false" aria-label="Crudo, #F2E4BE"><span class="chip-n" style="background:#F2E4BE"></span></button><button type="button" class="neu" data-h="#D6AC6A" data-n="Camel" data-u="Tu neutro estrella: tapado, blazer, cuero. Combina con toda tu paleta." aria-pressed="false" aria-label="Camel, #D6AC6A"><span class="chip-n" style="background:#D6AC6A"></span></button><button type="button" class="neu" data-h="#977D45" data-n="Gris cálido" data-u="Tu gris: con fondo verdoso y dorado, nunca el gris azulado." aria-pressed="false" aria-label="Gris cálido, #977D45"><span class="chip-n" style="background:#977D45"></span></button><button type="button" class="neu" data-h="#674523" data-n="Chocolate" data-u="Tu alternativa al negro cerca de la cara: profundidad sin dureza." aria-pressed="false" aria-label="Chocolate, #674523"><span class="chip-n" style="background:#674523"></span></button><button type="button" class="neu" data-h="#7B3E23" data-n="Terracota oscuro" data-u="Un neutro con temperatura: pantalones, cuero, abrigos." aria-pressed="false" aria-label="Terracota oscuro, #7B3E23"><span class="chip-n" style="background:#7B3E23"></span></button><button type="button" class="neu" data-h="#2F2415" data-n="Negro cálido" data-u="El negro que te queda: tirando a marrón. El negro puro, lejos de la cara." aria-pressed="false" aria-label="Negro cálido, #2F2415"><span class="chip-n" style="background:#2F2415"></span></button></div>
+      <p class="v-datos chica" style="margin-top:6px">Blancos · los que van pegados a la cara</p>
+      <div class="neutros" role="group" aria-label="Tus seis blancos"><button type="button" class="neu" data-h="#FFFFF0" data-n="Marfil" data-u="Camisas y blusas: el blanco más luminoso que te favorece." aria-pressed="false" aria-label="Marfil, #FFFFF0"><span class="chip-n" style="background:#FFFFF0"></span></button><button type="button" class="neu" data-h="#FFFDD0" data-n="Crema" data-u="Para tejidos y remeras: suave y cálido." aria-pressed="false" aria-label="Crema, #FFFDD0"><span class="chip-n" style="background:#FFFDD0"></span></button><button type="button" class="neu" data-h="#FFF8DC" data-n="Blanco amarillento" data-u="El blanco de la camisa clásica, en tu temperatura." aria-pressed="false" aria-label="Blanco amarillento, #FFF8DC"><span class="chip-n" style="background:#FFF8DC"></span></button><button type="button" class="neu" data-h="#FAEBD7" data-n="Natural antiguo" data-u="Lino y algodón crudo: tu blanco más natural." aria-pressed="false" aria-label="Natural antiguo, #FAEBD7"><span class="chip-n" style="background:#FAEBD7"></span></button><button type="button" class="neu" data-h="#F2E4BE" data-n="Crudo" data-u="Puente entre blanco y neutro: pantalones y sacos." aria-pressed="false" aria-label="Crudo, #F2E4BE"><span class="chip-n" style="background:#F2E4BE"></span></button><button type="button" class="neu" data-h="#F5E8AA" data-n="Manteca" data-u="Un blanco con color: alegría sin estridencia." aria-pressed="false" aria-label="Manteca, #F5E8AA"><span class="chip-n" style="background:#F5E8AA"></span></button></div>
+      <p class="lectura" id="base-uso" role="status" aria-live="polite"></p>
+    </div></div>
+  </div>
+
+  <h3 class="rev" style="margin-top:64px">La atmósfera de tu paleta</h3>
+  <p class="mut rev d1" style="font-size:14px;margin-top:6px">Así se ve tu otoño cuando no es tela: tierra roja, especias, aceitunas, azulejo y sol sobre una puerta pintada.</p>
+  <div class="grid3 rev d2" style="margin-top:22px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
+    <figure class="marco r34"><img src="assets/mood-rio.jpg" alt="Río verde serpenteando entre tierra rojiza vista desde arriba" loading="lazy"><figcaption>Tierra y oliva</figcaption></figure>
+    <figure class="marco r34"><img src="assets/mood-roca.jpg" alt="Vetas de roca naranja y óxido" loading="lazy"><figcaption>Óxido</figcaption></figure>
+    <figure class="marco r34"><img src="assets/mood-especias.jpg" alt="Montañas de especias en un mercado: cúrcuma, pimentón, canela" loading="lazy"><figcaption>Especias</figcaption></figure>
+    <figure class="marco r34"><img src="assets/mood-olivas.jpg" alt="Aceitunas verdes en un cuenco" loading="lazy"><figcaption>Verde oliva</figcaption></figure>
+    <figure class="marco r34"><img src="assets/mood-azulejos.jpg" alt="Azulejos con dibujo en azul petróleo, mostaza y verde" loading="lazy"><figcaption>El frío como acento</figcaption></figure>
+    <figure class="marco r34"><img src="assets/mood-puerta.jpg" alt="Puerta de madera dorada en un muro azul intenso" loading="lazy"><figcaption>Azul vibrante, puntual</figcaption></figure>
+  </div>
+
+  <div class="grid2" style="margin-top:64px;align-items:center">
+    <figure class="marco r169 rev"><img src="assets/color-telas.jpg" alt="Las telas del ejercicio de color sobre un sillón: mostaza, naranja, rojos, verdes y azules" loading="lazy"><figcaption>Tu paleta seleccionada · las telas que probamos</figcaption></figure>
+    <div class="rev d1">
+      <h3>Las dos reglas de oro</h3>
+      <ul style="font-size:15px;margin-top:12px;padding-left:20px;display:grid;gap:10px">
+        <li><strong>Cerca del rostro</strong> van los colores que más te favorecen: cuellos, blusas, pañuelos, aros, marcos de anteojos.</li>
+        <li><strong>Lejos de la cara</strong> van los que te gustan pero no te favorecen tanto: pantalones, calzado, medias. Ahí no hay costo.</li>
+      </ul>
+      <div class="card" style="margin-top:18px;background:var(--tinta);color:var(--papel)">
+        <p class="v-datos" style="color:var(--menta);margin-bottom:8px">Lo que te apaga</p>
+        <p style="font-size:15px">Los <strong>fríos apagados o helados</strong> —fucsias fríos, azules helados, negro puro pegado a la cara— apagan en vez de iluminar. Los muy lavados o grisáceos te dejan decaída: si los usás, combinalos con un tono fuerte u oscuro en el look total.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card borde rev" style="margin-top:40px">
+    <p class="v-datos" style="margin-bottom:10px;color:var(--ultramar)">Tu contraste</p>
+    <p style="font-size:15px">Hay contraste entre tu piel, tus ojos, tus cejas y tu pelo: eso hace que te acompañen <strong>colores intensos y contrastantes, con fuerza y personalidad</strong>. Tu paleta acepta además algún frío vibrante como acento —verde esmeralda, violeta fuerte, magenta, coral—, en dosis de foco.</p>
+  </div>
+
+  <h3 class="rev" style="margin-top:64px">Tus 56 tonos, con código</h3>
+  <p class="mut rev d1" style="font-size:14px;margin-top:6px;max-width:60ch">Cada casilla de tu paleta, con su valor exacto: para comprar online, comparar una prenda contra una foto, o pasarle el color justo a quien confecciona.</p>
+  <div id="paleta" class="rev d2" style="margin-top:24px"><div class="fam"><p class="v-datos">Cremas y arenas — 8</p><div class="sw-grid"><figure class="sw"><div class="chip" style="background:#F5F4DE"></div><figcaption>#F5F4DE</figcaption></figure><figure class="sw"><div class="chip" style="background:#F4E1AE"></div><figcaption>#F4E1AE</figcaption></figure><figure class="sw"><div class="chip" style="background:#E0C993"></div><figcaption>#E0C993</figcaption></figure><figure class="sw"><div class="chip" style="background:#E4BB9B"></div><figcaption>#E4BB9B</figcaption></figure><figure class="sw"><div class="chip" style="background:#D4AC8A"></div><figcaption>#D4AC8A</figcaption></figure><figure class="sw"><div class="chip" style="background:#D5A173"></div><figcaption>#D5A173</figcaption></figure><figure class="sw"><div class="chip" style="background:#C29A6A"></div><figcaption>#C29A6A</figcaption></figure><figure class="sw"><div class="chip" style="background:#B39377"></div><figcaption>#B39377</figcaption></figure></div></div>
+<div class="fam"><p class="v-datos">Tierras y chocolates — 8</p><div class="sw-grid"><figure class="sw"><div class="chip" style="background:#675F4F"></div><figcaption>#675F4F</figcaption></figure><figure class="sw"><div class="chip" style="background:#46473E"></div><figcaption>#46473E</figcaption></figure><figure class="sw"><div class="chip" style="background:#444139"></div><figcaption>#444139</figcaption></figure><figure class="sw"><div class="chip" style="background:#8C4411"></div><figcaption>#8C4411</figcaption></figure><figure class="sw"><div class="chip" style="background:#81461C"></div><figcaption>#81461C</figcaption></figure><figure class="sw"><div class="chip" style="background:#664223"></div><figcaption>#664223</figcaption></figure><figure class="sw"><div class="chip" style="background:#4B2F27"></div><figcaption>#4B2F27</figcaption></figure><figure class="sw"><div class="chip" style="background:#430E09"></div><figcaption>#430E09</figcaption></figure></div></div>
+<div class="fam"><p class="v-datos">Azules y petróleos — 8</p><div class="sw-grid"><figure class="sw"><div class="chip" style="background:#5CADC4"></div><figcaption>#5CADC4</figcaption></figure><figure class="sw"><div class="chip" style="background:#56AFBD"></div><figcaption>#56AFBD</figcaption></figure><figure class="sw"><div class="chip" style="background:#097889"></div><figcaption>#097889</figcaption></figure><figure class="sw"><div class="chip" style="background:#008080"></div><figcaption>#008080</figcaption></figure><figure class="sw"><div class="chip" style="background:#26619D"></div><figcaption>#26619D</figcaption></figure><figure class="sw"><div class="chip" style="background:#2A4B7B"></div><figcaption>#2A4B7B</figcaption></figure><figure class="sw"><div class="chip" style="background:#2D3865"></div><figcaption>#2D3865</figcaption></figure><figure class="sw"><div class="chip" style="background:#483D8C"></div><figcaption>#483D8C</figcaption></figure></div></div>
+<div class="fam"><p class="v-datos">Verdes y olivas — 8</p><div class="sw-grid"><figure class="sw"><div class="chip" style="background:#B5B35D"></div><figcaption>#B5B35D</figcaption></figure><figure class="sw"><div class="chip" style="background:#899A5C"></div><figcaption>#899A5C</figcaption></figure><figure class="sw"><div class="chip" style="background:#7B7A3B"></div><figcaption>#7B7A3B</figcaption></figure><figure class="sw"><div class="chip" style="background:#4B531E"></div><figcaption>#4B531E</figcaption></figure><figure class="sw"><div class="chip" style="background:#94C673"></div><figcaption>#94C673</figcaption></figure><figure class="sw"><div class="chip" style="background:#507944"></div><figcaption>#507944</figcaption></figure><figure class="sw"><div class="chip" style="background:#274F36"></div><figcaption>#274F36</figcaption></figure><figure class="sw"><div class="chip" style="background:#034322"></div><figcaption>#034322</figcaption></figure></div></div>
+<div class="fam"><p class="v-datos">Mostazas, ocres y naranjas — 8</p><div class="sw-grid"><figure class="sw"><div class="chip" style="background:#DCC01A"></div><figcaption>#DCC01A</figcaption></figure><figure class="sw"><div class="chip" style="background:#DBA621"></div><figcaption>#DBA621</figcaption></figure><figure class="sw"><div class="chip" style="background:#A57C00"></div><figcaption>#A57C00</figcaption></figure><figure class="sw"><div class="chip" style="background:#9B6616"></div><figcaption>#9B6616</figcaption></figure><figure class="sw"><div class="chip" style="background:#B97435"></div><figcaption>#B97435</figcaption></figure><figure class="sw"><div class="chip" style="background:#A0522F"></div><figcaption>#A0522F</figcaption></figure><figure class="sw"><div class="chip" style="background:#FFA301"></div><figcaption>#FFA301</figcaption></figure><figure class="sw"><div class="chip" style="background:#FF7519"></div><figcaption>#FF7519</figcaption></figure></div></div>
+<div class="fam"><p class="v-datos">Óxidos y corales — 8</p><div class="sw-grid"><figure class="sw"><div class="chip" style="background:#E35823"></div><figcaption>#E35823</figcaption></figure><figure class="sw"><div class="chip" style="background:#E35823"></div><figcaption>#E35823</figcaption></figure><figure class="sw"><div class="chip" style="background:#D3691F"></div><figcaption>#D3691F</figcaption></figure><figure class="sw"><div class="chip" style="background:#BE5504"></div><figcaption>#BE5504</figcaption></figure><figure class="sw"><div class="chip" style="background:#B64110"></div><figcaption>#B64110</figcaption></figure><figure class="sw"><div class="chip" style="background:#F79685"></div><figcaption>#F79685</figcaption></figure><figure class="sw"><div class="chip" style="background:#FA8183"></div><figcaption>#FA8183</figcaption></figure><figure class="sw"><div class="chip" style="background:#FB8073"></div><figcaption>#FB8073</figcaption></figure></div></div>
+<div class="fam"><p class="v-datos">Rojos y vinos — 8</p><div class="sw-grid"><figure class="sw"><div class="chip" style="background:#E3725D"></div><figcaption>#E3725D</figcaption></figure><figure class="sw"><div class="chip" style="background:#D9361E"></div><figcaption>#D9361E</figcaption></figure><figure class="sw"><div class="chip" style="background:#B12222"></div><figcaption>#B12222</figcaption></figure><figure class="sw"><div class="chip" style="background:#A72A2B"></div><figcaption>#A72A2B</figcaption></figure><figure class="sw"><div class="chip" style="background:#7C0903"></div><figcaption>#7C0903</figcaption></figure><figure class="sw"><div class="chip" style="background:#810101"></div><figcaption>#810101</figcaption></figure><figure class="sw"><div class="chip" style="background:#8D021E"></div><figcaption>#8D021E</figcaption></figure><figure class="sw"><div class="chip" style="background:#680C22"></div><figcaption>#680C22</figcaption></figure></div></div></div>
+
+  <div class="inst rev" id="inst-paleta" style="margin-top:46px">
+    <div class="inst-cab">
+      <p class="v-datos">De qué está hecha tu paleta</p>
+      <p class="inst-lec">56 tonos · 7 familias</p>
+    </div>
+    <div class="cinta" aria-hidden="true"><span class="cel" data-f="0" style="background:#F5F4DE;--dl:0.000s"></span><span class="cel" data-f="0" style="background:#F4E1AE;--dl:0.016s"></span><span class="cel" data-f="0" style="background:#E0C993;--dl:0.032s"></span><span class="cel" data-f="0" style="background:#E4BB9B;--dl:0.048s"></span><span class="cel" data-f="0" style="background:#D4AC8A;--dl:0.064s"></span><span class="cel" data-f="0" style="background:#D5A173;--dl:0.080s"></span><span class="cel" data-f="0" style="background:#C29A6A;--dl:0.096s"></span><span class="cel" data-f="0" style="background:#B39377;--dl:0.112s"></span><span class="cel" data-f="1" style="background:#675F4F;--dl:0.128s"></span><span class="cel" data-f="1" style="background:#46473E;--dl:0.144s"></span><span class="cel" data-f="1" style="background:#444139;--dl:0.160s"></span><span class="cel" data-f="1" style="background:#8C4411;--dl:0.176s"></span><span class="cel" data-f="1" style="background:#81461C;--dl:0.192s"></span><span class="cel" data-f="1" style="background:#664223;--dl:0.208s"></span><span class="cel" data-f="1" style="background:#4B2F27;--dl:0.224s"></span><span class="cel" data-f="1" style="background:#430E09;--dl:0.240s"></span><span class="cel" data-f="2" style="background:#5CADC4;--dl:0.256s"></span><span class="cel" data-f="2" style="background:#56AFBD;--dl:0.272s"></span><span class="cel" data-f="2" style="background:#097889;--dl:0.288s"></span><span class="cel" data-f="2" style="background:#008080;--dl:0.304s"></span><span class="cel" data-f="2" style="background:#26619D;--dl:0.320s"></span><span class="cel" data-f="2" style="background:#2A4B7B;--dl:0.336s"></span><span class="cel" data-f="2" style="background:#2D3865;--dl:0.352s"></span><span class="cel" data-f="2" style="background:#483D8C;--dl:0.368s"></span><span class="cel" data-f="3" style="background:#B5B35D;--dl:0.384s"></span><span class="cel" data-f="3" style="background:#899A5C;--dl:0.400s"></span><span class="cel" data-f="3" style="background:#7B7A3B;--dl:0.416s"></span><span class="cel" data-f="3" style="background:#4B531E;--dl:0.432s"></span><span class="cel" data-f="3" style="background:#94C673;--dl:0.448s"></span><span class="cel" data-f="3" style="background:#507944;--dl:0.464s"></span><span class="cel" data-f="3" style="background:#274F36;--dl:0.480s"></span><span class="cel" data-f="3" style="background:#034322;--dl:0.496s"></span><span class="cel" data-f="4" style="background:#DCC01A;--dl:0.512s"></span><span class="cel" data-f="4" style="background:#DBA621;--dl:0.528s"></span><span class="cel" data-f="4" style="background:#A57C00;--dl:0.544s"></span><span class="cel" data-f="4" style="background:#9B6616;--dl:0.560s"></span><span class="cel" data-f="4" style="background:#B97435;--dl:0.576s"></span><span class="cel" data-f="4" style="background:#A0522F;--dl:0.592s"></span><span class="cel" data-f="4" style="background:#FFA301;--dl:0.608s"></span><span class="cel" data-f="4" style="background:#FF7519;--dl:0.624s"></span><span class="cel" data-f="5" style="background:#E35823;--dl:0.640s"></span><span class="cel" data-f="5" style="background:#E35823;--dl:0.656s"></span><span class="cel" data-f="5" style="background:#D3691F;--dl:0.672s"></span><span class="cel" data-f="5" style="background:#BE5504;--dl:0.688s"></span><span class="cel" data-f="5" style="background:#B64110;--dl:0.704s"></span><span class="cel" data-f="5" style="background:#F79685;--dl:0.720s"></span><span class="cel" data-f="5" style="background:#FA8183;--dl:0.736s"></span><span class="cel" data-f="5" style="background:#FB8073;--dl:0.752s"></span><span class="cel" data-f="6" style="background:#E3725D;--dl:0.768s"></span><span class="cel" data-f="6" style="background:#D9361E;--dl:0.784s"></span><span class="cel" data-f="6" style="background:#B12222;--dl:0.800s"></span><span class="cel" data-f="6" style="background:#A72A2B;--dl:0.816s"></span><span class="cel" data-f="6" style="background:#7C0903;--dl:0.832s"></span><span class="cel" data-f="6" style="background:#810101;--dl:0.848s"></span><span class="cel" data-f="6" style="background:#8D021E;--dl:0.864s"></span><span class="cel" data-f="6" style="background:#680C22;--dl:0.880s"></span></div>
+    <div class="chips-f" role="radiogroup" aria-label="Las siete familias de tu paleta"><button type="button" class="chip-f" role="radio" aria-checked="true" tabindex="0" data-f="0" aria-label="Cremas y arenas, 8 tonos"><span class="pt-f" style="background:#D5A173"></span><span class="nm-f">Cremas y arenas</span><span class="ct-f">8</span></button><button type="button" class="chip-f" role="radio" aria-checked="false" tabindex="-1" data-f="1" aria-label="Tierras y chocolates, 8 tonos"><span class="pt-f" style="background:#664223"></span><span class="nm-f">Tierras y chocolates</span><span class="ct-f">8</span></button><button type="button" class="chip-f" role="radio" aria-checked="false" tabindex="-1" data-f="2" aria-label="Azules y petróleos, 8 tonos"><span class="pt-f" style="background:#2A4B7B"></span><span class="nm-f">Azules y petróleos</span><span class="ct-f">8</span></button><button type="button" class="chip-f" role="radio" aria-checked="false" tabindex="-1" data-f="3" aria-label="Verdes y olivas, 8 tonos"><span class="pt-f" style="background:#507944"></span><span class="nm-f">Verdes y olivas</span><span class="ct-f">8</span></button><button type="button" class="chip-f" role="radio" aria-checked="false" tabindex="-1" data-f="4" aria-label="Mostazas, ocres y naranjas, 8 tonos"><span class="pt-f" style="background:#A0522F"></span><span class="nm-f">Mostazas, ocres y naranjas</span><span class="ct-f">8</span></button><button type="button" class="chip-f" role="radio" aria-checked="false" tabindex="-1" data-f="5" aria-label="Óxidos y corales, 8 tonos"><span class="pt-f" style="background:#F79685"></span><span class="nm-f">Óxidos y corales</span><span class="ct-f">8</span></button><button type="button" class="chip-f" role="radio" aria-checked="false" tabindex="-1" data-f="6" aria-label="Rojos y vinos, 8 tonos"><span class="pt-f" style="background:#810101"></span><span class="nm-f">Rojos y vinos</span><span class="ct-f">8</span></button></div>
+    <p class="prop-lec" id="prop-lec" role="status" aria-live="polite"></p>
+  </div>
+
+  <h3 class="rev" style="margin-top:72px" id="metales">Tus metales</h3>
+  <div class="grid2" style="margin-top:14px;align-items:start">
+    <div class="rev d1">
+      <p style="font-size:15px;max-width:52ch"><strong>Oro amarillo, bronce, cobre y oro viejo</strong> por sobre el plateado. Son tu luz: la misma temperatura que tu piel, devuelta en brillo.</p>
+      <div class="card" style="margin-top:16px"><p class="v-datos" style="margin-bottom:8px">Un atajo</p>
+        <p style="font-size:15px">Elegí prendas con <strong>herrajes dorados</strong> —cierres, hebillas, tachas—: todo te combina con todo y armás el conjunto sin pensarlo dos veces.</p></div>
+      <div class="metales-tira" aria-hidden="true"><span style="background:linear-gradient(135deg,#F3D27A,#B8862B)"></span><span style="background:linear-gradient(135deg,#E2A36B,#8C4A1E)"></span><span style="background:linear-gradient(135deg,#D9A066,#7A3E18)"></span><span style="background:linear-gradient(135deg,#C9A45C,#6E5320)"></span><span class="fuera" style="background:linear-gradient(135deg,#F2F2F2,#9A9A9A)"></span></div>
+      <p class="v-datos chica" style="margin-top:8px">Oro amarillo · cobre · bronce · oro viejo · <span style="color:var(--g50)">plateado, lejos de la cara</span></p>
+    </div>
+    <div class="grid3 rev d2" style="grid-template-columns:repeat(3,1fr);gap:10px">
+      <figure class="marco r34"><img src="assets/metal-cadena.jpg" alt="Collar de eslabones dorados sobre una prenda marrón" loading="lazy"><figcaption>Oro sobre chocolate</figcaption></figure>
+      <figure class="marco r34"><img src="assets/metal-collar.jpg" alt="Collar dorado con dije sobre un vestido verde oliva" loading="lazy"><figcaption>Oro sobre oliva</figcaption></figure>
+      <figure class="marco r34"><img src="assets/metal-vestido.jpg" alt="Vestido de lentejuelas cobre en pasarela" loading="lazy"><figcaption>Cobre pleno</figcaption></figure>
+      <figure class="marco r34"><img src="assets/metal-cobre.jpg" alt="Textura de cobre martillado" loading="lazy"><figcaption>Cobre</figcaption></figure>
+      <figure class="marco r34"><img src="assets/metal-saten.jpg" alt="Satén dorado con pliegues" loading="lazy"><figcaption>Oro viejo</figcaption></figure>
+      <figure class="marco r34"><img src="assets/metal-mocasin.jpg" alt="Mocasines metalizados dorados" loading="lazy"><figcaption>El metal, a los pies</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ 03 TU PELO ══════════════════ -->
+<section class="wrap obs" id="pelo">
+  <p class="acto-v" aria-hidden="true">03 · Tu pelo</p>
+  <div class="acto"><span class="num">03 / 10</span><span class="v-datos" data-scramble>Tu pelo · tonos de coloración</span></div>
+  <h2 class="display rev">Miel, cobre<br>y <span class="subrayado">chocolate</span></h2>
+  <p class="rev d1" style="margin-top:26px;max-width:60ch">Si alguna vez querés teñir o iluminar, estos son los tonos que siguen tu temperatura: todos tienen <strong>reflejo dorado o rojizo</strong>. Llevale esta página a tu colorista.</p>
+  <figure class="marco r169 rev d1 contiene" style="margin-top:30px"><img src="assets/pelo-tonos.jpg" alt="Carta de tonos de pelo cálidos: rubio miel, caramelo, cobrizo, rojizo, castaño y chocolate" loading="lazy"><figcaption>Tu carta de tonos</figcaption></figure>
+  <div class="pelo-grid rev d2" style="margin-top:22px">
+    <figure class="marco r34"><img src="assets/pelo-miel.jpg" alt="Pelo rizado rubio miel" loading="lazy"><figcaption>Rubio miel</figcaption></figure>
+    <figure class="marco r34"><img src="assets/pelo-caramelo.jpg" alt="Jennifer Lopez con pelo caramelo" loading="lazy"><figcaption>Caramelo</figcaption></figure>
+    <figure class="marco r34"><img src="assets/pelo-cobrizo.jpg" alt="Pelo rizado cobrizo" loading="lazy"><figcaption>Cobrizo</figcaption></figure>
+    <figure class="marco r34"><img src="assets/pelo-rojizo.jpg" alt="Pelo rizado rojizo" loading="lazy"><figcaption>Rojizo</figcaption></figure>
+    <figure class="marco r34"><img src="assets/pelo-auburn.jpg" alt="Pelo castaño rojizo, auburn" loading="lazy"><figcaption>Castaño rojizo · auburn</figcaption></figure>
+    <figure class="marco r34"><img src="assets/pelo-golden.jpg" alt="Collage de pelo marrón dorado" loading="lazy"><figcaption>Marrón dorado</figcaption></figure>
+    <figure class="marco r34"><img src="assets/pelo-castano.jpg" alt="Pelo rizado marrón castaño" loading="lazy"><figcaption>Marrón castaño</figcaption></figure>
+    <figure class="marco r34"><img src="assets/pelo-chocolate.jpg" alt="Pelo rizado marrón chocolate" loading="lazy"><figcaption>Marrón chocolate</figcaption></figure>
+  </div>
+</section>
+
+<!-- ══════════════════ 04 TU ROSTRO ══════════════════ -->
+<section class="wrap obs" id="rostro">
+  <p class="acto-v" aria-hidden="true">04 · Tu rostro</p>
+  <div class="acto"><span class="num">04 / 10</span><span class="v-datos" data-scramble>Tu rostro · visagismo</span></div>
+  <h2 class="display rev">Ovalado: aprovechar,<br>no <span class="subrayado">compensar</span></h2>
+  <p class="rev d1" style="margin-top:26px;max-width:60ch">Tu rostro es <strong>ovalado</strong>: frente y mandíbula de anchos parejos, sin ángulos marcados, y una curva continua del pómulo al mentón. Es la base más versátil que existe: casi todos los cortes, marcos y técnicas te funcionan. El trabajo es aprovecharla.</p>
+
+  <div class="grid3" style="margin-top:40px;align-items:start">
+    <figure class="marco r34 rev contiene"><img src="assets/rostro-ovalado.jpg" alt="Dibujo de un rostro ovalado junto a su forma geométrica" loading="lazy"><figcaption>Tu geometría · ovalado</figcaption></figure>
+    <figure class="marco r34 revela rev d1"><img src="assets/rostro-escote.jpg" alt="Mujer con escote en V y cuello despejado" loading="lazy"><figcaption>Escote en V · cuello libre</figcaption></figure>
+    <div class="rev d2" style="display:grid;gap:14px">
+      <div class="card"><p class="v-datos" style="margin-bottom:10px">Cuello y escotes</p>
+        <p style="font-size:15px">Elegí <strong>escote en V</strong> y prendas que dejen al descubierto el cuello y los hombros: estilizan y abren la zona donde vive tu color.</p></div>
+      <figure class="marco contiene"><img src="assets/rostro-escotes.jpg" alt="Siluetas de distintos escotes" loading="lazy"><figcaption>Los escotes que te abren</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="grid2" style="margin-top:26px">
+    <div class="card rev"><p class="v-datos" style="margin-bottom:10px">Corte de pelo</p>
+      <p style="font-size:15px">Libertad de largo y textura. Los flequillos muy pesados y cortos acortan la proporción frente-mentón; el volumen lateral te suma, siempre que no tape la mandíbula.</p></div>
+    <div class="card rev d1"><p class="v-datos" style="margin-bottom:10px">Cejas</p>
+      <p style="font-size:15px">Un <strong>arco suave a moderado</strong> acompaña la armonía natural de tu rostro sin agregarle dureza. Hay especialistas que las diseñan para tu cara.</p></div>
+    <div class="card rev"><p class="v-datos" style="margin-bottom:10px">Anteojos</p>
+      <p style="font-size:15px">Marcos <strong>con algo de ángulo</strong> —rectangulares, geométricos— suman definición sin desequilibrar. Que no superen el ancho de tu rostro y vayan en contra de sus líneas naturales.</p></div>
+    <div class="card rev d1"><p class="v-datos" style="margin-bottom:10px">Maquillaje</p>
+      <p style="font-size:15px">No necesitás corrección, sino <strong>realce</strong>: un contorno muy leve bajo el pómulo alcanza. Lo que ya está balanceado, se deja así.</p></div>
+  </div>
+
+  <div class="inst rev" id="inst-marcos" style="margin-top:40px">
+    <div class="inst-cab">
+      <p class="v-datos">El probador · siete marcos sobre tu óvalo</p>
+      <p class="inst-lec"><span id="cont-marcos">0</span> / 7 probados</p>
+    </div>
+    <div class="probador">
+      <div class="cara-caja"><svg class="cara-svg" viewBox="0 0 300 300" aria-hidden="true">
+        <path class="rostro" d="M150 34c-44 0-70 30-70 74 0 16 2 30 6 44 6 22 14 40 26 52 12 12 24 18 38 18s26-6 38-18c12-12 20-30 26-52 4-14 6-28 6-44 0-44-26-74-70-74Z"/>
+        <path class="rostro" d="M88 150q-12-1-12 11t12 13"/><path class="rostro" d="M212 150q12-1 12 11t-12 13"/>
+        <path class="rostro" d="M150 176v30q0 6-7 8"/><path class="rostro" d="M132 232q18 10 36 0"/>
+        <g class="marco-g" id="m-rect" data-ok="1"><path class="fr" d="M94 156h44v26H94zM162 156h44v26h-44zM138 168h24M94 160 84 156M206 160l10-4"/></g><g class="marco-g" id="m-cuad" data-ok="1"><path class="fr" d="M94 152h44v34H94zM162 152h44v34h-44zM138 168h24M94 158 84 154M206 158l10-4"/></g><g class="marco-g" id="m-way" data-ok="1"><path class="fr" d="M92 154h48l-6 30h-36zM160 154h48l-6 30h-36zM140 160h20M92 158 82 154M208 158l10-4"/></g><g class="marco-g" id="m-cat" data-ok="1"><path class="fr" d="M94 160q22-8 44-2l-4 22h-34zM162 158q22-6 44 2l-6 20h-34zM138 166h24M94 160 84 154M206 160l10-6"/></g><g class="marco-g" id="m-geo" data-ok="1"><path class="fr" d="M104 152h26l14 16-14 16h-26l-14-16zM170 152h26l14 16-14 16h-26l-14-16zM144 168h12M90 164 80 160M210 164l10-4"/></g><g class="marco-g" id="m-red" data-ok="0"><path class="fr" d="M94 168a22 22 0 1 0 44 0a22 22 0 1 0-44 0ZM162 168a22 22 0 1 0 44 0a22 22 0 1 0-44 0ZM138 166q12-6 24 0M94 164 84 160M206 164l10-4"/><path class="tacha" d="M84 138 216 198M216 138 84 198"/></g><g class="marco-g" id="m-ova" data-ok="0"><path class="fr" d="M92 168a24 14 0 1 0 48 0a24 14 0 1 0-48 0ZM160 168a24 14 0 1 0 48 0a24 14 0 1 0-48 0ZM140 166h20M92 164 82 160M208 164l10-4"/><path class="tacha" d="M84 138 216 198M216 138 84 198"/></g>
+      </svg></div>
+      <div class="probador-lado">
+        <div class="marcos-lista" role="group" aria-label="Los siete marcos sobre tu óvalo"><button type="button" class="btn-marco" data-m="rect" aria-pressed="false" aria-label="Marco Rectangular"><svg viewBox="76 144 148 50" aria-hidden="true"><path class="fr-ico" d="M94 156h44v26H94zM162 156h44v26h-44zM138 168h24M94 160 84 156M206 160l10-4"/></svg><span>Rectangular</span></button><button type="button" class="btn-marco" data-m="cuad" aria-pressed="false" aria-label="Marco Cuadrado"><svg viewBox="76 144 148 50" aria-hidden="true"><path class="fr-ico" d="M94 152h44v34H94zM162 152h44v34h-44zM138 168h24M94 158 84 154M206 158l10-4"/></svg><span>Cuadrado</span></button><button type="button" class="btn-marco" data-m="way" aria-pressed="false" aria-label="Marco Wayfarer"><svg viewBox="76 144 148 50" aria-hidden="true"><path class="fr-ico" d="M92 154h48l-6 30h-36zM160 154h48l-6 30h-36zM140 160h20M92 158 82 154M208 158l10-4"/></svg><span>Wayfarer</span></button><button type="button" class="btn-marco" data-m="cat" aria-pressed="false" aria-label="Marco Cat eye suave"><svg viewBox="76 144 148 50" aria-hidden="true"><path class="fr-ico" d="M94 160q22-8 44-2l-4 22h-34zM162 158q22-6 44 2l-6 20h-34zM138 166h24M94 160 84 154M206 160l10-6"/></svg><span>Cat eye suave</span></button><button type="button" class="btn-marco" data-m="geo" aria-pressed="false" aria-label="Marco Geométrico"><svg viewBox="76 144 148 50" aria-hidden="true"><path class="fr-ico" d="M104 152h26l14 16-14 16h-26l-14-16zM170 152h26l14 16-14 16h-26l-14-16zM144 168h12M90 164 80 160M210 164l10-4"/></svg><span>Geométrico</span></button><button type="button" class="btn-marco" data-m="red" aria-pressed="false" aria-label="Marco Redondo"><svg viewBox="76 144 148 50" aria-hidden="true"><path class="fr-ico" d="M94 168a22 22 0 1 0 44 0a22 22 0 1 0-44 0ZM162 168a22 22 0 1 0 44 0a22 22 0 1 0-44 0ZM138 166q12-6 24 0M94 164 84 160M206 164l10-4"/></svg><span>Redondo</span></button><button type="button" class="btn-marco" data-m="ova" aria-pressed="false" aria-label="Marco Ovalado"><svg viewBox="76 144 148 50" aria-hidden="true"><path class="fr-ico" d="M92 168a24 14 0 1 0 48 0a24 14 0 1 0-48 0ZM160 168a24 14 0 1 0 48 0a24 14 0 1 0-48 0ZM140 166h20M92 164 82 160M208 164l10-4"/></svg><span>Ovalado</span></button></div>
+        <p class="veredicto" id="ver-marcos" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+  <div class="grid3 rev" style="margin-top:22px;grid-template-columns:repeat(3,1fr)">
+    <figure class="marco contiene"><img src="assets/anteojos-1.jpg" alt="Anteojos de sol ovalados finos de carey" loading="lazy"><figcaption>Fino y con ángulo</figcaption></figure>
+    <figure class="marco contiene"><img src="assets/anteojos-2.jpg" alt="Anteojos de sol ovalados de marco metálico" loading="lazy"><figcaption>Proporción justa</figcaption></figure>
+    <figure class="marco contiene"><img src="assets/anteojos-3.jpg" alt="Anteojos rectangulares de metal dorado" loading="lazy"><figcaption>Rectangular dorado</figcaption></figure>
+  </div>
+</section>
+
+<!-- ══════════════════ 05 MAKE UP Y UÑAS ══════════════════ -->
+<section class="wrap obs" id="makeup">
+  <p class="acto-v" aria-hidden="true">05 · Make up</p>
+  <div class="acto"><span class="num">05 / 10</span><span class="v-datos" data-scramble>Make up · labios · uñas</span></div>
+  <h2 class="display rev">De menos<br>a <span class="subrayado">más</span></h2>
+  <div class="grid2" style="margin-top:36px;align-items:start">
+    <ul class="rev d1 pasos">
+      <li><b>Base y corrector</b> en tono o subtono cercano a tu piel —neutro cálido—, solo donde se vea más oscuro.</li>
+      <li><b>Delineadores</b> para definir la forma de labios y ojos.</li>
+      <li><b>Pestañas</b>: en vez de arqueador, un sérum; y si querés más, un lifting.</li>
+      <li><b>Labiales y sombras</b> dentro de tu paleta de otoño cálido.</li>
+      <li><b>Aplicá de menos a más</b>: siempre se puede sumar.</li>
+    </ul>
+    <figure class="marco r169 rev d2 contiene"><img src="assets/make-base.jpg" alt="Correctores en tonos 10 natural, 20 beige y 30 peach" loading="lazy"><figcaption>Base · tonos neutro cálidos</figcaption></figure>
+  </div>
+  <div class="grid2" style="margin-top:34px;align-items:start">
+    <div class="rev"><figure class="marco r169 contiene"><img src="assets/make-rubor.jpg" alt="Ilustración de la aplicación del rubor del centro de la mirada hacia la sien" loading="lazy"><figcaption>Rubor</figcaption></figure>
+      <p style="font-size:15px;margin-top:12px">Del <strong>centro de la mirada hacia la sien</strong>. Un toque en la punta de la nariz y en la barbilla devuelve los perfiles.</p></div>
+    <div class="rev d1"><figure class="marco r169"><img src="assets/make-delineado.jpg" alt="Retrato con delineado de ojos definido" loading="lazy"><figcaption>Delineado</figcaption></figure>
+      <p style="font-size:15px;margin-top:12px">La definición sale del delineado: <strong>por fuera</strong> agranda el ojo, <strong>por dentro</strong> lo reduce.</p></div>
+  </div>
+
+  <h3 class="rev" style="margin-top:64px">Tus colores de make up</h3>
+  <p class="rev d1" style="font-size:15px;margin-top:8px;max-width:62ch">Los labiales tienen colores más precisos que el resto de los productos, donde texturas y transparencias cambian el efecto. La lectura es la de tu paleta: <strong>terracotas, corales, ladrillos y nudes tostados</strong>. Te apagan los rojos cereza, violáceos, rosados fríos y apagados, los muy oscuros y los nacarados fríos o plateados.</p>
+  <div class="labios rev d2" aria-label="Tonos de labios de referencia"><span style="background:#C8553D" title="Terracota"></span><span style="background:#B5452F" title="Ladrillo"></span><span style="background:#D9734E" title="Coral tostado"></span><span style="background:#A0522F" title="Óxido"></span><span style="background:#B97435" title="Canela"></span><span style="background:#8C3B2A" title="Rojo tierra"></span></div>
+  <div class="grid3 rev d2" style="margin-top:22px">
+    <figure class="marco r34 contiene"><img src="assets/make-labiales.jpg" alt="Cinco labiales MAC en tonos terracota y rojos cálidos" loading="lazy"><figcaption>Rojos y terracotas cálidos</figcaption></figure>
+    <figure class="marco r34 contiene"><img src="assets/make-upper-hand.jpg" alt="Labial líquido Revlon tono Upper Hand 003" loading="lazy"><figcaption>Upper Hand · 003</figcaption></figure>
+    <figure class="marco r34 contiene"><img src="assets/make-mascara-tear.jpg" alt="Labial líquido Maybelline tono Mascara Tear 20" loading="lazy"><figcaption>Mascara Tear · 20</figcaption></figure>
+  </div>
+
+  <div class="grid2" style="margin-top:64px;align-items:center">
+    <figure class="marco r34 rev contiene" style="max-width:420px"><img src="assets/unas.jpg" alt="Carta de esmaltes otoño cálido: terracota, burnt orange, marrón, oliva, bordó, mostaza, nude, cobre" loading="lazy"><figcaption>Uñas otoño cálido</figcaption></figure>
+    <div class="rev d1">
+      <h3>Uñas: todo vale</h3>
+      <p style="font-size:15px;margin-top:10px;max-width:50ch">Tomá como referencia la paleta entera: mate, brillante, brillo transparente o metalizado. En nail art, como en las estampas, que los tonos que se combinan sean tuyos. Y si solo querés un brillo prolijo, fijate que su leve tinte esté en armonía con tus colores y tu piel.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ 06 TU SILUETA ══════════════════ -->
+<section class="wrap obs" id="silueta">
+  <p class="acto-v" aria-hidden="true">06 · Tu silueta</p>
+  <div class="acto"><span class="num">06 / 10</span><span class="v-datos" data-scramble>Tu silueta · bloques corporales</span></div>
+  <h2 class="display rev">Simetría vertical,<br>cintura <span class="subrayado">definida</span></h2>
+  <div class="grid2" style="margin-top:30px;align-items:start">
+    <p class="lead rev d1"><strong>Hombros y cadera en equilibrio</strong>: no hay predominancia de arriba sobre abajo, ni al revés.</p>
+    <p class="rev d2" style="font-size:15px">Tu <strong>cintura definida</strong> es el foco de atención natural de tu silueta: arma una línea muy femenina. Dividir el cuerpo en bloques te ayuda a buscar el efecto que quieras al vestir cada uno, jugando con los focos que elijas.</p>
+  </div>
+
+  <div class="inst rev d2" id="inst-bloques" style="margin-top:36px">
+    <div class="inst-cab">
+      <p class="v-datos">Tus cuatro bloques</p>
+      <p class="inst-lec">Un foco a la vez</p>
+    </div>
+    <div class="bloques-grid">
+      <svg class="cuerpo" viewBox="0 0 214 384" role="radiogroup" aria-label="Los cuatro bloques de tu cuerpo"><rect class="banda" id="bn-0" x="14" y="0" width="172" height="104" rx="3"/><rect class="banda" id="bn-1" x="14" y="104" width="172" height="96" rx="3"/><rect class="banda" id="bn-2" x="14" y="200" width="172" height="72" rx="3"/><rect class="banda" id="bn-3" x="14" y="272" width="172" height="100" rx="3"/><path class="fig" d="M100 20c-11 0-18 8-18 20s7 21 18 21 18-9 18-21-7-20-18-20Z"/><path class="fig" d="M94 60v12c-12 3-22 6-27 14M106 60v12c12 3 22 6 27 14"/><path class="fig" d="M67 86c-3 24-6 44-9 66-1 8 8 9 10 2l9-50M133 86c3 24 6 44 9 66 1 8-8 9-10-2l-9-50"/><path class="fig" d="M80 96c-2 20 0 36 6 52 4 12-2 30-10 52M120 96c2 20 0 36-6 52-4 12 2 30 10 52"/><path class="fig" d="M76 200c-2 40 4 80 8 112 2 16 2 30 2 42M124 200c2 40-4 80-8 112-2 16-2 30-2 42M100 226c-2 30-4 60-6 88-1 14-2 28-2 40M100 226c2 30 4 60 6 88 1 14 2 28 2 40"/><path class="fig" d="M86 354h-14M114 354h14"/><path class="fig" d="M86 148q14 6 28 0" style="stroke:var(--ultramar)"/><line class="corte" x1="14" y1="104" x2="186" y2="104"/><line class="corte" x1="14" y1="200" x2="186" y2="200"/><line class="corte" x1="14" y1="272" x2="186" y2="272"/><text class="rot-b" id="rb-0" x="192" y="56.0">B1</text><text class="rot-b" id="rb-1" x="192" y="156.0">B2</text><text class="rot-b" id="rb-2" x="192" y="240.0">B3</text><text class="rot-b" id="rb-3" x="192" y="326.0">B4</text><rect class="zona" role="radio" tabindex="0" aria-checked="true" aria-label="Bloque B1, del busto hacia arriba" data-b="0" x="14" y="0" width="172" height="104" fill="transparent"/><rect class="zona" role="radio" tabindex="-1" aria-checked="false" aria-label="Bloque B2, del busto a la cadera" data-b="1" x="14" y="104" width="172" height="96" fill="transparent"/><rect class="zona" role="radio" tabindex="-1" aria-checked="false" aria-label="Bloque B3, de la cadera a las rodillas" data-b="2" x="14" y="200" width="172" height="72" fill="transparent"/><rect class="zona" role="radio" tabindex="-1" aria-checked="false" aria-label="Bloque B4, de las rodillas a los pies" data-b="3" x="14" y="272" width="172" height="100" fill="transparent"/></svg>
+      <div class="bloques-lado">
+        <p class="v-datos" id="bl-cod">B1</p>
+        <h4 class="bl-tit" id="bl-tit"></h4>
+        <p class="bl-zona v-datos chica" id="bl-zona"></p>
+        <p class="bl-txt" id="bl-txt" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid3" style="margin-top:40px;align-items:start">
+    <div class="rev"><figure class="marco r34 revela"><img src="assets/silueta-tiro-alto.jpg" alt="Pantalón marrón de tiro alto con camisa celeste" loading="lazy"><figcaption>Tiro alto</figcaption></figure>
+      <p style="font-size:15px;margin-top:12px"><strong>Pantalones y jeans</strong> — el tiro alto es tu aliado directo: alarga las piernas y acompaña la cintura. Con algo de stretch o rígido, que acompañe la forma de la cadera y la cola.</p></div>
+    <div class="rev d1"><figure class="marco r34 revela"><img src="assets/silueta-tapado-2.jpg" alt="Tapado verde a la pantorrilla sobre base oscura" loading="lazy"><figcaption>Tapado a la pantorrilla</figcaption></figure>
+      <p style="font-size:15px;margin-top:12px"><strong>Tapados y abrigos</strong> — el largo ideal es a la rodilla o a la pantorrilla. Si elegís uno a los tobillos, usalo abierto y con base monocromática debajo: suma longitud en vez de cortar.</p></div>
+    <div class="rev d2"><figure class="marco r34 revela"><img src="assets/silueta-monocromo.jpg" alt="Look monocromático naranja de arriba a abajo" loading="lazy"><figcaption>Un solo color</figcaption></figure>
+      <p style="font-size:15px;margin-top:12px"><strong>Color</strong> — vestir un solo color de arriba a abajo te da continuidad y alarga la figura. Es tu herramienta más simple, y ya la tenés incorporada.</p></div>
+  </div>
+
+  <div class="card borde rev" style="margin-top:40px">
+    <p class="v-datos" style="margin-bottom:10px;color:var(--ultramar)">Tus talles</p>
+    <h3>XS o XXS, según la marca</h3>
+    <p style="font-size:15px;margin-top:10px">La variación entre marcas es real: conviene probarte antes de comprar o chequear la tabla de talles online. Tu shop ya filtra por ese talle.</p>
+  </div>
+</section>
+
+<!-- ══════════════════ 07 TU ESTILO ══════════════════ -->
+<section class="wrap obs" id="estilo">
+  <p class="acto-v" aria-hidden="true">07 · Tu estilo</p>
+  <div class="acto"><span class="num">07 / 10</span><span class="v-datos" data-scramble>Tu estilo · tres capas</span></div>
+  <h2 class="display rev">Natural de base,<br>clásica de estructura,<br><span class="subrayado">romántica</span> de ocasión</h2>
+  <p class="lead rev d1" style="margin-top:28px;max-width:58ch">Tu estilo combina tres capas con peso real. No elegís una: cada una tiene su lugar en tu semana.</p>
+  <div class="capas" style="margin-top:40px">
+    <article class="capa rev">
+      <p class="v-datos">Capa 1 · Natural</p><h3>La base</h3>
+      <p style="font-size:15px;margin-top:6px">Comodidad, textiles nobles, lo que se ve fácil. Tu punto de partida de todos los días.</p>
+      <div class="capa-fotos"><figure class="marco r34 revela"><img src="assets/estilo-natural-0.jpg" alt="Look natural: jean, camisa celeste y gorra, en una mesa al aire libre" loading="lazy"></figure><figure class="marco r34 revela"><img src="assets/estilo-natural-1.jpg" alt="Musculosa blanca con pantalón ancho claro" loading="lazy"></figure><figure class="marco r34 revela"><img src="assets/estilo-natural-3.jpg" alt="Sweater negro con jean y cartera, en una cocina" loading="lazy"></figure></div>
+    </article>
+    <article class="capa rev d1">
+      <p class="v-datos">Capa 2 · Clásico</p><h3>La estructura</h3>
+      <p style="font-size:15px;margin-top:6px">Blazer, camisa, trench, mocasín: la forma que ordena lo natural y le da presencia.</p>
+      <div class="capa-fotos"><figure class="marco r34 revela"><img src="assets/estilo-clasico-1.jpg" alt="Blazer beige con camisa blanca y pantalón negro" loading="lazy"></figure><figure class="marco r34 revela"><img src="assets/estilo-clasico-2.jpg" alt="Trench beige con jean y bailarinas" loading="lazy"></figure><figure class="marco r34 revela"><img src="assets/estilo-clasico-3.jpg" alt="Chaleco rojo sobre camisa con jean" loading="lazy"></figure></div>
+    </article>
+    <article class="capa rev d2">
+      <p class="v-datos">Capa 3 · Romántico</p><h3>La ocasión</h3>
+      <p style="font-size:15px;margin-top:6px">Mangas con volumen, estampa floral, falda con movimiento: el lenguaje que reservás para lo especial.</p>
+      <div class="capa-fotos"><figure class="marco r34 revela"><img src="assets/estilo-romantico-1.jpg" alt="Blusa blanca de mangas abullonadas con falda estampada" loading="lazy"></figure><figure class="marco r34 revela"><img src="assets/estilo-romantico-2.jpg" alt="Look con falda cuadrillé sentada en una escalera" loading="lazy"></figure><figure class="marco r34 revela"><img src="assets/estilo-romantico-3.jpg" alt="Blusa rosa con jean y anteojos de color" loading="lazy"></figure></div>
+    </article>
+  </div>
+
+  <div class="grid2" style="margin-top:56px;align-items:start">
+    <div class="card rev"><p class="v-datos" style="margin-bottom:10px">Entre semana</p>
+      <p style="font-size:15px">En el trabajo y en el día a día con Fran elegís <strong>practicidad</strong>: conjuntos cómodos, jeans y camisas, blazers con blusas, accesorios mínimos. Resolver rápido y sentirte bien.</p></div>
+    <div class="card rev d1"><p class="v-datos" style="margin-bottom:10px">En los eventos</p>
+      <p style="font-size:15px">Te permitís otra cosa: <strong>un vestido con detalle, un color fuerte, un taco</strong>. Ahí sí hay tiempo y ganas de pensarlo. Esa lógica —que ya es tuya— es la base de la estrategia que sigue.</p></div>
+  </div>
+</section>
+
+<!-- ══════════════════ 08 TU COSTADO ARTÍSTICO (nocturna) ══════════════════ -->
+<section class="nocturna obs" id="universo" style="padding-block:0">
+  <div class="mq" aria-hidden="true"><span>
+    ROMÁNTICO · DRAMÁTICO · COLORES VIVOS · MÚSICA · TIM BURTON · EMOCIÓN · CLÁSICO + DRAMA &nbsp;·&nbsp;
+    ROMÁNTICO · DRAMÁTICO · COLORES VIVOS · MÚSICA · TIM BURTON · EMOCIÓN · CLÁSICO + DRAMA &nbsp;·&nbsp;
+  </span></div>
+  <div class="wrap" style="padding-block:clamp(72px,11vh,140px)">
+    <p class="acto-v" aria-hidden="true" style="color:var(--g50)">08 · Tu costado artístico</p>
+    <div class="acto"><span class="num">08 / 10</span><span class="v-datos" data-scramble>Tu costado artístico</span></div>
+    <h2 class="display rev">Lo que te<br><span class="subrayado">emociona</span></h2>
+    <p class="lead rev d1" style="margin-top:28px;max-width:60ch">Tu costado romántico —y también algo de dramático— no aparece de la nada: sale de tu sensibilidad por el arte. Los colores vivos, la música, directores como <strong>Tim Burton</strong>, esa capacidad de emocionarte con lo que ves y escuchás.</p>
+    <p class="rev d2" style="font-size:15px;margin-top:16px;max-width:60ch;color:var(--g25)">Vale la pena animarte a traerlo un poco más seguido a tu imagen —no para cambiar tu base, sino para sumarle esa emoción que ya buscás, de forma intuitiva, en tus otras elecciones.</p>
+
+    <h3 class="rev" style="margin-top:56px"><span class="ac">Dramático</span> — el contraste</h3>
+    <div class="grid3 rev d1" style="margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
+      <figure class="marco r34 revela"><img src="assets/estilo-dramatico-1.jpg" alt="Blazer naranja con cartera mostaza, entre columnas" loading="lazy"><figcaption>Color pleno</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/estilo-dramatico-2.jpg" alt="Sweater celeste con pantalón cuadrillé y zapatos rojos" loading="lazy"><figcaption>Gráfico + color</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/estilo-dramatico-3.jpg" alt="Campera de cuero negra con sweater rojo y anteojos blancos" loading="lazy"><figcaption>Cuero + rojo</figcaption></figure>
+    </div>
+    <h3 class="rev" style="margin-top:48px"><span class="ac">Clásico + drama</span> — tu cruce</h3>
+    <p class="rev d1" style="font-size:15px;margin-top:8px;max-width:56ch;color:var(--g25)">La estructura de siempre con un gesto que sorprende: un color fuera de lo esperado, una textura, un zapato.</p>
+    <div class="grid3 rev d2" style="margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
+      <figure class="marco r34 revela"><img src="assets/estilo-clasdrama-1.jpg" alt="Blazer gris con jean y cartera verde" loading="lazy"><figcaption>Sastrería + un acento</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/estilo-clasdrama-2.jpg" alt="Campera rosa con pantalón verde oliva y zapatillas" loading="lazy"><figcaption>Dos colores que se hablan</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/estilo-clasdrama-3.jpg" alt="Sweater verde oliva con pantalón gris y zapatos rojos" loading="lazy"><figcaption>El zapato como foco</figcaption></figure>
+    </div>
+    <blockquote class="cita rev" style="margin-top:56px;border-color:var(--menta)">«Todo lo que pide más tiempo lo reservás para cuando corresponde; en el día a día, lo práctico. Esa lógica ya es tuya.»</blockquote>
+  </div>
+</section>
+
+<!-- ══════════════════ pregunta ══════════════════ -->
+<section class="pregunta wrap obs" aria-label="Transición">
+  <p class="v-datos rev" data-scramble>Antes de abrir el placard</p>
+  <p class="display rev d1" style="font-size:clamp(34px,5.5vw,72px);margin-top:18px">¿Qué querés<br>que se <span class="ac">sienta</span> hoy?</p>
+</section>
+
+<!-- ══════════════════ 09 APLICACIÓN DEL COLOR ══════════════════ -->
+<section class="wrap obs" id="aplicacion">
+  <p class="acto-v" aria-hidden="true">09 · Aplicar el color</p>
+  <div class="acto"><span class="num">09 / 10</span><span class="v-datos" data-scramble>Aplicación del color · 4 niveles</span></div>
+  <h2 class="display rev">De la lista<br>al <span class="subrayado">criterio</span></h2>
+  <p class="lead rev d1" style="margin-top:28px;max-width:60ch">Tu paleta no se memoriza: se lee. Cuatro preguntas, de la más técnica a la más tuya, para decidir cualquier color nuevo.</p>
+
+  <ol class="niveles-c rev d2">
+    <li><span class="nc">01</span><div><b>Color</b><i>¿Qué características tienen tus colores?</i>
+      <p>Mirá tu paleta desde cuatro ejes. Un color nuevo que se parece a tu paleta en los cuatro, casi siempre te va a quedar bien.</p>
+      <div class="ejes">
+        <div><span class="v-datos chica">Temperatura</span><strong>Cálida</strong><em>Tira al amarillo y al naranja: te ilumina la piel.</em></div>
+        <div><span class="v-datos chica">Valor</span><strong>Medio</strong><em>Ni muy claros ni muy oscuros, en general.</em></div>
+        <div><span class="v-datos chica">Brillantez</span><strong>Media-baja</strong><em>Parecen más saturados: el ojo reacciona más a los cálidos.</em></div>
+        <div><span class="v-datos chica">Contraste</span><strong>Medio</strong><em>Colores que combinan entre sí con naturalidad.</em></div>
+      </div></div></li>
+    <li><span class="nc">02</span><div><b>Percepción</b><i>¿Qué pasa cuando lo pongo cerca de mi rostro?</i>
+      <p>Ningún color existe solo: cambia con tu piel, tu pelo, la luz y lo que llevás al lado. La prueba real es directa —poné el color cerca de tu cara y mirá: <strong>¿te ilumina o te apaga? ¿resalta tus ojos o los opaca? ¿el contraste se ve limpio o se pierde?</strong> Ya lo hicimos juntas en el segundo encuentro: ahora es tuyo.</p></div></li>
+    <li><span class="nc">03</span><div><b>Expresión</b><i>¿Qué quiero producir visualmente?</i>
+      <p>Una decisión de diseño. El círculo cromático ordena los colores según su relación, y según cómo combines los de tu paleta, el resultado se lee distinto. Probalo abajo.</p></div></li>
+    <li><span class="nc">04</span><div><b>Emoción</b><i>¿Qué querés sentir?</i>
+      <p>Además de quedarte bien, los colores comunican. El <strong>mostaza</strong> transmite entusiasmo y calidez; el <strong>verde oliva</strong>, calma y equilibrio; el <strong>terracota</strong>, fuerza y seguridad.</p></div></li>
+  </ol>
+
+  <div class="inst rev" id="inst-armonia" style="margin-top:48px">
+    <div class="inst-cab">
+      <p class="v-datos">El armonizador · nivel 3, con tus colores</p>
+      <p class="inst-lec"><span id="arm-cont">1</span> / 7 armonías</p>
+    </div>
+    <div class="arm-sel" role="radiogroup" aria-label="Las siete armonías de color"><button type="button" class="arm-b" role="radio" aria-checked="true" tabindex="0" data-a="0">Análoga</button><button type="button" class="arm-b" role="radio" aria-checked="false" tabindex="-1" data-a="1">Complementaria</button><button type="button" class="arm-b" role="radio" aria-checked="false" tabindex="-1" data-a="2">Adyacente</button><button type="button" class="arm-b" role="radio" aria-checked="false" tabindex="-1" data-a="3">Tríada</button><button type="button" class="arm-b" role="radio" aria-checked="false" tabindex="-1" data-a="4">Tétrada</button><button type="button" class="arm-b" role="radio" aria-checked="false" tabindex="-1" data-a="5">Monocromática</button><button type="button" class="arm-b" role="radio" aria-checked="false" tabindex="-1" data-a="6">Color puente</button></div>
+    <div class="arm-cuerpo">
+      <div>
+        <div class="arm-barra" id="arm-barra" aria-hidden="true"></div>
+        <p class="arm-lec" id="arm-lec" role="status" aria-live="polite"></p>
+      </div>
+      <div class="arm-fotos" id="arm-fotos"></div>
+    </div>
+  </div>
+
+  <h3 class="rev" style="margin-top:64px">Lo que dice cada color</h3>
+  <p class="rev d1" style="font-size:15px;margin-top:8px;max-width:62ch">La psicología del color comparte estos significados a nivel colectivo. Y cada persona puede tener su propia lectura de un color —un recuerdo, una etapa—: esa lectura es tan válida como la colectiva.</p>
+  <div class="emociones rev d2">
+    <div><i style="background:#FFFFFF;border:1px solid var(--g25)"></i><b>Blanco</b><span>pureza, optimismo, frescura, simplicidad</span></div>
+    <div><i style="background:#F2C230"></i><b>Amarillo</b><span>alegría, energía positiva, diversión, innovación</span></div>
+    <div><i style="background:#E87830"></i><b>Naranja</b><span>entusiasmo, emoción, calidez, alegría</span></div>
+    <div><i style="background:#C2383A"></i><b>Rojo</b><span>fortaleza, pasión, determinación, deseo</span></div>
+    <div><i style="background:#E4A0AE"></i><b>Rosa</b><span>romance, delicadeza</span></div>
+    <div><i style="background:#805898"></i><b>Púrpura</b><span>sabiduría, elegancia, serenidad, sensualidad</span></div>
+    <div><i style="background:#4A8A5A"></i><b>Verde</b><span>naturaleza, esperanza, equilibrio, estabilidad</span></div>
+    <div><i style="background:#3E6EA8"></i><b>Azul</b><span>calma, libertad, armonía, seriedad</span></div>
+    <div><i style="background:#1C1B1A"></i><b>Negro</b><span>misterio, sobriedad, poder, formalidad</span></div>
+  </div>
+  <blockquote class="cita rev" style="margin-top:52px">«Tu paleta técnica te da el marco; dentro de ese marco, los colores que realmente uses son los que elijas vos.»</blockquote>
+</section>
+
+<!-- ══════════════════ 10 TU SISTEMA (percheros) ══════════════════ -->
+<section class="obs" id="niveles" style="padding-block:0">
+  <div class="wrap" style="padding-block:clamp(72px,11vh,140px) clamp(30px,4vh,50px)">
+    <p class="acto-v" aria-hidden="true">10 · Tu sistema</p>
+    <div class="acto"><span class="num">10 / 10</span><span class="v-datos" data-scramble>Tu sistema · base, puente, expresión</span></div>
+    <h2 class="display rev">Tres percheros,<br>cero <span class="subrayado">esfuerzo</span></h2>
+    <p class="lead rev d1" style="margin-top:28px;max-width:58ch">La prioridad es sostener tu comodidad. Por eso la estrategia no suma prendas al azar: se organiza en tres niveles, para que cada mañana sepas de dónde sacar cada pieza.</p>
+  </div>
+
+  <div class="percha"><div class="wrap inner">
+    <div>
+      <p class="kanji" aria-hidden="true">80%</p>
+      <p class="v-datos" style="margin-top:10px">Nivel 1 · Base</p>
+      <h3 style="margin-top:8px">Neutros de calidad, el 80% de tu semana</h3>
+      <p style="font-size:15px;margin-top:10px;max-width:44ch">Básicos versátiles en crudo, camel, negro y azul marino: pantalón de tiro alto, blazer, blusas de corte tradicional. <strong>Calidad sobre cantidad</strong>: pocas piezas bien hechas, que combinen entre sí y aguanten tu rutina real —oficina y depósito incluidos—.</p>
+      <div class="intensidad" aria-label="Intensidad de color 1 de 3"><i class="on"></i><i></i><i></i></div>
+    </div>
+    <div class="fotos">
+      <figure class="marco r34 revela"><img src="assets/arm-mono-2.jpg" alt="Conjunto crudo monocromático de blazer y pantalón ancho" loading="lazy"><figcaption>Crudo de arriba a abajo</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/estilo-clasico-1.jpg" alt="Blazer beige con camisa blanca y pantalón negro" loading="lazy"><figcaption>Blazer + blusa</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/arm-mono-3.jpg" alt="Traje chocolate con cartera roja" loading="lazy"><figcaption>Chocolate, el neutro con calidez</figcaption></figure>
+    </div>
+  </div></div>
+
+  <div class="percha"><div class="wrap inner">
+    <div>
+      <p class="kanji" aria-hidden="true">+1</p>
+      <p class="v-datos" style="margin-top:10px">Nivel 2 · Puente</p>
+      <h3 style="margin-top:8px">Una prenda de color, bajo esfuerzo</h3>
+      <p style="font-size:15px;margin-top:10px;max-width:44ch">Una o dos piezas de color con textura o corte interesante —un cárdigan, una blusa, un chaleco—, siempre apoyadas sobre tu base neutra. <strong>No se piensan, se suman</strong>: el color hace todo el trabajo de darte alegría.</p>
+      <div class="intensidad" aria-label="Intensidad de color 2 de 3"><i class="on"></i><i class="on"></i><i></i></div>
+    </div>
+    <div class="fotos">
+      <figure class="marco r34 revela"><img src="assets/exp-chaleco.jpg" alt="Chaleco crudo sobre musculosa con pantalón oliva" loading="lazy"><figcaption>El chaleco</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/exp-blusa.jpg" alt="Blusa coral con encaje y jean" loading="lazy"><figcaption>La blusa coral</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/arm-adya-1.jpg" alt="Sweater mostaza con pantalón verde oliva" loading="lazy"><figcaption>El sweater mostaza</figcaption></figure>
+    </div>
+  </div></div>
+
+  <div class="percha"><div class="wrap inner">
+    <div>
+      <p class="kanji" aria-hidden="true">★</p>
+      <p class="v-datos" style="margin-top:10px">Nivel 3 · Expresión</p>
+      <h3 style="margin-top:8px">Accesorios statement: el mayor impacto, el menor esfuerzo</h3>
+      <p style="font-size:15px;margin-top:10px;max-width:44ch">Acá vive el color más fuerte: pañuelos, aros, anillos, collares, pines, llaveros, coleros, carteras, medias, zapatos y cinturones de calidad. <strong>Cambiás un accesorio y cambiás el look entero</strong>, sin comprar ni pensar una prenda nueva. Es también tu lugar para las ocasiones especiales.</p>
+      <div class="intensidad" aria-label="Intensidad de color 3 de 3"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+    </div>
+    <div class="fotos">
+      <figure class="marco r34 revela"><img src="assets/exp-zapatos-rojos.jpg" alt="Zapatos de charol rojo" loading="lazy"><figcaption>El zapato</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/exp-anillos.jpg" alt="Anillos dorados con piedras de color" loading="lazy"><figcaption>Los anillos</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/exp-collares.jpg" alt="Collares de mostacillas de colores sobre remera blanca" loading="lazy"><figcaption>Los collares</figcaption></figure>
+    </div>
+  </div></div>
+
+  <div class="wrap" style="padding-block:clamp(40px,6vh,70px) clamp(72px,11vh,140px);background:var(--papel);position:relative;z-index:1">
+    <div class="inst rev vis" id="inst-regulador">
+      <div class="inst-cab">
+        <p class="v-datos">Tu semana · el regulador</p>
+        <p class="inst-lec"><span id="reg-cont">01</span> / 18 combinaciones</p>
+      </div>
+      <div class="ctx-sel" role="radiogroup" aria-label="Los seis contextos de tu semana"><button type="button" class="ctx" role="radio" aria-checked="true" tabindex="0" data-c="0">Oficina</button><button type="button" class="ctx" role="radio" aria-checked="false" tabindex="-1" data-c="1">Depósito</button><button type="button" class="ctx" role="radio" aria-checked="false" tabindex="-1" data-c="2">Día con Fran</button><button type="button" class="ctx" role="radio" aria-checked="false" tabindex="-1" data-c="3">Reunión importante</button><button type="button" class="ctx" role="radio" aria-checked="false" tabindex="-1" data-c="4">Fin de semana</button><button type="button" class="ctx" role="radio" aria-checked="false" tabindex="-1" data-c="5">Evento</button></div>
+      <div class="pista">
+        <div class="riel" aria-hidden="true"></div>
+        <div class="aguja" id="reg-aguja" aria-hidden="true"></div>
+        <div class="paradas" role="radiogroup" aria-label="Los tres niveles"><button type="button" class="parada" role="radio" aria-checked="false" tabindex="-1" data-n="0"><span class="k" aria-hidden="true">80%</span><span class="nb">Base</span><span class="punto" id="pt-0" aria-hidden="true"></span><span class="edo" id="ed-0"></span></button><button type="button" class="parada" role="radio" aria-checked="false" tabindex="-1" data-n="1"><span class="k" aria-hidden="true">+1</span><span class="nb">Puente</span><span class="punto" id="pt-1" aria-hidden="true"></span><span class="edo" id="ed-1"></span></button><button type="button" class="parada" role="radio" aria-checked="false" tabindex="-1" data-n="2"><span class="k" aria-hidden="true">★</span><span class="nb">Expresión</span><span class="punto" id="pt-2" aria-hidden="true"></span><span class="edo" id="ed-2"></span></button></div>
+      </div>
+      <p class="reg-lec" id="reg-lec" role="status" aria-live="polite"></p>
+    </div>
+
+    <h3 class="rev" style="margin-top:72px">Complementos</h3>
+    <p class="rev d1" style="font-size:15px;margin-top:8px;max-width:56ch">El pañuelo es tu comodín: al cuello, en el cinto, atado a la cartera. Y el dorado, en todo lo que brilla.</p>
+    <div class="grid3 rev d2" style="margin-top:22px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
+      <figure class="marco r34 revela"><img src="assets/comp-panuelo-cuello.jpg" alt="Pañuelo verde anudado al cuello con anteojos oscuros" loading="lazy"><figcaption>Pañuelo al cuello</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/comp-panuelo-cinto.jpg" alt="Pañuelo usado como cinturón en un pantalón beige" loading="lazy"><figcaption>Pañuelo como cinto</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/comp-panuelo-cartera.jpg" alt="Pañuelo naranja atado a una cartera verde" loading="lazy"><figcaption>Pañuelo en la cartera</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/comp-panuelos.jpg" alt="Pañuelos de colores colgados" loading="lazy"><figcaption>De buena tela</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/comp-collar.jpg" alt="Collares superpuestos de piedras verdes y dorado" loading="lazy"><figcaption>Capas de collares</figcaption></figure>
+      <figure class="marco r34 revela"><img src="assets/comp-anillos.jpg" alt="Anillos dorados de sello" loading="lazy"><figcaption>Oro en las manos</figcaption></figure>
+    </div>
+
+    <div class="grid2" style="margin-top:64px;align-items:center">
+      <figure class="marco r34 rev" style="max-width:380px"><img src="assets/juego-visual.jpg" alt="Chaleco estampado sobre camisa marrón y jean" loading="lazy"><figcaption>Juego visual</figcaption></figure>
+      <div class="rev d1">
+        <h3>Juego visual</h3>
+        <p style="font-size:15px;margin-top:8px">Las herramientas para que un look tenga algo que mirar:</p>
+        <ul style="font-size:15px;margin-top:10px;padding-left:20px;display:grid;gap:6px">
+          <li>Estampas</li><li>Contrastes de color, texturas y transparencias</li><li>Volúmenes y formas distintos —por ejemplo, hombreras—</li><li>Mostrar piel</li><li>Accesorios que interactúan con los bloques</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="rev" style="margin-top:64px">Focos de atención</h3>
+    <p class="rev d1" style="font-size:15px;margin-top:8px;max-width:56ch">Un punto del look pide la mirada y todo lo demás lo sostiene. Pasá el cursor: cada foto tiene un foco distinto.</p>
+    <div class="focos rev d2"><figure class="marco r34 foco"><img src="assets/foco-01.jpg" alt="Look con foco de atención: el chaleco estampado" loading="lazy"><figcaption>Foco: el chaleco estampado</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-02.jpg" alt="Look con foco de atención: la remera roja" loading="lazy"><figcaption>Foco: la remera roja</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-03.jpg" alt="Look con foco de atención: el zapato rojo" loading="lazy"><figcaption>Foco: el zapato rojo</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-04.jpg" alt="Look con foco de atención: la trama a rayas" loading="lazy"><figcaption>Foco: la trama a rayas</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-05.jpg" alt="Look con foco de atención: el cuello alto" loading="lazy"><figcaption>Foco: el cuello alto</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-06.jpg" alt="Look con foco de atención: la bota tejana" loading="lazy"><figcaption>Foco: la bota tejana</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-07.jpg" alt="Look con foco de atención: el pañuelo rojo" loading="lazy"><figcaption>Foco: el pañuelo rojo</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-08.jpg" alt="Look con foco de atención: la cartera de vaca" loading="lazy"><figcaption>Foco: la cartera de vaca</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-09.jpg" alt="Look con foco de atención: el zapato amarillo" loading="lazy"><figcaption>Foco: el zapato amarillo</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-10.jpg" alt="Look con foco de atención: las medias blancas" loading="lazy"><figcaption>Foco: las medias blancas</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-11.jpg" alt="Look con foco de atención: el mocasín rojo" loading="lazy"><figcaption>Foco: el mocasín rojo</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-12.jpg" alt="Look con foco de atención: la cartera de color" loading="lazy"><figcaption>Foco: la cartera de color</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-13.jpg" alt="Look con foco de atención: el cuello azul" loading="lazy"><figcaption>Foco: el cuello azul</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-14.jpg" alt="Look con foco de atención: el camel sobre negro" loading="lazy"><figcaption>Foco: el camel sobre negro</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-15.jpg" alt="Look con foco de atención: el tejido rombos" loading="lazy"><figcaption>Foco: el tejido rombos</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-16.jpg" alt="Look con foco de atención: el tapado rojo" loading="lazy"><figcaption>Foco: el tapado rojo</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-17.jpg" alt="Look con foco de atención: la remera naranja" loading="lazy"><figcaption>Foco: la remera naranja</figcaption></figure><figure class="marco r34 foco"><img src="assets/foco-18.jpg" alt="Look con foco de atención: el saco de cuadros" loading="lazy"><figcaption>Foco: el saco de cuadros</figcaption></figure></div>
+
+    <h3 class="rev" style="margin-top:72px">Combinación de estampas</h3>
+    <div class="grid2" style="margin-top:18px;align-items:start">
+      <div class="rev d1">
+        <ul class="pasos">
+          <li><b>Leé los tonos</b> de cada estampa antes de combinar: es la base de todo.</li>
+          <li><b>Lisos y accesorios</b>: tomá el color con menos presencia en la estampa y potencialo ahí —zapatos, cartera, la prenda lisa que la acompaña—.</li>
+          <li><b>Tamaño de trama</b>: combiná escalas distintas —una línea fina con una gruesa— para que no compitan.</li>
+          <li><b>Total print</b>: si combinás dos prendas del mismo estampado, la tela tiene que ser idéntica. Compralas juntas.</li>
+          <li><b>Cerca del rostro</b>, estampas con mayoría de colores de tu paleta. Los contrastes medios o marcados —animal print en tonos tierra, cuadros camel y chocolate— acompañan tu intensidad mejor que un estampado frío o muy suave.</li>
+        </ul>
+      </div>
+      <div class="rev d2">
+        <p class="v-datos" style="margin-bottom:10px">La regla 60 / 30 / 10</p>
+        <div class="regla603010" aria-label="Una estampa domina con 60%, otra aparece en 30%, un color liso cierra el 10%">
+          <span class="r60"><b>60%</b>estampa dominante</span><span class="r30"><b>30%</b>segunda estampa</span><span class="r10"><b>10</b>liso</span>
+        </div>
+        <div class="grid3" style="margin-top:16px;grid-template-columns:repeat(3,1fr);gap:10px">
+          <figure class="marco r34 revela"><img src="assets/estampa-5.jpg" alt="Conjunto de pied de poule con blusa animal print" loading="lazy"><figcaption>Dos tramas, dos escalas</figcaption></figure>
+          <figure class="marco r34 revela"><img src="assets/estampa-6.jpg" alt="Lunares en dos escalas con cartera verde" loading="lazy"><figcaption>Lunares × lunares</figcaption></figure>
+          <figure class="marco r34 revela"><img src="assets/estampa-11.jpg" alt="Pantalón animal print con camisa celeste y pañuelo rojo" loading="lazy"><figcaption>Animal print tierra</figcaption></figure>
+        </div>
+      </div>
+    </div>
+    <div class="grid3 rev" style="margin-top:22px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px">
+      <figure class="marco r34 revela"><img src="assets/estampa-1.jpg" alt="Saco de tweed con pantalón negro" loading="lazy"></figure>
+      <figure class="marco r34 revela"><img src="assets/estampa-3.jpg" alt="Remera estampada con pantalón animal print" loading="lazy"></figure>
+      <figure class="marco r34 revela"><img src="assets/estampa-4.jpg" alt="Saco de cuadros marrón con remera naranja" loading="lazy"></figure>
+      <figure class="marco r34 revela"><img src="assets/estampa-8.jpg" alt="Sweater a rayas con jean blanco y cinto animal print" loading="lazy"></figure>
+      <figure class="marco r34 revela"><img src="assets/estampa-10.jpg" alt="Saco camel con pantalón animal print" loading="lazy"></figure>
+      <figure class="marco r34 revela"><img src="assets/estampa-12.jpg" alt="Sweater gris con pantalón animal print y zapatillas amarillas" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ TU RUTA ══════════════════ -->
+<section class="wrap obs" id="ruta">
+  <div class="acto"><span class="num">Plan de acción</span><span class="v-datos" data-scramble>Tu placard cápsula</span></div>
+  <h2 class="display rev">Primero la base,<br>después el <span class="subrayado">gesto</span></h2>
+  <p class="rev d1" style="margin-top:26px;max-width:62ch">Las piezas que conviene tener resueltas para que base, puente y expresión funcionen sin fricción:</p>
+  <ol class="rev d2" style="margin-top:36px;display:grid;gap:0;list-style:none"><li class="barra" style="grid-template-columns:44px 1fr;align-items:start"><span class="num" style="font-family:var(--display);font-weight:600;color:var(--ultramar)">01</span><div><strong>Blazer o tapado versátil en neutro</strong> — de buena calidad — camel, crudo o chocolate: tu prenda de inversión.</div></li><li class="barra" style="grid-template-columns:44px 1fr;align-items:start"><span class="num" style="font-family:var(--display);font-weight:600;color:var(--ultramar)">02</span><div><strong>2 o 3 pantalones de tiro alto</strong> — neutros: negro, camel, azul marino.</div></li><li class="barra" style="grid-template-columns:44px 1fr;align-items:start"><span class="num" style="font-family:var(--display);font-weight:600;color:var(--ultramar)">03</span><div><strong>Blusas y camisas de corte tradicional</strong> — en tus blancos cálidos y en los colores que ya sumaste.</div></li><li class="barra" style="grid-template-columns:44px 1fr;align-items:start"><span class="num" style="font-family:var(--display);font-weight:600;color:var(--ultramar)">04</span><div><strong>Un cárdigan o sweater de color</strong> — tu pieza puente: mostaza, oliva o terracota.</div></li><li class="barra" style="grid-template-columns:44px 1fr;align-items:start"><span class="num" style="font-family:var(--display);font-weight:600;color:var(--ultramar)">05</span><div><strong>Pañuelos o bufandas de color</strong> — de buena tela: tu comodín de expresión.</div></li><li class="barra" style="grid-template-columns:44px 1fr;align-items:start"><span class="num" style="font-family:var(--display);font-weight:600;color:var(--ultramar)">06</span><div><strong>Otros accesorios que te identifiquen</strong> — los que fuimos viendo: aros, anillos, collares, pines, en dorado.</div></li><li class="barra" style="grid-template-columns:44px 1fr;align-items:start;border-bottom:none"><span class="num" style="font-family:var(--display);font-weight:600;color:var(--ultramar)">07</span><div><strong>Zapatos o borcegos de cuero</strong> — de corte clásico y cómodos: aguantan oficina y depósito.</div></li></ol>
+
+  <div class="grid2" style="margin-top:52px">
+    <div class="card rev"><p class="v-datos" style="margin-bottom:10px">Tu registro de outfits</p>
+      <p style="font-size:15px">El ejercicio que sigue abierto. Un look por línea, en una nota del teléfono: <strong>fecha · ocasión · nivel (base / puente / expresión) · prendas · foco · comodidad 1–5</strong>. Entrena el criterio para encontrar el equilibrio que cada contexto pide: en qué situaciones te sentís más cómoda mostrando más o menos de tu registro colorido.</p></div>
+    <div class="card rev d1"><p class="v-datos" style="margin-bottom:10px">La cuenta de la cápsula</p>
+      <p style="font-size:15px">Con <strong>3 pantalones × 4 blusas o camisas × 1 blazer</strong> ya tenés 24 combinaciones de base. Sumá un cárdigan de color y dos pañuelos: el puente y la expresión multiplican sin comprar más ropa.</p></div>
+  </div>
+
+  <h3 class="rev" style="margin-top:72px" id="marcas">Tus marcas</h3>
+  <p class="rev d1" style="font-size:15px;margin-top:8px;max-width:62ch">Las 35 marcas que elegimos para vos, por rubro. Cada una dice para qué sirve en tu sistema.</p>
+  <div class="rev d2"><div class="rubros"><section class="rubro"><h4>Ropa <span>15</span></h4><ul><li><b><a href="https://demiracolo.com.ar/" target="_blank" rel="noopener">Demiracolo ↗</a></b><span>Cortes contemporáneos, buena calidad de tela; marca puente por excelencia.</span></li><li><b><a href="https://www.laspepas.com.ar/ar/" target="_blank" rel="noopener">Las Pepas ↗</a></b><span>Básicos versátiles, denim y tapados de buena relación calidad-precio.</span></li><li><b><a href="https://tienda.veroalfie.com/" target="_blank" rel="noopener">Vero Alfie ↗</a></b><span>Piezas con encanto nostálgico y vivido, inspiración andaluza.</span></li><li><b><a href="https://www.shoplulumartins.com.ar/" target="_blank" rel="noopener">Lulu Martins ↗</a></b><span>Diseño femenino, prints propios, buena sastrería en varios talles.</span></li><li><b><a href="https://www.kempel.ar/" target="_blank" rel="noopener">Kempel ↗</a></b><span>Slow fashion, piezas atemporales con print propio distintivo.</span></li><li><b><a href="https://justapetra.com/" target="_blank" rel="noopener">Justa Petra ↗</a></b><span>Texturas y prints experimentales con impronta minimalista.</span></li><li><b><a href="https://www.levanzo.com.ar/" target="_blank" rel="noopener">Levanzo ↗</a></b><span>Piezas atemporales y versátiles, raíz argentina.</span></li><li><b><a href="https://melocoton.com.ar/" target="_blank" rel="noopener">Melocoton ↗</a></b><span>Básicos accesibles de precio medio.</span></li><li><b><a href="https://www.instagram.com/mottai.vintage/" target="_blank" rel="noopener">Mottai Vintage ↗</a></b><span>Vintage y slow fashion, piezas con historia (solo Instagram).</span></li><li><b><a href="https://www.santaclaratejidoss.ar/" target="_blank" rel="noopener">Santa Clara Tejidos ↗</a></b><span>Tejidos artesanales, aire nostálgico y hecho a mano.</span></li><li><b><a href="https://www.chad.com.ar/" target="_blank" rel="noopener">Chad BA ↗</a></b><span>Urbano contemporáneo con textiles vintage recuperados.</span></li><li><b><a href="https://www.floppykenny.com/" target="_blank" rel="noopener">Floppy Kenny ↗</a></b><span>Versátil, detalles de eco-cuero y encaje, varios talles.</span></li><li><b><a href="https://www.monodenim.com.ar/" target="_blank" rel="noopener">Mono Denim ↗</a></b><span>Casual urbano, colores vibrantes y patrones geométricos.</span></li><li><b><a href="https://www.limaydenim.com/" target="_blank" rel="noopener">Limay Denim ↗</a></b><span>Denim especializado, street style, colores lúdicos.</span></li><li><b><a href="https://ninacarmesi.empretienda.com.ar/" target="_blank" rel="noopener">Nina Carmesí ↗</a></b><span>Streetwear con estampas de cultura pop: remeras, totes, gorras, pañuelos.</span></li></ul></section><section class="rubro"><h4>Calzado <span>6</span></h4><ul><li><b><a href="https://www.donne.com.ar/" target="_blank" rel="noopener">Donné ↗</a></b><span>Neutros —negro, chocolate, beige— con acentos de color.</span></li><li><b><a href="https://ommshop.com.ar/" target="_blank" rel="noopener">OMM ↗</a></b><span>Diseño minimalista, tonos neutros y joya, indumentaria y calzado.</span></li><li><b><a href="https://www.rakhi.com.ar/" target="_blank" rel="noopener">Rakhi ↗</a></b><span>Calzado artesanal, buena calidad a precio accesible.</span></li><li><b><a href="https://www.simonashoes.com/" target="_blank" rel="noopener">Simona Shoes ↗</a></b><span>Diseños modernos e innovadores, precio accesible.</span></li><li><b><a href="https://www.jessicakessel.com/" target="_blank" rel="noopener">Jessica Kessel ↗</a></b><span>Calzado y accesorios lúdicos y statement.</span></li><li><b><a href="https://www.mishka.com.ar/" target="_blank" rel="noopener">Mishka ↗</a></b><span>Calzado, carteras y cuero eco-consciente, urbano y sofisticado.</span></li></ul></section><section class="rubro"><h4>Joyas <span>6</span></h4><ul><li><b><a href="https://amoramarilloaccesorios.com.ar/" target="_blank" rel="noopener">Amor Amarillo Accesorios ↗</a></b><span>Línea en dorado, ideal para tus metales cálidos.</span></li><li><b><a href="https://clubseis.mitiendanube.com/" target="_blank" rel="noopener">Club Seis ↗</a></b><span>Accesorios artesanales, elegantes y femeninos.</span></li><li><b><a href="https://www.conceptocjoyas.com.ar/" target="_blank" rel="noopener">Concepto C Joyas ↗</a></b><span>Joyería contemporánea, piezas statement.</span></li><li><b><a href="https://delaguardiastudio.mitiendanube.com/" target="_blank" rel="noopener">De la Guardia Studio ↗</a></b><span>Joyería de diseño, sensibilidad artística.</span></li><li><b><a href="https://www.egoaccesorios.com.ar/" target="_blank" rel="noopener">EGO Accesorios ↗</a></b><span>Piedras naturales y perlas con diseño moderno.</span></li><li><b><a href="https://www.mambarosa.com/" target="_blank" rel="noopener">Mamba Rosa ↗</a></b><span>Bijou colorido y lúdico: cubrebotones, prendedores, aros.</span></li></ul></section><section class="rubro"><h4>Accesorios y cuero <span>4</span></h4><ul><li><b><a href="https://www.mymcueros.com.ar/" target="_blank" rel="noopener">MYM Cueros ↗</a></b><span>Cuero premium, siluetas clásicas con detalle moderno.</span></li><li><b><a href="https://www.humoestudio.com/" target="_blank" rel="noopener">Humo Estudio ↗</a></b><span>Mochilas y carteras zero waste, diseño minimalista.</span></li><li><b>Kodigo Cueros</b><span>Especializada en camperas de cuero.</span></li><li><b><a href="https://www.taurocuer.com/" target="_blank" rel="noopener">Tauro Cuer ↗</a></b><span>Cuero con espíritu motero y urbano, más rebelde.</span></li></ul></section><section class="rubro"><h4>Anteojos <span>2</span></h4><ul><li><b><a href="https://www.griotclub.com.ar/" target="_blank" rel="noopener">Griot Club ↗</a></b><span>Clásico y moderno en acetato italiano.</span></li><li><b><a href="https://infinit.la/" target="_blank" rel="noopener">Infinit Eyewear ↗</a></b><span>Sol y receta, colores audaces y lentes degradé.</span></li></ul></section><section class="rubro"><h4>Ropa interior y medias <span>2</span></h4><ul><li><b><a href="https://lasmilvenus.mitiendanube.com/" target="_blank" rel="noopener">Las Mil Venus ↗</a></b><span>Ropa interior y básicos con impronta sensual y de amor propio.</span></li><li><b><a href="https://www.foquifoquito.com.ar/" target="_blank" rel="noopener">FoquiFoquito ↗</a></b><span>Medias de diseño, lúdicas y coloridas.</span></li></ul></section></div></div>
+
+  <div class="grid2" id="invita-shop" style="margin-top:clamp(40px,6vw,64px)">
+    <a class="card rev" href="shop.html" style="display:block;text-decoration:none;background:var(--tinta);color:var(--papel)">
+      <p class="v-datos" style="color:var(--menta);margin-bottom:10px">Tu shop a medida</p>
+      <h3 style="font-size:clamp(21px,2.8vw,28px)">Las prendas de tus marcas que pasan tu análisis ↗</h3>
+      <p style="font-size:15px;margin-top:9px;color:var(--g25)">En tu paleta, tu silueta y tu talle. El mapa te dice dónde buscar; el shop ya buscó.</p>
+    </a>
+    <a class="card rev d1" href="looks.html" style="display:block;text-decoration:none;border:1px solid var(--g25);background:var(--papel)">
+      <p class="v-datos" style="margin-bottom:10px">Tus looks</p>
+      <h3 style="font-size:clamp(21px,2.8vw,28px)">Conjuntos armados, uno por contexto ↗</h3>
+      <p class="mut" style="font-size:15px;margin-top:9px">De la oficina al evento, con prendas concretas de tu shop y el porqué de cada combinación.</p>
+    </a>
+  </div>
+</section>
+
+<!-- ══════════════════ GLOSARIO ══════════════════ -->
+<section class="wrap obs" id="glosario">
+  <div class="acto"><span class="num">Anexo</span><span class="v-datos" data-scramble>Glosario</span></div>
+  <dl class="glos rev">
+    <div><dt>Otoño cálido</dt><dd>Tu estación cromática: cálida, de valor medio, brillantez media-baja y contraste medio.</dd></div>
+    <div><dt>Visagismo</dt><dd>Lectura de la geometría del rostro para elegir escotes, marcos, corte y maquillaje. El tuyo: ovalado.</dd></div>
+    <div><dt>Bloques corporales</dt><dd>B1–B4: cuatro zonas para dirigir el foco visual al vestir.</dd></div>
+    <div><dt>Tiro alto</dt><dd>Pantalón que sube hasta la cintura: alarga la pierna y acompaña tu cintura definida.</dd></div>
+    <div><dt>Prenda puente</dt><dd>La pieza de color que se suma a la base sin pensar una combinación nueva.</dd></div>
+    <div><dt>Foco de atención</dt><dd>El punto del look que pide la mirada: un color, un accesorio, un contraste.</dd></div>
+    <div><dt>Color puente</dt><dd>Un tercer color, entre dos que compiten en el círculo cromático, que les baja la tensión.</dd></div>
+    <div><dt>Prenda de inversión</dt><dd>Pieza de precio alto y años de uso: blazer, tapado, cuero. Siempre en neutros.</dd></div>
+  </dl>
+</section>
+
+<!-- ══════════════════ CIERRE ══════════════════ -->
+<footer class="nocturna obs">
+  <div class="wrap" style="padding-block:clamp(80px,12vh,150px)">
+    <p class="v-datos rev" style="color:var(--menta)" data-scramble>Cierre</p>
+    <p class="display rev d1" style="font-size:clamp(38px,6vw,84px);margin-top:20px;max-width:15ch">Esto recién <span class="ac">empieza</span>.</p>
+    <p class="rev d2" style="margin-top:26px;max-width:56ch">Ya tenés el mapa: tu paleta, tu rostro, tu cuerpo, tu estilo, y el sistema para vestirte cómoda todos los días sin perder tu costado alegre. Gracias por la confianza en todo este proceso.</p>
+    <div class="rev d3" style="margin-top:70px;display:flex;flex-wrap:wrap;gap:34px;justify-content:space-between;align-items:end">
+      <div>
+        <p class="v-marca" style="font-size:22px">Majo Ciancaglini</p>
+        <p class="v-datos" style="margin-top:8px">Imagen personal · cel. 11 4995 5858 · @majocian</p>
+      </div>
+      <p class="v-datos" style="text-align:right">Guía 2.0 · septiembre 2026</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* ── El portón pide la palabra ─────────────────────────────────────────
+     Cortina, no cerradura: sirve para que el enlace no quede a la vista de
+     cualquiera ni de los buscadores. El contenido viaja en esta misma página.
+     ──────────────────────────────────────────────────────────────────── */
+  var CLAVE='03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4';
+  var MEMORIA='mc-guia-vicky';
+
+  /* SHA-256 propio: idéntico por http, https y file:// */
+  function sha256(ascii){
+    function rr(v,a){return (v>>>a)|(v<<(32-a));}
+    var mp=Math.pow, mw=mp(2,32), i,j, res='';
+    var words=[], bits=ascii.length*8;
+    var hash=sha256.h=sha256.h||[], k=sha256.k=sha256.k||[], pc=k.length, comp={};
+    for(var c=2; pc<64; c++){
+      if(!comp[c]){
+        for(i=0;i<313;i+=c){comp[i]=c;}
+        hash[pc]=(mp(c,.5)*mw)|0; k[pc++]=(mp(c,1/3)*mw)|0;
+      }
+    }
+    ascii+='\x80';
+    while(ascii.length%64-56) ascii+='\x00';
+    for(i=0;i<ascii.length;i++){
+      j=ascii.charCodeAt(i);
+      if(j>>8) return '';
+      words[i>>2]|=j<<((3-i)%4)*8;
+    }
+    words[words.length]=((bits/mw)|0); words[words.length]=(bits);
+    for(j=0;j<words.length;){
+      var w=words.slice(j,j+=16), old=hash;
+      hash=hash.slice(0,8);
+      for(i=0;i<64;i++){
+        var w15=w[i-15], w2=w[i-2], a=hash[0], e=hash[4];
+        var t1=hash[7]+(rr(e,6)^rr(e,11)^rr(e,25))+((e&hash[5])^((~e)&hash[6]))+k[i]
+          +(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]+(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);
+        var t2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
+        hash=[(t1+t2)|0].concat(hash); hash[4]=(hash[4]+t1)|0;
+      }
+      for(i=0;i<8;i++){hash[i]=(hash[i]+old[i])|0;}
+    }
+    for(i=0;i<8;i++){for(j=3;j+1;j--){var b=(hash[i]>>(j*8))&255;res+=((b<16)?0:'')+b.toString(16);}}
+    return res;
+  }
+
+  var RMg=false;
+  try{RMg=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+  var porton=document.getElementById('porton');
+  var form=document.getElementById('fclave');
+  var input=document.getElementById('pw');
+  var err=document.getElementById('pw-e');
+  var abierto=false;
+
+  function abrir(directo){
+    if(abierto)return; abierto=true;
+    document.body.classList.remove('trabado');
+    if(porton){
+      if(directo||RMg){porton.remove();}
+      else{porton.classList.add('abre');setTimeout(function(){if(porton)porton.remove();},1150);}
+    }
+    iniciar();
+  }
+
+  var recordado=false;
+  try{recordado=localStorage.getItem(MEMORIA)==='1';}catch(e){}
+  if(recordado){abrir(true);}
+  else if(form){
+    form.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var v=(input.value||'').trim().toLowerCase();
+      if(sha256(v)===CLAVE){
+        try{localStorage.setItem(MEMORIA,'1');}catch(e){}
+        err.textContent='';
+        abrir(false);
+      } else {
+        err.textContent='No es esa';
+        porton.classList.remove('mal');
+        void porton.offsetWidth;
+        porton.classList.add('mal');
+        input.value=''; input.focus();
+      }
+    });
+    setTimeout(function(){try{input.focus();}catch(e){}}, RMg?0:2400);
+  } else { abrir(true); }
+
+  /* ── La guía ──────────────────────────────────────────────────────── */
+  function iniciar(){
+    var RM=false;
+    try{RM=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+    var tieneIO='IntersectionObserver' in window;
+
+    /* la línea del hero se dibuja */
+    var cara=document.getElementById('cara');
+    if(cara){ if(RM){cara.classList.add('dibujada');} else {requestAnimationFrame(function(){cara.classList.add('dibujada');});} }
+
+    /* revelados por sección */
+    function todoVisible(){document.querySelectorAll('.obs').forEach(function(s){s.classList.add('vis');});}
+    if(RM||!tieneIO){todoVisible();}
+    else{
+      var obs=new IntersectionObserver(function(es){
+        es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target);}});
+      },{rootMargin:'0px 0px -120px 0px',threshold:0});
+      document.querySelectorAll('.obs').forEach(function(s){obs.observe(s);});
+    }
+
+    /* scramble: el rótulo se revela barajando el charset de la casa */
+    if(!RM&&tieneIO){
+      var CH='>#/:·.-01';
+      var io2=new IntersectionObserver(function(es){es.forEach(function(e){
+        if(!e.isIntersecting||e.target.dataset.hecho)return;
+        e.target.dataset.hecho='1';io2.unobserve(e.target);
+        var el=e.target,fin=el.textContent,f=0,total=14;
+        var t=setInterval(function(){
+          f++;
+          el.textContent=fin.split('').map(function(c,i){
+            if(c===' ')return ' ';
+            return i<f*(fin.length/total)?c:CH[Math.floor(Math.random()*CH.length)];
+          }).join('');
+          if(f>=total){el.textContent=fin;clearInterval(t);}
+        },34);
+      });},{threshold:.6});
+      document.querySelectorAll('[data-scramble]').forEach(function(el){io2.observe(el);});
+    }
+
+    /* cursor de doble masa: el punto es la tinta, el anillo es el gesto */
+    var fino=false;
+    try{fino=matchMedia('(hover: hover) and (pointer: fine)').matches}catch(e){}
+    if(fino&&!RM){
+      var cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
+      var mx=innerWidth/2,my=innerHeight/2,px=mx,py=my,rx=mx,ry=my;
+      addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY;},{passive:true});
+      document.querySelectorAll('a,button').forEach(function(el){
+        el.addEventListener('pointerenter',function(){ring.classList.add('activo');});
+        el.addEventListener('pointerleave',function(){ring.classList.remove('activo');});
+      });
+      (function loop(){
+        if(!document.hidden){
+          px+=(mx-px)*.55;py+=(my-py)*.55;
+          rx+=(mx-rx)*.13;ry+=(my-ry)*.13;
+          cur.style.transform='translate('+px+'px,'+py+'px)';
+          ring.style.transform='translate('+rx+'px,'+ry+'px)';
+        }
+        requestAnimationFrame(loop);
+      })();
+    } else {
+      var c1=document.getElementById('cur'),c2=document.getElementById('cur-ring');
+      if(c1)c1.remove(); if(c2)c2.remove();
+    }
+
+    /* filtros de productos */
+    var botones=document.querySelectorAll('.filtros button');
+    var prods=document.querySelectorAll('.prod');
+    botones.forEach(function(b){
+      b.addEventListener('click',function(){
+        botones.forEach(function(x){x.setAttribute('aria-pressed','false');});
+        b.setAttribute('aria-pressed','true');
+        var f=b.getAttribute('data-f');
+        prods.forEach(function(p){
+          var mostrar=f==='todos'||p.getAttribute('data-b')===f||p.getAttribute('data-n')===f;
+          p.style.display=mostrar?'':'none';
+        });
+      });
+    });
+
+  
+  /* ═══ INSTRUMENTOS · Vicky ═══ */
+  var EST=[["Bright Spring", "Primavera brillante", "cálida"], ["True Spring", "Primavera cálida", "cálida"], ["Light Spring", "Primavera luminosa", "cálida"], ["Light Summer", "Verano luminoso", "fría"], ["True Summer", "Verano frío", "fría"], ["Soft Summer", "Verano suave", "fría"], ["Soft Autumn", "Otoño suave", "cálida"], ["True Autumn", "Otoño cálido", "cálida"], ["Dark Autumn", "Otoño profundo", "cálida"], ["Dark Winter", "Invierno profundo", "fría"], ["True Winter", "Invierno frío", "fría"], ["Bright Winter", "Invierno brillante", "fría"]];
+  var tocados={},nTocados=0;
+  function grupoRadio(items,alSeleccionar,sinHover){
+    function sel(i,foco){
+      items.forEach(function(el,k){
+        var on=k===i;
+        el.setAttribute('aria-checked',on?'true':'false');
+        el.setAttribute('tabindex',on?'0':'-1');
+      });
+      alSeleccionar(i);
+      if(foco&&items[i].focus)items[i].focus();
+    }
+    items.forEach(function(el,i){
+      el.addEventListener('click',function(){sel(i,false);});
+      if(!sinHover) el.addEventListener('mouseenter',function(){sel(i,false);});
+      el.addEventListener('keydown',function(ev){
+        var k=ev.key,n=null;
+        if(k==='ArrowRight'||k==='ArrowDown')n=(i+1)%items.length;
+        else if(k==='ArrowLeft'||k==='ArrowUp')n=(i-1+items.length)%items.length;
+        else if(k==='Home')n=0; else if(k==='End')n=items.length-1;
+        else if(k===' '||k==='Enter'){ev.preventDefault();sel(i,true);return;}
+        if(n!==null){ev.preventDefault();sel(n,true);}
+      });
+    });
+    return sel;
+  }
+
+  /* — 1. la rueda — */
+  var lecEst=document.getElementById('lec-est');
+  var ests=[].slice.call(document.querySelectorAll('.est'));
+  var cont=document.getElementById('cont-color');
+  if(ests.length&&lecEst){
+    grupoRadio(ests,function(i){
+      var e=EST[i];
+      lecEst.innerHTML='<b>'+e[1]+'</b><span>'+e[0]+' · temp. '+e[2]+
+        (i===7?' · <span class="tuya-tag">la tuya</span>':'')+'</span>';
+    })(7,false);
+  }
+
+  /* — neutros y blancos — */
+  var muestra=document.getElementById('base-muestra'),bHex=document.getElementById('base-hex'),
+      bNom=document.getElementById('base-nom'),bUso=document.getElementById('base-uso');
+  function luz(h){var r=parseInt(h.substr(1,2),16),g=parseInt(h.substr(3,2),16),b=parseInt(h.substr(5,2),16);return (r*299+g*587+b*114)/1000;}
+  var neus=[].slice.call(document.querySelectorAll('.neu'));
+  neus.forEach(function(b){
+    function activar(){
+      neus.forEach(function(o){o.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      var h=b.getAttribute('data-h');
+      if(muestra){muestra.style.setProperty('--c',h);muestra.style.setProperty('--t',luz(h)>140?'#202020':'#FFFFFF');}
+      if(bHex)bHex.textContent=h; if(bNom)bNom.textContent=b.getAttribute('data-n');
+      if(bUso)bUso.innerHTML='<b>'+b.getAttribute('data-n')+'</b><span>'+b.getAttribute('data-u')+'</span>';
+      if(!tocados[h]){tocados[h]=1;nTocados++;if(cont)cont.textContent=(nTocados<10?'0':'')+nTocados;}
+    }
+    b.addEventListener('click',activar); b.addEventListener('mouseenter',activar);
+  });
+  if(neus[1])neus[1].click();
+
+  /* — la proporción — */
+  var FAM=[["Cremas y arenas", "Tus claros: blancos cálidos, arena, durazno, camel claro. Blusas, tejidos, todo lo que va pegado a la cara.", "Cerca de la cara, sin riesgo."], ["Tierras y chocolates", "Tu base de inversión: gris cálido, oliva oscuro, óxido, chocolate, borravino. Abrigos, cuero, pantalones.", "De la cara a los pies."], ["Azules y petróleos", "Los fríos que tu otoño acepta: turquesa, petróleo, azul profundo, índigo. Son acento, no base.", "Un foco: una blusa, un pañuelo, unos aros."], ["Verdes y olivas", "El oliva es tu calma; el verde botella y el esmeralda, el frío vibrante que te ilumina.", "Cerca de la cara: camisas, cárdigans, tejidos."], ["Mostazas, ocres y naranjas", "El corazón de tu paleta: mostaza, ocre, canela, ámbar, naranja quemado.", "Cerca de la cara: donde tu paleta paga más."], ["Óxidos y corales", "Terracotas encendidas y corales: fuerza y calidez en dosis justa.", "Cerca de la cara y en el make up."], ["Rojos y vinos", "Rojos cálidos, ladrillo y bordó. Tu rojo tira al naranja, no a la cereza.", "Foco: labial, zapato, cartera."]];
+  var chips=[].slice.call(document.querySelectorAll('.chip-f'));
+  var celdas=[].slice.call(document.querySelectorAll('.cel'));
+  var propLec=document.getElementById('prop-lec');
+  if(chips.length){
+    grupoRadio(chips,function(i){
+      celdas.forEach(function(c){c.classList.toggle('apagada',c.getAttribute('data-f')!==String(i));});
+      var f=FAM[i];
+      if(propLec)propLec.innerHTML='<b>'+f[0]+' · 8 de 56</b>'+f[1]+'<i>'+f[2]+'</i>';
+    })(4,false);
+  }
+
+  /* — 2. el probador — */
+  var MAR={"rect": ["Rectangular", true, "Suma ángulo a la curva del óvalo: definición sin desequilibrar."], "cuad": ["Cuadrado", true, "El contraste más claro contra tus líneas suaves: estructura inmediata."], "way": ["Wayfarer", true, "Peso arriba y ángulo abajo: clásico, con presencia, sin dureza."], "cat": ["Cat eye suave", true, "Eleva la mirada hacia la sien, como tu rubor. Tu toque romántico."], "geo": ["Geométrico", true, "Forma reconocible: tu costado artístico, en la cara."], "red": ["Redondo", false, "Repite la curva de tu rostro y le resta estructura."], "ova": ["Ovalado", false, "La misma forma que tu rostro: se pierde definición."]};
+  var ver=document.getElementById('ver-marcos'),contM=document.getElementById('cont-marcos');
+  var probados={},nProb=0;
+  [].slice.call(document.querySelectorAll('.btn-marco')).forEach(function(b){
+    b.addEventListener('click',function(){
+      var id=b.getAttribute('data-m'),d=MAR[id];
+      document.querySelectorAll('.btn-marco').forEach(function(o){o.setAttribute('aria-pressed','false');});
+      document.querySelectorAll('.marco-g').forEach(function(g){g.classList.remove('puesto');});
+      b.setAttribute('aria-pressed','true');
+      var g=document.getElementById('m-'+id);
+      if(g){void g.offsetWidth;g.classList.add('puesto');}
+      if(ver){ver.className='veredicto '+(d[1]?'si':'no');
+        ver.innerHTML='<b>'+(d[1]?'Te suma · ':'Te resta · ')+d[0]+'</b>'+d[2];}
+      if(!probados[id]){probados[id]=1;nProb++;if(contM)contM.textContent=nProb;}
+    });
+  });
+
+  /* — 3. un solo foco — */
+  var BLO=[["B1", "Del busto hacia arriba", "Escote en V, cuello libre", "Escote en V y prendas que dejen al descubierto el cuello y los hombros. Es también tu zona de color: los tonos que más te favorecen van acá, pegados a la cara."], ["B2", "Del busto a la cadera", "La cintura, tu foco natural", "Tu cintura definida arma una línea muy femenina: marcala con un cinto, la blusa adentro del pantalón o una prenda con forma. Es el foco que tu silueta ya trae."], ["B3", "De la cadera a las rodillas", "Tiro alto, tu aliado", "Alarga las piernas y acompaña la cintura marcada. Elastizado o rígido, siempre que siga la forma de la cadera y la cola."], ["B4", "De las rodillas a los pies", "Largos que no corten", "Tapados a la rodilla o a la pantorrilla; calzado de cuero, clásico y cómodo. Y el lugar ideal para los colores que te gustan pero no van cerca de la cara."]];
+  var zonas=[].slice.call(document.querySelectorAll('.zona'));
+  if(zonas.length){
+    grupoRadio(zonas,function(i){
+      for(var k=0;k<4;k++){
+        var bn=document.getElementById('bn-'+k),rb=document.getElementById('rb-'+k);
+        if(bn)bn.classList.toggle('foco',k===i);
+        if(rb)rb.classList.toggle('foco',k===i);
+      }
+      var b=BLO[i], q=function(id){return document.getElementById(id);};
+      if(q('bl-cod')){q('bl-cod').textContent=b[0];q('bl-tit').textContent=b[2];
+        q('bl-zona').textContent=b[1];q('bl-txt').textContent=b[3];}
+    })(1,false);
+  }
+
+  /* — 4. el armonizador — */
+  var ARM=[["Análoga", "armonía, suavidad", [["#DBA621", "Mostaza", 55], ["#B97435", "Terracota", 45]], "Dos o tres colores vecinos en el círculo cromático. Combinaciones de bajo riesgo, porque comparten familia.", ["assets/arm-analoga-1.jpg", "assets/arm-analoga-2.jpg", "assets/arm-analoga-3.jpg", "assets/arm-analoga-4.jpg"]], ["Complementaria", "contraste, dramatismo", [["#7B7A3B", "Verde oliva", 70], ["#B64110", "Óxido", 30]], "Dos colores opuestos en el círculo: el mayor impacto visual. Ideal para un punto de atención —un accesorio, una prenda statement—, sin llevarlo a todo el look.", ["assets/arm-comple-1.jpg", "assets/arm-comple-2.jpg", "assets/arm-comple-3.jpg", "assets/arm-comple-4.jpg"]], ["Adyacente", "narrativa, vibración, profundidad", [["#DBA621", "Mostaza", 45], ["#B97435", "Terracota", 40], ["#097889", "Azul petróleo", 15]], "Dos análogos más un tercero opuesto a uno de ellos. El azul petróleo frente a la terracota: un recurso puntual, no un color de tu base.", ["assets/arm-adya-1.jpg", "assets/arm-adya-2.jpg", "assets/arm-adya-3.jpg", "assets/arm-adya-4.jpg"]], ["Tríada", "juego, dinamismo", [["#DBA621", "Mostaza", 60], ["#664223", "Chocolate", 25], ["#7B7A3B", "Verde oliva", 15]], "Tres colores equidistantes. Funciona mejor si uno domina y los otros dos aparecen en dosis menores.", ["assets/arm-triada-1.jpg", "assets/arm-triada-2.jpg", "assets/arm-triada-3.jpg"]], ["Tétrada", "bajo conflicto, ludicidad", [["#D6AC6A", "Camel", 35], ["#664223", "Chocolate", 25], ["#7B7A3B", "Verde oliva", 20], ["#B97435", "Terracota", 20]], "Cuatro colores en dos pares de opuestos. Más juego, todavía con calma.", ["assets/arm-tetrada-1.jpg", "assets/arm-tetrada-2.jpg", "assets/arm-tetrada-3.jpg"]], ["Monocromática", "autoridad, sobriedad, elegancia silenciosa", [["#F2E4BE", "Crudo", 40], ["#D6AC6A", "Camel", 35], ["#664223", "Chocolate", 25]], "Un solo color en sus distintas claridades. Alarga la silueta: es la base ideal de tu día a día, la misma lógica de «un solo color de arriba a abajo».", ["assets/arm-mono-1.jpg", "assets/arm-mono-2.jpg", "assets/arm-mono-3.jpg", "assets/arm-mono-4.jpg"]], ["Color puente", "de la tensión a la calma", [["#B97435", "Terracota", 40], ["#DBA621", "Mostaza", 20], ["#7B7A3B", "Verde oliva", 40]], "Terracota y oliva pueden tensarse por ser opuestos fuertes. La mostaza, que está justo entre ambos, los conecta y da alivio visual. La armonía no siempre es el objetivo: es una herramienta más.", []]];
+  var armB=[].slice.call(document.querySelectorAll('.arm-b'));
+  var barra=document.getElementById('arm-barra'),armLec=document.getElementById('arm-lec'),
+      armFotos=document.getElementById('arm-fotos'),armCont=document.getElementById('arm-cont'),armVistas={},nArm=0;
+  if(armB.length){
+    grupoRadio(armB,function(i){
+      var a=ARM[i];
+      if(barra)barra.innerHTML=a[2].map(function(c){
+        return '<span style="flex-grow:'+c[2]+';background:'+c[0]+';color:'+(luz(c[0])>140?'#202020':'#FFFFFF')+'">'+c[1]+'</span>';}).join('');
+      if(armLec)armLec.innerHTML='<b>'+a[0]+'</b><span class="ef">'+a[1].charAt(0).toUpperCase()+a[1].slice(1)+'</span>'+a[3];
+      if(armFotos)armFotos.innerHTML=a[4].map(function(s){return '<img src="'+s+'" alt="Ejemplo de armonía '+a[0].toLowerCase()+'" loading="lazy">';}).join('');
+      if(!armVistas[i]){armVistas[i]=1;nArm++;if(armCont)armCont.textContent=nArm;}
+    },true)(0,false);
+  }
+
+  /* — 5. el regulador — */
+  var CTX=[["Oficina", [2, 2, 1], ["Tu 80%: pantalón tiro alto, blusa de corte tradicional, blazer neutro. Se resuelve en dos minutos y sostiene la reunión que no estaba en agenda.", "Un cárdigan o una blusa de color sobre la base: la alegría entra sola, sin pensar una combinación nueva.", "Un accesorio con color —pañuelo, aros— alcanza. Más que eso empieza a pedir una atención que este contexto no necesita."]], ["Depósito", [2, 1, 0], ["Jean o pantalón tiro alto con algo de stretch, calzado de cuero cómodo, abrigo a la rodilla: te movés sin pensar en la ropa.", "Sí, si la pieza de color aguanta el trajín: un chaleco o un sweater, no una blusa delicada.", "Lo que cuelga o se engancha te va a molestar. Guardalo para la vuelta a la oficina."]], ["Día con Fran", [1, 2, 1], ["Resuelve, pero es el contexto donde el color entra más fácil y sin costo.", "Tu registro ideal: jean, camisa y un cárdigan de color. Cómodo, lavable, alegre.", "Unas medias de color, un colero, un pañuelo: chiquitos, fáciles de sumar y de sacar."]], ["Reunión importante", [2, 1, 1], ["Blazer neutro y monocromo: autoridad tranquila, la atención va a lo que decís.", "Una blusa mostaza o terracota bajo el blazer te ilumina la cara sin restar seriedad.", "Un solo foco —aros dorados o un anillo con presencia—, de a uno."]], ["Fin de semana", [1, 2, 2], ["Posible, pero es tu tiempo: aprovechalo para probar.", "Color en prendas con textura: tejidos, chalecos, las camisas fuertes que ya sumaste.", "Acá los accesorios statement juegan solos: pañuelo, cartera de color, zapatos lúdicos."]], ["Evento", [0, 1, 2], ["Te deja corta: es el momento que vos misma reservás para pensar el look.", "Un vestido de un color de tu paleta ya es un gran paso, si lo acompañás con un detalle.", "Tu costado romántico tiene la palabra: vestido con detalle, color fuerte, taco y metales dorados con presencia."]]], EDO=["Te resta", "Posible", "Recomendado"];
+  var ctxs=[].slice.call(document.querySelectorAll('.ctx'));
+  var paradas=[].slice.call(document.querySelectorAll('.parada'));
+  var aguja=document.getElementById('reg-aguja'), regLec=document.getElementById('reg-lec');
+  var regCont=document.getElementById('reg-cont'), vistas={}, nVistas=0;
+  var cActual=0, nActual=0, riel=document.querySelector('#inst-regulador .riel');
+  function ubicarPista(){
+    if(!aguja||!paradas.length)return;
+    var pi=aguja.parentNode.getBoundingClientRect();
+    if(!pi.width)return;
+    function ctr(k){var r=paradas[k].getBoundingClientRect();return (r.left+r.width/2-pi.left)/pi.width*100;}
+    aguja.style.left=ctr(nActual).toFixed(3)+'%';
+    if(riel){riel.style.left=ctr(0).toFixed(3)+'%';riel.style.right=(100-ctr(paradas.length-1)).toFixed(3)+'%';}
+  }
+  function pintarNiveles(c){
+    for(var i=0;i<3;i++){
+      var e=CTX[c][1][i], pt=document.getElementById('pt-'+i), ed=document.getElementById('ed-'+i);
+      if(pt)pt.className='punto'+(e===2?' lleno':e===1?' medio':'');
+      if(ed)ed.textContent=EDO[e];
+    }
+  }
+  function mostrar(c,n){
+    cActual=c; pintarNiveles(c);
+    paradas.forEach(function(p,k){p.setAttribute('aria-checked',k===n?'true':'false');p.setAttribute('tabindex',k===n?'0':'-1');});
+    nActual=n; ubicarPista();
+    var e=CTX[c][1][n];
+    if(regLec){
+      regLec.className='reg-lec'+(e===0?' evitar':'');
+      regLec.innerHTML='<b>'+EDO[e]+' · '+CTX[c][0]+' en '+['base','puente','expresión'][n]+'</b>'+CTX[c][2][n];
+    }
+    var clave=c+'-'+n;
+    if(!vistas[clave]){vistas[clave]=1;nVistas++;if(regCont)regCont.textContent=(nVistas<10?'0':'')+nVistas;}
+  }
+  function recomendado(c){var e=CTX[c][1],m=0;for(var i=1;i<3;i++){if(e[i]>e[m])m=i;}return m;}
+  if(ctxs.length&&paradas.length){
+    grupoRadio(ctxs,function(i){mostrar(i,recomendado(i));});
+    grupoRadio(paradas,function(i){mostrar(cActual,i);});
+    mostrar(0,recomendado(0));
+    window.addEventListener('resize',ubicarPista);
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ubicarPista);
+  }
+  }
+})();
+</script>
+</body>
+</html>

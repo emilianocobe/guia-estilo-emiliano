@@ -1,0 +1,468 @@
+{
+ "cliente": "Vicky",
+ "descripcion": "Perfil de Vicky para el ciclo del shop (dossier de Majo, septiembre 2026).",
+ "genero": "mujer",
+ "genero_texto": {
+  "es": "de mujer",
+  "otro": "Si la foto muestra a un hombre o el corte es claramente masculino, o es infantil, no entra."
+ },
+ "estacion": "otoño cálido",
+ "categorias": [
+  "pantalon",
+  "falda",
+  "vestido",
+  "blusa",
+  "remera",
+  "tejido",
+  "saco",
+  "abrigo",
+  "calzado",
+  "cartera",
+  "joya",
+  "accesorio"
+ ],
+ "categorias_regex": {
+  "calzado": "zapatill|zapato|\\bbota|botin|borcego|mocasin|sneaker|derby|oxford|loafer|alpargata|chelsea|ojota|sandalia|zueco|calzado|stiletto|\\btaco|chatita|bailarina|slipper|mule|texana|plataforma|suecos?\\b",
+  "cartera": "cartera|bolso|mochila|\\btote|morral|rinonera|billetera|bandolera|clutch|\\bbag\\b|sobre de mano|bandolerita|portacelular|neceser|monedero",
+  "joya": "\\baros?\\b|argolla|collar|anillo|pulsera|\\bdije|cadena|choker|tobillera|broche|prendedor|cubre ?botones|\\bearcuff|esclava|gargantilla",
+  "accesorio": "panuelo|bufanda|foulard|cinto\\b|cinturon|gorro|gorra|sombrero|boina|medias|soquete|colero|scrunchie|anteojo|lente|llavero|\\bpin\\b|vincha|hebilla|guantes|chalina|pashmina|estola|bandana|turbante",
+  "saco": "\\bsaco\\b|blazer|americana",
+  "abrigo": "tapado|trench|piloto|gaban|parka|abrigo|campera|chaqueta|bomber|jacket|puffer|rompeviento|perfecto|kimono|capa\\b|poncho|ruana",
+  "vestido": "vestido|enterito|jumpsuit|mameluco|solero|\\bmono (largo|corto|de)",
+  "falda": "pollera|falda|skirt|minifalda|short ?pollera",
+  "pantalon": "pantal|jean|chino|jogger|cargo|bermuda|short\\b|palazzo|culotte|baggy|babucha|denim\\b|corderoy|oxford|wide leg|mom\\b|recto\\b",
+  "tejido": "sweater|cardigan|pullover|sueter|polera|tejid|chaleco|buzo|hoodie|sweat|saquito|bremer|punto|crochet",
+  "blusa": "camisa|blusa|camisola|\\btop\\b|body|corset|bustier|tunica|kimono corto",
+  "remera": "remera|t-?shirt|\\btee\\b|musculosa|camiseta|manga larga|basica|crop"
+ },
+ "talles": {
+  "pantalon": [
+   "XS",
+   "XXS",
+   "0",
+   "34",
+   "24",
+   "25",
+   "26"
+  ],
+  "falda": [
+   "XS",
+   "XXS",
+   "0",
+   "34"
+  ],
+  "vestido": [
+   "XS",
+   "XXS",
+   "0",
+   "34"
+  ],
+  "blusa": [
+   "XS",
+   "XXS",
+   "0",
+   "34"
+  ],
+  "remera": [
+   "XS",
+   "XXS",
+   "0",
+   "34"
+  ],
+  "tejido": [
+   "XS",
+   "XXS",
+   "0",
+   "U",
+   "UNICO"
+  ],
+  "saco": [
+   "XS",
+   "XXS",
+   "0",
+   "34"
+  ],
+  "abrigo": [
+   "XS",
+   "XXS",
+   "0",
+   "34"
+  ],
+  "calzado": [
+   "35",
+   "36",
+   "37"
+  ],
+  "cartera": [
+   "U",
+   "UNICO",
+   "TU"
+  ],
+  "joya": [
+   "U",
+   "UNICO",
+   "TU"
+  ],
+  "accesorio": [
+   "U",
+   "UNICO",
+   "TU"
+  ]
+ },
+ "paleta": [
+  [
+   "#F5F4DE",
+   "Cremas y arenas"
+  ],
+  [
+   "#F4E1AE",
+   "Cremas y arenas"
+  ],
+  [
+   "#E0C993",
+   "Cremas y arenas"
+  ],
+  [
+   "#E4BB9B",
+   "Cremas y arenas"
+  ],
+  [
+   "#D4AC8A",
+   "Cremas y arenas"
+  ],
+  [
+   "#D5A173",
+   "Cremas y arenas"
+  ],
+  [
+   "#C29A6A",
+   "Cremas y arenas"
+  ],
+  [
+   "#B39377",
+   "Cremas y arenas"
+  ],
+  [
+   "#675F4F",
+   "Tierras y chocolates"
+  ],
+  [
+   "#46473E",
+   "Tierras y chocolates"
+  ],
+  [
+   "#444139",
+   "Tierras y chocolates"
+  ],
+  [
+   "#8C4411",
+   "Tierras y chocolates"
+  ],
+  [
+   "#81461C",
+   "Tierras y chocolates"
+  ],
+  [
+   "#664223",
+   "Tierras y chocolates"
+  ],
+  [
+   "#4B2F27",
+   "Tierras y chocolates"
+  ],
+  [
+   "#430E09",
+   "Tierras y chocolates"
+  ],
+  [
+   "#5CADC4",
+   "Azules y petróleos"
+  ],
+  [
+   "#56AFBD",
+   "Azules y petróleos"
+  ],
+  [
+   "#097889",
+   "Azules y petróleos"
+  ],
+  [
+   "#008080",
+   "Azules y petróleos"
+  ],
+  [
+   "#26619D",
+   "Azules y petróleos"
+  ],
+  [
+   "#2A4B7B",
+   "Azules y petróleos"
+  ],
+  [
+   "#2D3865",
+   "Azules y petróleos"
+  ],
+  [
+   "#483D8C",
+   "Azules y petróleos"
+  ],
+  [
+   "#B5B35D",
+   "Verdes y olivas"
+  ],
+  [
+   "#899A5C",
+   "Verdes y olivas"
+  ],
+  [
+   "#7B7A3B",
+   "Verdes y olivas"
+  ],
+  [
+   "#4B531E",
+   "Verdes y olivas"
+  ],
+  [
+   "#94C673",
+   "Verdes y olivas"
+  ],
+  [
+   "#507944",
+   "Verdes y olivas"
+  ],
+  [
+   "#274F36",
+   "Verdes y olivas"
+  ],
+  [
+   "#034322",
+   "Verdes y olivas"
+  ],
+  [
+   "#DCC01A",
+   "Mostazas, ocres y naranjas"
+  ],
+  [
+   "#DBA621",
+   "Mostazas, ocres y naranjas"
+  ],
+  [
+   "#A57C00",
+   "Mostazas, ocres y naranjas"
+  ],
+  [
+   "#9B6616",
+   "Mostazas, ocres y naranjas"
+  ],
+  [
+   "#B97435",
+   "Mostazas, ocres y naranjas"
+  ],
+  [
+   "#A0522F",
+   "Mostazas, ocres y naranjas"
+  ],
+  [
+   "#FFA301",
+   "Mostazas, ocres y naranjas"
+  ],
+  [
+   "#FF7519",
+   "Mostazas, ocres y naranjas"
+  ],
+  [
+   "#E35823",
+   "Óxidos y corales"
+  ],
+  [
+   "#E35823",
+   "Óxidos y corales"
+  ],
+  [
+   "#D3691F",
+   "Óxidos y corales"
+  ],
+  [
+   "#BE5504",
+   "Óxidos y corales"
+  ],
+  [
+   "#B64110",
+   "Óxidos y corales"
+  ],
+  [
+   "#F79685",
+   "Óxidos y corales"
+  ],
+  [
+   "#FA8183",
+   "Óxidos y corales"
+  ],
+  [
+   "#FB8073",
+   "Óxidos y corales"
+  ],
+  [
+   "#E3725D",
+   "Rojos y vinos"
+  ],
+  [
+   "#D9361E",
+   "Rojos y vinos"
+  ],
+  [
+   "#B12222",
+   "Rojos y vinos"
+  ],
+  [
+   "#A72A2B",
+   "Rojos y vinos"
+  ],
+  [
+   "#7C0903",
+   "Rojos y vinos"
+  ],
+  [
+   "#810101",
+   "Rojos y vinos"
+  ],
+  [
+   "#8D021E",
+   "Rojos y vinos"
+  ],
+  [
+   "#680C22",
+   "Rojos y vinos"
+  ],
+  [
+   "#F2E4BE",
+   "Neutros"
+  ],
+  [
+   "#D6AC6A",
+   "Neutros"
+  ],
+  [
+   "#977D45",
+   "Neutros"
+  ],
+  [
+   "#674523",
+   "Neutros"
+  ],
+  [
+   "#7B3E23",
+   "Neutros"
+  ],
+  [
+   "#2F2415",
+   "Neutros"
+  ],
+  [
+   "#FFFFF0",
+   "Blancos cálidos"
+  ],
+  [
+   "#FFFDD0",
+   "Blancos cálidos"
+  ],
+  [
+   "#FFF8DC",
+   "Blancos cálidos"
+  ],
+  [
+   "#FAEBD7",
+   "Blancos cálidos"
+  ],
+  [
+   "#F5E8AA",
+   "Blancos cálidos"
+  ],
+  [
+   "#1E1C1A",
+   "Negro y marino de base (lejos de la cara)"
+  ],
+  [
+   "#232A40",
+   "Negro y marino de base (lejos de la cara)"
+  ]
+ ],
+ "color": {
+  "tuyo": 8,
+  "pariente": 16,
+  "nota": "Distancia CIEDE2000 entre el color medido en la foto y el tono más cercano de la paleta.",
+  "regla": "Una prenda entra si su color dominante real es cálido, terroso o especiado: mostaza, terracota, oliva, camel, chocolate, óxido, rojos y naranjas cálidos, blancos cremosos. Los fríos apagados o helados (fucsias fríos, azules helados, grises azulados) quedan afuera; un frío vibrante (esmeralda, petróleo, violeta fuerte, coral) entra como acento. Negro y azul marino solo en prendas de base lejos de la cara (pantalón, calzado, abrigo)."
+ },
+ "bloques": [
+  [
+   "B1",
+   "Del busto hacia arriba",
+   "Escote en V, cuello libre",
+   "Escote en V y prendas que dejen al descubierto el cuello y los hombros. Es también la zona de color: los tonos que más favorecen van pegados a la cara."
+  ],
+  [
+   "B2",
+   "Del busto a la cadera",
+   "La cintura, foco natural",
+   "La cintura definida arma una línea muy femenina: se marca con cinto, blusa adentro del pantalón o prenda con forma."
+  ],
+  [
+   "B3",
+   "De la cadera a las rodillas",
+   "Tiro alto",
+   "Alarga las piernas y acompaña la cintura marcada. Elastizado o rígido, siguiendo la forma de la cadera y la cola."
+  ],
+  [
+   "B4",
+   "De las rodillas a los pies",
+   "Largos que no corten",
+   "Tapados a la rodilla o a la pantorrilla; calzado de cuero, clásico y cómodo; el lugar para los colores que gustan pero no van cerca de la cara."
+  ]
+ ],
+ "niveles": [
+  [
+   "Base",
+   "Neutros de calidad, el 80% de la semana: pantalón tiro alto, blazer, blusas de corte tradicional en crudo, camel, negro, azul marino, chocolate. Calidad sobre cantidad; aguanta oficina y depósito."
+  ],
+  [
+   "Puente",
+   "Una prenda de color con textura o corte interesante (cárdigan, blusa, chaleco) que se suma a la base sin pensar una combinación nueva."
+  ],
+  [
+   "Expresión",
+   "Accesorios statement con el color más fuerte: pañuelos, aros, anillos, collares, carteras, medias, zapatos y cinturones; también el vestido de evento con detalle, color fuerte o taco."
+  ]
+ ],
+ "silueta": [
+  "Simetría vertical: hombros y cadera en equilibrio.",
+  "Cintura definida, foco natural de la silueta.",
+  "Escote en V; cuello y hombros al descubierto.",
+  "Pantalones y jeans de tiro alto, elastizados o rígidos que acompañen cadera y cola.",
+  "Tapados a la rodilla o pantorrilla; si van a los tobillos, abiertos sobre base monocromática.",
+  "Un solo color de arriba a abajo alarga la figura.",
+  "Talle XS o XXS según la marca."
+ ],
+ "universo": "Otoño cálido; natural de base, clásico de estructura, romántico para ocasiones, con algo de dramático; sensibilidad artística (colores vivos, música, Tim Burton); metales dorados; practicidad entre semana (oficina farmacéutica, depósito, mamá de Fran).",
+ "descartes": "si contradice la silueta (tiro bajo, prendas sin forma que borran la cintura en nivel Base, tapados que cortan a media pierna entre rodilla y tobillo, escotes muy cerrados y altos en B1), si es un frío apagado o helado cerca de la cara, si es de un estilo ajeno (deportivo técnico, muy juvenil o sexy de noche como base)",
+ "guia_bloques": "dónde trabaja la prenda (pantalones, faldas → 2; calzado y medias → 3; blusas, remeras, tejidos y joyas de cuello → 0; vestidos → 1; cinturones → 1; sacos y abrigos → 0 o 1 según qué definan; carteras → 1)",
+ "voz": {
+  "registro": "Efectos y decisiones, no reglas. Frase corta, concreta, en segunda persona implícita, castellano rioplatense, cálida.",
+  "evitar": [
+   "corregir",
+   "disimular",
+   "defecto",
+   "permitido",
+   "prohibido",
+   "nunca",
+   "jamás",
+   "evitar",
+   "compensar"
+  ]
+ },
+ "marcas_archivo": "data/marcas.json",
+ "ejemplos_por_que": [
+  "Mostaza pegado a la cara: el corazón de tu paleta, en una blusa que se suma a la base sin pensarla.",
+  "Tiro alto en camel: alarga la pierna y acompaña la cintura; combina con toda tu paleta.",
+  "Aros dorados con presencia: el foco que cambia el look entero sin cambiar de ropa."
+ ]
+}

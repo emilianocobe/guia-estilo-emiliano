@@ -29,7 +29,9 @@ def _raiz():
     """Carpeta del sitio: por defecto la de este repo; --raiz <carpeta> para correr el ciclo sobre otro shop."""
     if "--raiz" in sys.argv and sys.argv.index("--raiz") + 1 < len(sys.argv):
         return os.path.abspath(sys.argv[sys.argv.index("--raiz") + 1])
-    return os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    repo = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    # el dossier de Emiliano vive en hombre/ (la raíz del sitio es la home)
+    return os.path.join(repo, "hombre") if os.path.isdir(os.path.join(repo, "hombre")) else repo
 
 
 RAIZ = _raiz()
